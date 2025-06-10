@@ -9,6 +9,6 @@ Amemiya Riya's useful functions collection
 - No dependencies
 - Implement only the minimum functionality necessary to ensure extensibility
 
-## Package List
+## Wiki List
 
-- [TypeScript](https://github.com/riya-amemiya/UMT/wiki/Main-Package)
+- [TypeScript Package](https://github.com/riya-amemiya/UMT/wiki/Main-Package)
