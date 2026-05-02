@@ -1,0 +1,46 @@
+[umt](../wiki/globals) / parseQueryString
+
+# Function: parseQueryString()
+
+> **parseQueryString**(`query`): `Record`\<`string`, `string`\>
+
+Defined in: [URL/parseQueryString.ts:28](https://github.com/riya-amemiya/UMT/blob/1e3b7ccc3e61eab28cca07c6791367f9292cb982/package/main/src/URL/parseQueryString.ts#L28)
+
+Parses a query string into a key-value record.
+
+Accepts either a full URL or a raw query string
+(with or without leading "?").
+
+## Parameters
+
+### query
+
+`string`
+
+The query string or URL to parse
+
+## Returns
+
+`Record`\<`string`, `string`\>
+
+A record of key-value pairs from the query string
+
+## Remarks
+
+**Prototype pollution warning:** This function does not filter out
+prototype-polluting keys (`__proto__`, `constructor`, `prototype`).
+If processing user-controlled input, sanitize the result with
+`removePrototype` after calling this function.
+
+## Example
+
+```typescript
+parseQueryString("?page=1&q=search");
+// { page: "1", q: "search" }
+
+parseQueryString("foo=bar&baz=qux");
+// { foo: "bar", baz: "qux" }
+
+parseQueryString("https://example.com?a=1&b=2");
+// { a: "1", b: "2" }
+```

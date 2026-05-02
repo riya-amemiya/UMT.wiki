@@ -1,0 +1,7 @@
+[umt](../wiki/globals) / UpToFiveHundredSeventy
+
+# Type Alias: UpToFiveHundredSeventy
+
+> **UpToFiveHundredSeventy** = `560` \| `561` \| `562` \| `563` \| `564` \| `565` \| `566` \| `567` \| `568` \| `569` \| `570`
+
+Defined in: [types/int/upToFiveHundredSeventy.ts:1](https://github.com/riya-amemiya/UMT/blob/1e3b7ccc3e61eab28cca07c6791367f9292cb982/package/main/src/types/int/upToFiveHundredSeventy.ts#L1)

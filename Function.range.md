@@ -1,0 +1,45 @@
+[umt](../wiki/globals) / range
+
+# Function: range()
+
+> **range**(`start`, `end?`, `step?`): `number`[]
+
+Defined in: [Array/range.ts:10](https://github.com/riya-amemiya/UMT/blob/1e3b7ccc3e61eab28cca07c6791367f9292cb982/package/main/src/Array/range.ts#L10)
+
+Generates an array of sequential numbers
+
+## Parameters
+
+### start
+
+`number`
+
+Starting number
+
+### end?
+
+`number`
+
+Ending number (if omitted, generates array from 0 to start)
+
+### step?
+
+`number` = `1`
+
+Step value (defaults to 1)
+
+## Returns
+
+`number`[]
+
+Array of sequential numbers
+
+## Examples
+
+```ts
+range(5); // [0, 1, 2, 3, 4]
+```
+
+```ts
+range(2, 10, 2); // [2, 4, 6, 8]
+```
