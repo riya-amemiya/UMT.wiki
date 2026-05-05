@@ -479,6 +479,7 @@
 - [now](../wiki/Function.now)
 - [nowSimple](../wiki/Function.nowSimple)
 - [nPr](../wiki/Function.nPr)
+- [nullable](../wiki/Function.nullable)
 - [number](../wiki/Function.number)
 - [numberString](../wiki/Function.numberString)
 - [object](../wiki/Function.object)
