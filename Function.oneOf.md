@@ -2,29 +2,29 @@
 
 # Function: oneOf()
 
-> **oneOf**\<`T`\>(`values`, `message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
+> **oneOf**\<`T`\>(`values`, `message?`): (`value`) => [`OneOfReturnType`](../wiki/Interface.OneOfReturnType)\<`T`\[`number`\]\>
 
-Defined in: [Validate/string/oneOf.ts:19](https://github.com/riya-amemiya/UMT/blob/32d7a302f70218409a45b4e07eb17b8729670c17/package/main/src/Validate/string/oneOf.ts#L19)
+Defined in: [Validate/string/oneOf.ts:34](https://github.com/riya-amemiya/UMT/blob/166b16f620eb6daaee2109145048a784793c3b7b/package/main/src/Validate/string/oneOf.ts#L34)
 
-Creates a validator for checking if a string is included in the given
-allowed values. Equivalent to checking membership in a string literal
-union type.
+Creates a top-level validator that checks if a string value is one of the
+given allowed literal values. The literal union is captured via `const T`
+and exposed through the `OneOfReturnType<T[number]>` return type.
 
 ## Type Parameters
 
 ### T
 
-`T` *extends* `string`
+`T` *extends* readonly `string`[]
 
-The allowed string literal type
+The tuple of allowed string literals
 
 ## Parameters
 
 ### values
 
-readonly `T`[]
+`T`
 
-The list of allowed string values
+The tuple of allowed string values
 
 ### message?
 
@@ -34,6 +34,6 @@ Custom error message for validation failure
 
 ## Returns
 
-[`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
+A validator function from `string` to `OneOfReturnType<T[number]>`
 
-- Validator for allowed string values
+(`value`) => [`OneOfReturnType`](../wiki/Interface.OneOfReturnType)\<`T`\[`number`\]\>

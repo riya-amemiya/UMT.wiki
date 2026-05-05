@@ -20,6 +20,7 @@
 - [MaskOptions](../wiki/Interface.MaskOptions)
 - [MemoizedFunction](../wiki/Interface.MemoizedFunction)
 - [MemoizeOptions](../wiki/Interface.MemoizeOptions)
+- [OneOfReturnType](../wiki/Interface.OneOfReturnType)
 - [ParseEmailOptions](../wiki/Interface.ParseEmailOptions)
 - [Pipeline](../wiki/Interface.Pipeline)
 - [RetryOptions](../wiki/Interface.RetryOptions)
