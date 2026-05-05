@@ -4,7 +4,7 @@
 
 > **calculator**\<`T`\>(`expression`, `exchange?`): `string`
 
-Defined in: [Math/calculator/calculator.ts:15](https://github.com/riya-amemiya/UMT/blob/1e3b7ccc3e61eab28cca07c6791367f9292cb982/package/main/src/Math/calculator/calculator.ts#L15)
+Defined in: [Math/calculator/calculator.ts:15](https://github.com/riya-amemiya/UMT/blob/32d7a302f70218409a45b4e07eb17b8729670c17/package/main/src/Math/calculator/calculator.ts#L15)
 
 Calculator function that handles mathematical expressions and simple equations
 Supports parentheses, signs, and currency conversion

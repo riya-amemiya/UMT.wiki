@@ -2,7 +2,7 @@
 
 # Interface: SimplifiedUserAgentInfo
 
-Defined in: [types/ua/simplifiedUserAgentInfo.ts:5](https://github.com/riya-amemiya/UMT/blob/1e3b7ccc3e61eab28cca07c6791367f9292cb982/package/main/src/types/ua/simplifiedUserAgentInfo.ts#L5)
+Defined in: [types/ua/simplifiedUserAgentInfo.ts:5](https://github.com/riya-amemiya/UMT/blob/32d7a302f70218409a45b4e07eb17b8729670c17/package/main/src/types/ua/simplifiedUserAgentInfo.ts#L5)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [types/ua/simplifiedUserAgentInfo.ts:5](https://github.com/riya-amem
 
 > **browser**: [`SimplifiedUserAgentInfoBrowser`](../wiki/TypeAlias.SimplifiedUserAgentInfoBrowser)
 
-Defined in: [types/ua/simplifiedUserAgentInfo.ts:7](https://github.com/riya-amemiya/UMT/blob/1e3b7ccc3e61eab28cca07c6791367f9292cb982/package/main/src/types/ua/simplifiedUserAgentInfo.ts#L7)
+Defined in: [types/ua/simplifiedUserAgentInfo.ts:7](https://github.com/riya-amemiya/UMT/blob/32d7a302f70218409a45b4e07eb17b8729670c17/package/main/src/types/ua/simplifiedUserAgentInfo.ts#L7)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [types/ua/simplifiedUserAgentInfo.ts:7](https://github.com/riya-amem
 
 > **device**: [`SimplifiedUserAgentInfoDevice`](../wiki/TypeAlias.SimplifiedUserAgentInfoDevice)
 
-Defined in: [types/ua/simplifiedUserAgentInfo.ts:8](https://github.com/riya-amemiya/UMT/blob/1e3b7ccc3e61eab28cca07c6791367f9292cb982/package/main/src/types/ua/simplifiedUserAgentInfo.ts#L8)
+Defined in: [types/ua/simplifiedUserAgentInfo.ts:8](https://github.com/riya-amemiya/UMT/blob/32d7a302f70218409a45b4e07eb17b8729670c17/package/main/src/types/ua/simplifiedUserAgentInfo.ts#L8)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [types/ua/simplifiedUserAgentInfo.ts:8](https://github.com/riya-amem
 
 > **os**: [`SimplifiedUserAgentInfoOs`](../wiki/TypeAlias.SimplifiedUserAgentInfoOs)
 
-Defined in: [types/ua/simplifiedUserAgentInfo.ts:6](https://github.com/riya-amemiya/UMT/blob/1e3b7ccc3e61eab28cca07c6791367f9292cb982/package/main/src/types/ua/simplifiedUserAgentInfo.ts#L6)
+Defined in: [types/ua/simplifiedUserAgentInfo.ts:6](https://github.com/riya-amemiya/UMT/blob/32d7a302f70218409a45b4e07eb17b8729670c17/package/main/src/types/ua/simplifiedUserAgentInfo.ts#L6)
