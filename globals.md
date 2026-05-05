@@ -486,6 +486,7 @@
 - [omit](../wiki/Function.omit)
 - [omitBy](../wiki/Function.omitBy)
 - [once](../wiki/Function.once)
+- [oneOf](../wiki/Function.oneOf)
 - [optional](../wiki/Function.optional)
 - [padEnd](../wiki/Function.padEnd)
 - [padStart](../wiki/Function.padStart)
