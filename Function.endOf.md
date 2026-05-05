@@ -4,7 +4,7 @@
 
 > **endOf**(`date`, `unit`): `Date`
 
-Defined in: [Date/endOf.ts:14](https://github.com/riya-amemiya/UMT/blob/32d7a302f70218409a45b4e07eb17b8729670c17/package/main/src/Date/endOf.ts#L14)
+Defined in: [Date/endOf.ts:14](https://github.com/riya-amemiya/UMT/blob/47269c6ca3ed1bd79671aaa8d7210bbbde2d4b22/package/main/src/Date/endOf.ts#L14)
 
 Returns a new Date set to the end of the given unit.
 Week ends on Saturday at 23:59:59.999.

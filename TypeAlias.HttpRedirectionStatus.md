@@ -4,7 +4,7 @@
 
 > **HttpRedirectionStatus** = [`GetEnumValues`](../wiki/TypeAlias.GetEnumValues)\<*typeof* [`HttpRedirectionStatus`](../wiki/Variable.HttpRedirectionStatus)\>
 
-Defined in: [Consts/httpStatus/httpRedirectionStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/32d7a302f70218409a45b4e07eb17b8729670c17/package/main/src/Consts/httpStatus/httpRedirectionStatus.ts#L7)
+Defined in: [Consts/httpStatus/httpRedirectionStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/47269c6ca3ed1bd79671aaa8d7210bbbde2d4b22/package/main/src/Consts/httpStatus/httpRedirectionStatus.ts#L7)
 
 HTTP 3xx Redirection Status Codes
 Indicates that further action needs to be taken by the user agent in order to fulfill the request

@@ -4,7 +4,7 @@
 
 > **Binary1bitXOr**\<`X`, `Y`\> = [`Binary1bitXorParser`](../wiki/TypeAlias.Binary1bitXorParser)\<`X`, `Y`\>
 
-Defined in: [types/logic/binary1bitXor.ts:2](https://github.com/riya-amemiya/UMT/blob/32d7a302f70218409a45b4e07eb17b8729670c17/package/main/src/types/logic/binary1bitXor.ts#L2)
+Defined in: [types/logic/binary1bitXor.ts:2](https://github.com/riya-amemiya/UMT/blob/47269c6ca3ed1bd79671aaa8d7210bbbde2d4b22/package/main/src/types/logic/binary1bitXor.ts#L2)
 
 ## Type Parameters
 
