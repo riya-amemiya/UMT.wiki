@@ -4,7 +4,7 @@
 
 > **StringToArray**\<`S`, `T`\> = `S` *extends* `` `${infer F}${infer R}` `` ? `StringToArray`\<`R`, \[`...T`, `F`\]\> : `T`
 
-Defined in: [types/logic/stringToArray.ts:2](https://github.com/riya-amemiya/UMT/blob/47269c6ca3ed1bd79671aaa8d7210bbbde2d4b22/package/main/src/types/logic/stringToArray.ts#L2)
+Defined in: [types/logic/stringToArray.ts:2](https://github.com/riya-amemiya/UMT/blob/f875048f39b086215607c3cf149ad36bc632e004/package/main/src/types/logic/stringToArray.ts#L2)
 
 ## Type Parameters
 

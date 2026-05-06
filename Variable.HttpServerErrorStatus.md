@@ -4,7 +4,7 @@
 
 > `const` **HttpServerErrorStatus**: `object`
 
-Defined in: [Consts/httpStatus/httpServerErrorStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/47269c6ca3ed1bd79671aaa8d7210bbbde2d4b22/package/main/src/Consts/httpStatus/httpServerErrorStatus.ts#L7)
+Defined in: [Consts/httpStatus/httpServerErrorStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/f875048f39b086215607c3cf149ad36bc632e004/package/main/src/Consts/httpStatus/httpServerErrorStatus.ts#L7)
 
 HTTP 5xx Server Error Status Codes
 Indicates that the server failed to fulfill a valid request

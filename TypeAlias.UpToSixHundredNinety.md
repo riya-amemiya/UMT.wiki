@@ -4,4 +4,4 @@
 
 > **UpToSixHundredNinety** = `680` \| `681` \| `682` \| `683` \| `684` \| `685` \| `686` \| `687` \| `688` \| `689` \| `690`
 
-Defined in: [types/int/upToSixHundredNinety.ts:1](https://github.com/riya-amemiya/UMT/blob/47269c6ca3ed1bd79671aaa8d7210bbbde2d4b22/package/main/src/types/int/upToSixHundredNinety.ts#L1)
+Defined in: [types/int/upToSixHundredNinety.ts:1](https://github.com/riya-amemiya/UMT/blob/f875048f39b086215607c3cf149ad36bc632e004/package/main/src/types/int/upToSixHundredNinety.ts#L1)
