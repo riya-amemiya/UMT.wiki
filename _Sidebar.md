@@ -319,6 +319,7 @@
 - [addDuration](../wiki/Function.addDuration)
 - [addition](../wiki/Function.addition)
 - [array](../wiki/Function.array)
+- [arrayOf](../wiki/Function.arrayOf)
 - [arraysJoin](../wiki/Function.arraysJoin)
 - [average](../wiki/Function.average)
 - [binarySearch](../wiki/Function.binarySearch)
