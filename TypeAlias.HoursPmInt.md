@@ -4,4 +4,4 @@
 
 > **HoursPmInt** = `12` \| `13` \| `14` \| `15` \| `16` \| `17` \| `18` \| `19` \| `20` \| `21` \| `22` \| `23`
 
-Defined in: [types/clock/hoursPmInt.ts:1](https://github.com/riya-amemiya/UMT/blob/47269c6ca3ed1bd79671aaa8d7210bbbde2d4b22/package/main/src/types/clock/hoursPmInt.ts#L1)
+Defined in: [types/clock/hoursPmInt.ts:1](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/types/clock/hoursPmInt.ts#L1)

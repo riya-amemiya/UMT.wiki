@@ -4,7 +4,7 @@
 
 > `const` **HttpClientErrorStatus**: `object`
 
-Defined in: [Consts/httpStatus/httpClientErrorStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/f875048f39b086215607c3cf149ad36bc632e004/package/main/src/Consts/httpStatus/httpClientErrorStatus.ts#L7)
+Defined in: [Consts/httpStatus/httpClientErrorStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/Consts/httpStatus/httpClientErrorStatus.ts#L7)
 
 HTTP 4xx Client Error Status Codes
 Indicates that the client seems to have made an error in the request
