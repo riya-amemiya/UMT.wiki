@@ -4,7 +4,7 @@
 
 > **HttpSuccessStatus** = [`GetEnumValues`](../wiki/TypeAlias.GetEnumValues)\<*typeof* [`HttpSuccessStatus`](../wiki/Variable.HttpSuccessStatus)\>
 
-Defined in: [Consts/httpStatus/httpSuccessStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/Consts/httpStatus/httpSuccessStatus.ts#L7)
+Defined in: [Consts/httpStatus/httpSuccessStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Consts/httpStatus/httpSuccessStatus.ts#L7)
 
 HTTP 2xx Success Status Codes
 Indicates that the client's request was successfully received, understood, and accepted

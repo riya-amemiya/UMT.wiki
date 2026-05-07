@@ -2,7 +2,7 @@
 
 # Interface: MaskOptions
 
-Defined in: [String/mask.ts:1](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/String/mask.ts#L1)
+Defined in: [String/mask.ts:1](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/String/mask.ts#L1)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [String/mask.ts:1](https://github.com/riya-amemiya/UMT/blob/c3647caa
 
 > `optional` **char?**: `string`
 
-Defined in: [String/mask.ts:7](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/String/mask.ts#L7)
+Defined in: [String/mask.ts:7](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/String/mask.ts#L7)
 
 Mask character. Default: "*"
 
@@ -20,7 +20,7 @@ Mask character. Default: "*"
 
 > `optional` **end?**: `number`
 
-Defined in: [String/mask.ts:5](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/String/mask.ts#L5)
+Defined in: [String/mask.ts:5](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/String/mask.ts#L5)
 
 Number of trailing characters to keep visible. Default: 1
 
@@ -30,6 +30,6 @@ Number of trailing characters to keep visible. Default: 1
 
 > `optional` **start?**: `number`
 
-Defined in: [String/mask.ts:3](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/String/mask.ts#L3)
+Defined in: [String/mask.ts:3](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/String/mask.ts#L3)
 
 Number of leading characters to keep visible. Default: 1

@@ -2,7 +2,7 @@
 
 # Interface: SuccessType\<V\>
 
-Defined in: [Error/safeExecute.ts:5](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/Error/safeExecute.ts#L5)
+Defined in: [Error/safeExecute.ts:5](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Error/safeExecute.ts#L5)
 
 Represents a successful execution result containing a value
 
@@ -20,7 +20,7 @@ The type of the success value
 
 > **type**: `"success"`
 
-Defined in: [Error/safeExecute.ts:6](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/Error/safeExecute.ts#L6)
+Defined in: [Error/safeExecute.ts:6](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Error/safeExecute.ts#L6)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [Error/safeExecute.ts:6](https://github.com/riya-amemiya/UMT/blob/c3
 
 > **value**: `V`
 
-Defined in: [Error/safeExecute.ts:7](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/Error/safeExecute.ts#L7)
+Defined in: [Error/safeExecute.ts:7](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Error/safeExecute.ts#L7)

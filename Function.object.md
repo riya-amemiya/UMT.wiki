@@ -2,9 +2,9 @@
 
 # Function: object()
 
-> **object**\<`T`, `U`\>(`option?`, `message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<\{ \[key in string \| number \| symbol\]: PickPartial\<U, OptionalKeys\<U\>\>\[key\] \}\>
+> **object**\<`T`\>(`option?`, `message?`): [`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<`T`\>
 
-Defined in: [Validate/object/core.ts:21](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/Validate/object/core.ts#L21)
+Defined in: [Validate/object/core.ts:55](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Validate/object/core.ts#L55)
 
 Creates an object validator with property-specific validation rules
 
@@ -12,13 +12,9 @@ Creates an object validator with property-specific validation rules
 
 ### T
 
-`T` *extends* `object`
+`T` *extends* [`ObjectShape`](../wiki/Interface.ObjectShape)
 
 Object type containing validation functions for each property
-
-### U
-
-`U` = \{ \[key in string \| number \| symbol\]: ValidateType\<ReturnType\<T\[key\]\>\["type"\]\> \}
 
 ## Parameters
 
@@ -36,6 +32,6 @@ Custom error message for object type validation
 
 ## Returns
 
-- Validator function that checks if the value is an object and validates its properties
+[`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<`T`\>
 
-(`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<\{ \[key in string \| number \| symbol\]: PickPartial\<U, OptionalKeys\<U\>\>\[key\] \}\>
+- Validator function with `.shape` attached so it can compose with `pick()`, `omit()`, `partial()`, and `required()`

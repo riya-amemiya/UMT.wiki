@@ -2,9 +2,9 @@
 
 # Function: optional()
 
-> **optional**\<`T`\>(`validator`): (`value?`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`T` \| `undefined`\>
+> **optional**\<`T`, `R`\>(`validator`): [`OptionalValidator`](../wiki/TypeAlias.OptionalValidator)\<`T`, `R`\>
 
-Defined in: [Validate/object/optional.ts:9](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/Validate/object/optional.ts#L9)
+Defined in: [Validate/object/optional.ts:32](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Validate/object/optional.ts#L32)
 
 Wraps a validator to accept undefined values
 
@@ -16,16 +16,22 @@ Wraps a validator to accept undefined values
 
 The type of value the wrapped validator expects
 
+### R
+
+`R` *extends* `object`
+
+The return type of the wrapped validator (preserved so the inner type tag flows through)
+
 ## Parameters
 
 ### validator
 
-(`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`T`\>
+(`value`) => `R`
 
 Validator function to make optional
 
 ## Returns
 
-- Validator that passes for undefined or delegates to the wrapped validator
+[`OptionalValidator`](../wiki/TypeAlias.OptionalValidator)\<`T`, `R`\>
 
-(`value?`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`T` \| `undefined`\>
+- Validator that passes for undefined or delegates to the wrapped validator

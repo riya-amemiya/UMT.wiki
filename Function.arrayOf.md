@@ -2,9 +2,9 @@
 
 # Function: arrayOf()
 
-> **arrayOf**\<`T`\>(`validator`, `message?`): (`values`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`T`[]\>
+> **arrayOf**\<`T`, `R`\>(`validator`, `message?`): (`values`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`T`[]\>
 
-Defined in: [Validate/array/arrayOf.ts:11](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/Validate/array/arrayOf.ts#L11)
+Defined in: [Validate/array/arrayOf.ts:12](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Validate/array/arrayOf.ts#L12)
 
 Creates an array validator that validates every element with a single validator
 
@@ -16,11 +16,17 @@ Creates an array validator that validates every element with a single validator
 
 Element type validated by the wrapped validator
 
+### R
+
+`R` *extends* `object`
+
+The return type of the wrapped validator (preserved so the inner type tag flows through)
+
 ## Parameters
 
 ### validator
 
-(`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`T`\>
+(`value`) => `R`
 
 Validator applied to each element (e.g. an object validator)
 
