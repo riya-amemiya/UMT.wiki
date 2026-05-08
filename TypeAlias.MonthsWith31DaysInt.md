@@ -4,4 +4,4 @@
 
 > **MonthsWith31DaysInt** = `1` \| `3` \| `5` \| `7` \| `8` \| `10` \| `12`
 
-Defined in: [types/date/monthsWith31DaysInt.ts:1](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/types/date/monthsWith31DaysInt.ts#L1)
+Defined in: [types/date/monthsWith31DaysInt.ts:1](https://github.com/riya-amemiya/UMT/blob/c60cf6f091de5e4ff30b27e2dcc78e55cd4a2052/package/main/src/types/date/monthsWith31DaysInt.ts#L1)

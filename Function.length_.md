@@ -4,7 +4,7 @@
 
 > **length\_**(`length`, `message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
 
-Defined in: [Validate/string/length.ts:15](https://github.com/riya-amemiya/UMT/blob/c3647caa8434cf83f7679e81e83af0acd822f136/package/main/src/Validate/string/length.ts#L15)
+Defined in: [Validate/string/length.ts:15](https://github.com/riya-amemiya/UMT/blob/c60cf6f091de5e4ff30b27e2dcc78e55cd4a2052/package/main/src/Validate/string/length.ts#L15)
 
 Creates a validator for checking if a string has an exact length
 Note: The function name has an underscore suffix to avoid conflict with the `length` property

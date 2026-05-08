@@ -4,7 +4,7 @@
 
 > **required**\<`T`\>(`validator`, `message?`): [`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<`RequiredShape`\<`T`\>\>
 
-Defined in: [Validate/object/required.ts:28](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Validate/object/required.ts#L28)
+Defined in: [Validate/object/required.ts:28](https://github.com/riya-amemiya/UMT/blob/c60cf6f091de5e4ff30b27e2dcc78e55cd4a2052/package/main/src/Validate/object/required.ts#L28)
 
 Strips `optional()` wrappers from every property validator of `validator`.
 Validators that are not wrapped in `optional()` are kept as-is.

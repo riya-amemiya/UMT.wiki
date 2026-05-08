@@ -2,12 +2,12 @@
 
 # Interface: OneOfReturnType\<T\>
 
-Defined in: [Validate/string/oneOf.ts:19](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Validate/string/oneOf.ts#L19)
+Defined in: [Validate/string/oneOf.ts:23](https://github.com/riya-amemiya/UMT/blob/c60cf6f091de5e4ff30b27e2dcc78e55cd4a2052/package/main/src/Validate/string/oneOf.ts#L23)
 
 Return type produced by a `oneOf` validator. Structurally compatible with
-`ValidateCoreReturnType<unknown>`, but exposes the literal union directly
-via the `type` field so the inferred type can flow through `object()`,
-`union()`, and `intersection()` without being collapsed to `string`.
+`ValidateCoreReturnType<unknown>`, but exposes the literal union via a
+`LiteralBrand` so the inferred type can flow through `object()`, `union()`,
+and `intersection()` without being collapsed by `ValidateType`.
 
 ## Type Parameters
 
@@ -21,15 +21,15 @@ via the `type` field so the inferred type can flow through `object()`,
 
 > **message**: `string`
 
-Defined in: [Validate/string/oneOf.ts:21](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Validate/string/oneOf.ts#L21)
+Defined in: [Validate/string/oneOf.ts:25](https://github.com/riya-amemiya/UMT/blob/c60cf6f091de5e4ff30b27e2dcc78e55cd4a2052/package/main/src/Validate/string/oneOf.ts#L25)
 
 ***
 
 ### type
 
-> **type**: `T`
+> **type**: [`LiteralBrand`](../wiki/TypeAlias.LiteralBrand)\<`T`\>
 
-Defined in: [Validate/string/oneOf.ts:22](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Validate/string/oneOf.ts#L22)
+Defined in: [Validate/string/oneOf.ts:26](https://github.com/riya-amemiya/UMT/blob/c60cf6f091de5e4ff30b27e2dcc78e55cd4a2052/package/main/src/Validate/string/oneOf.ts#L26)
 
 ***
 
@@ -37,4 +37,4 @@ Defined in: [Validate/string/oneOf.ts:22](https://github.com/riya-amemiya/UMT/bl
 
 > **validate**: `boolean`
 
-Defined in: [Validate/string/oneOf.ts:20](https://github.com/riya-amemiya/UMT/blob/26b1a5c57be366d5f821c21834a2167264c80b42/package/main/src/Validate/string/oneOf.ts#L20)
+Defined in: [Validate/string/oneOf.ts:24](https://github.com/riya-amemiya/UMT/blob/c60cf6f091de5e4ff30b27e2dcc78e55cd4a2052/package/main/src/Validate/string/oneOf.ts#L24)
