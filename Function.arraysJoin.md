@@ -4,7 +4,7 @@
 
 > **arraysJoin**\<`A`\>(`array`, ...`arrays`): `A`
 
-Defined in: [Array/arraysJoin.ts:8](https://github.com/riya-amemiya/UMT/blob/c60cf6f091de5e4ff30b27e2dcc78e55cd4a2052/package/main/src/Array/arraysJoin.ts#L8)
+Defined in: [Array/arraysJoin.ts:8](https://github.com/riya-amemiya/UMT/blob/21b10ee2835c9221a877bd4df7f93a8a14e33fd3/package/main/src/Array/arraysJoin.ts#L8)
 
 Join arrays without duplicates
 

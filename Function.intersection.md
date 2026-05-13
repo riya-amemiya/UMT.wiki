@@ -4,7 +4,7 @@
 
 > **intersection**\<`Vs`\>(...`validators`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`IntersectValidatedTypes`\<`Vs`\>\>
 
-Defined in: [Validate/object/intersection.ts:33](https://github.com/riya-amemiya/UMT/blob/c60cf6f091de5e4ff30b27e2dcc78e55cd4a2052/package/main/src/Validate/object/intersection.ts#L33)
+Defined in: [Validate/object/intersection.ts:33](https://github.com/riya-amemiya/UMT/blob/21b10ee2835c9221a877bd4df7f93a8a14e33fd3/package/main/src/Validate/object/intersection.ts#L33)
 
 Creates an intersection validator that passes only if all given validators pass
 
