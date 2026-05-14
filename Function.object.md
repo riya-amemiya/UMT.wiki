@@ -4,7 +4,7 @@
 
 > **object**\<`T`\>(`option?`, `message?`): [`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<`T`\>
 
-Defined in: [Validate/object/core.ts:55](https://github.com/riya-amemiya/UMT/blob/21b10ee2835c9221a877bd4df7f93a8a14e33fd3/package/main/src/Validate/object/core.ts#L55)
+Defined in: [Validate/object/core.ts:55](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Validate/object/core.ts#L55)
 
 Creates an object validator with property-specific validation rules
 

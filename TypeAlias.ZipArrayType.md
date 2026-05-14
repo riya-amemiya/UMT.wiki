@@ -2,9 +2,9 @@
 
 # Type Alias: ZipArrayType\<T\>
 
-> **ZipArrayType**\<`T`\> = `ZIP`\<`T`\>
+> **ZipArrayType**\<`T`\> = [`ZIP`](../wiki/TypeAlias.ZIP)\<`T`\>
 
-Defined in: [types/array/zip.ts:9](https://github.com/riya-amemiya/UMT/blob/21b10ee2835c9221a877bd4df7f93a8a14e33fd3/package/main/src/types/array/zip.ts#L9)
+Defined in: [types/array/zip.ts:12](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/types/array/zip.ts#L12)
 
 ## Type Parameters
 

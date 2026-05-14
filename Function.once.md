@@ -4,7 +4,7 @@
 
 > **once**\<`A`, `R`\>(`function_`): (...`arguments_`) => `R`
 
-Defined in: [Function/once.ts:18](https://github.com/riya-amemiya/UMT/blob/21b10ee2835c9221a877bd4df7f93a8a14e33fd3/package/main/src/Function/once.ts#L18)
+Defined in: [Function/once.ts:18](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Function/once.ts#L18)
 
 Creates a function that is restricted to be called only once.
 Subsequent calls return the result of the first invocation.

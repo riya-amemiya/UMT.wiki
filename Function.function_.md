@@ -2,9 +2,9 @@
 
 # Function: function\_()
 
-> **function\_**\<`S`\>(`schema?`, `message?`): [`FunctionValidator`](../wiki/Interface.FunctionValidator)\<`ExtractInput`\<`S`\>, `ExtractOutput`\<`S`\>\>
+> **function\_**\<`S`\>(`schema?`, `message?`): [`FunctionValidator`](../wiki/Interface.FunctionValidator)\<[`ExtractInput`](../wiki/TypeAlias.ExtractInput)\<`S`\>, [`ExtractOutput`](../wiki/TypeAlias.ExtractOutput)\<`S`\>\>
 
-Defined in: [Validate/function/core.ts:90](https://github.com/riya-amemiya/UMT/blob/21b10ee2835c9221a877bd4df7f93a8a14e33fd3/package/main/src/Validate/function/core.ts#L90)
+Defined in: [Validate/function/core.ts:94](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Validate/function/core.ts#L94)
 
 Creates a function validator. When invoked the validator only checks that
 the value is callable; use `.implement()` on the returned validator to
@@ -34,6 +34,6 @@ Custom error message for type validation
 
 ## Returns
 
-[`FunctionValidator`](../wiki/Interface.FunctionValidator)\<`ExtractInput`\<`S`\>, `ExtractOutput`\<`S`\>\>
+[`FunctionValidator`](../wiki/Interface.FunctionValidator)\<[`ExtractInput`](../wiki/TypeAlias.ExtractInput)\<`S`\>, [`ExtractOutput`](../wiki/TypeAlias.ExtractOutput)\<`S`\>\>
 
 - Validator augmented with `implement()`

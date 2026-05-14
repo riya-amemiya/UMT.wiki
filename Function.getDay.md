@@ -2,9 +2,9 @@
 
 # Function: getDay()
 
-> **getDay**\<`T`\>(`day`, `lang?`): [`ArrayToUnion`](../wiki/TypeAlias.ArrayToUnion)\<`DayList`\[`T`\]\>
+> **getDay**\<`T`\>(`day`, `lang?`): [`ArrayToUnion`](../wiki/TypeAlias.ArrayToUnion)\<[`DayList`](../wiki/Interface.DayList)\[`T`\]\>
 
-Defined in: [Date/getDay.ts:21](https://github.com/riya-amemiya/UMT/blob/21b10ee2835c9221a877bd4df7f93a8a14e33fd3/package/main/src/Date/getDay.ts#L21)
+Defined in: [Date/getDay.ts:21](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Date/getDay.ts#L21)
 
 Convert a number to a day of the week in the specified language
 
@@ -12,7 +12,7 @@ Convert a number to a day of the week in the specified language
 
 ### T
 
-`T` *extends* keyof `DayList`
+`T` *extends* keyof [`DayList`](../wiki/Interface.DayList)
 
 ## Parameters
 
@@ -30,7 +30,7 @@ Language code ('de', 'ko', 'en', 'ja', 'fr')
 
 ## Returns
 
-[`ArrayToUnion`](../wiki/TypeAlias.ArrayToUnion)\<`DayList`\[`T`\]\>
+[`ArrayToUnion`](../wiki/TypeAlias.ArrayToUnion)\<[`DayList`](../wiki/Interface.DayList)\[`T`\]\>
 
 Day of the week string in the specified language
 

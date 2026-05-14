@@ -4,7 +4,7 @@
 
 > **randomBoolean**(`probability?`): `boolean`
 
-Defined in: [Random/randomBoolean.ts:9](https://github.com/riya-amemiya/UMT/blob/21b10ee2835c9221a877bd4df7f93a8a14e33fd3/package/main/src/Random/randomBoolean.ts#L9)
+Defined in: [Random/randomBoolean.ts:9](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Random/randomBoolean.ts#L9)
 
 Returns a random boolean. The probability of `true` defaults to 0.5.
 

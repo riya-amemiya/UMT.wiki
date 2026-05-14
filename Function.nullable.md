@@ -2,9 +2,9 @@
 
 # Function: nullable()
 
-> **nullable**\<`T`, `R`\>(`validator`): (`value`) => `NullReturn` \| `R`
+> **nullable**\<`T`, `R`\>(`validator`): (`value`) => [`NullReturn`](../wiki/Interface.NullReturn) \| `R`
 
-Defined in: [Validate/object/nullable.ts:14](https://github.com/riya-amemiya/UMT/blob/21b10ee2835c9221a877bd4df7f93a8a14e33fd3/package/main/src/Validate/object/nullable.ts#L14)
+Defined in: [Validate/object/nullable.ts:14](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Validate/object/nullable.ts#L14)
 
 Wraps a validator to accept null values
 
@@ -34,4 +34,4 @@ Validator function to make nullable
 
 - Validator that passes for null or delegates to the wrapped validator
 
-(`value`) => `NullReturn` \| `R`
+(`value`) => [`NullReturn`](../wiki/Interface.NullReturn) \| `R`

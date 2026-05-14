@@ -2,9 +2,9 @@
 
 # Function: partial()
 
-> **partial**\<`T`\>(`validator`, `message?`): [`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<`PartialShape`\<`T`\>\>
+> **partial**\<`T`\>(`validator`, `message?`): [`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<[`PartialShape`](../wiki/TypeAlias.PartialShape)\<`T`\>\>
 
-Defined in: [Validate/object/partial.ts:32](https://github.com/riya-amemiya/UMT/blob/21b10ee2835c9221a877bd4df7f93a8a14e33fd3/package/main/src/Validate/object/partial.ts#L32)
+Defined in: [Validate/object/partial.ts:32](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Validate/object/partial.ts#L32)
 
 Wraps every property validator of `validator` with `optional()`. Validators
 that are already optional are kept as-is so the wrapper stays idempotent.
@@ -33,6 +33,6 @@ Custom error message for the new validator
 
 ## Returns
 
-[`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<`PartialShape`\<`T`\>\>
+[`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<[`PartialShape`](../wiki/TypeAlias.PartialShape)\<`T`\>\>
 
 - New validator where every key accepts undefined
