@@ -6,7 +6,7 @@
 
 > **formatString**(`template`, `data?`, `options?`): `string`
 
-Defined in: [String/formatString/index.ts:96](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/String/formatString/index.ts#L96)
+Defined in: [String/formatString/index.ts:96](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/String/formatString/index.ts#L96)
 
 Replaces placeholders in a template string with specified values.
 
@@ -128,7 +128,7 @@ formatString("Literal {{name}} and value {name}", { name: "Alice" });
 
 > **formatString**(`template`, ...`values`): `string`
 
-Defined in: [String/formatString/index.ts:101](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/String/formatString/index.ts#L101)
+Defined in: [String/formatString/index.ts:101](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/String/formatString/index.ts#L101)
 
 Replaces placeholders in a template string with specified values.
 

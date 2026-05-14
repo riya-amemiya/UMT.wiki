@@ -4,7 +4,7 @@
 
 > **getArraysDiff**\<`O`, `T`\>(`array`, ...`arrays`): `O`
 
-Defined in: [Array/getArraysDiff.ts:8](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Array/getArraysDiff.ts#L8)
+Defined in: [Array/getArraysDiff.ts:8](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Array/getArraysDiff.ts#L8)
 
 Extract elements that are not common between arrays
 

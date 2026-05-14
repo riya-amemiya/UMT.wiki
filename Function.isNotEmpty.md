@@ -4,7 +4,7 @@
 
 > **isNotEmpty**(`object`): `boolean`
 
-Defined in: [Validate/isNotEmpty.ts:8](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Validate/isNotEmpty.ts#L8)
+Defined in: [Validate/isNotEmpty.ts:8](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/isNotEmpty.ts#L8)
 
 Checks if an object is not empty
 

@@ -4,7 +4,7 @@
 
 > **ultraNumberSort**(`array`, `ascending?`): `number`[]
 
-Defined in: [Array/ultraNumberSort.ts:7](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Array/ultraNumberSort.ts#L7)
+Defined in: [Array/ultraNumberSort.ts:7](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Array/ultraNumberSort.ts#L7)
 
 Ultra-fast sorting specifically optimized for number arrays
 

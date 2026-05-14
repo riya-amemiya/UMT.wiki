@@ -4,4 +4,4 @@
 
 > **UpToHundredFifty** = `140` \| `141` \| `142` \| `143` \| `144` \| `145` \| `146` \| `147` \| `148` \| `149` \| `150`
 
-Defined in: [types/int/upToHundredFifty.ts:1](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/types/int/upToHundredFifty.ts#L1)
+Defined in: [types/int/upToHundredFifty.ts:1](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/types/int/upToHundredFifty.ts#L1)

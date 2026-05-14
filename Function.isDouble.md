@@ -4,7 +4,7 @@
 
 > **isDouble**\<`T`\>(`x`, `loose?`): x is T extends true ? string \| number : number
 
-Defined in: [Validate/isDouble.ts:11](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Validate/isDouble.ts#L11)
+Defined in: [Validate/isDouble.ts:11](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/isDouble.ts#L11)
 
 Determines if the value is a decimal number
 

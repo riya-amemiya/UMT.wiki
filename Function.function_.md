@@ -4,7 +4,7 @@
 
 > **function\_**\<`S`\>(`schema?`, `message?`): [`FunctionValidator`](../wiki/Interface.FunctionValidator)\<[`ExtractInput`](../wiki/TypeAlias.ExtractInput)\<`S`\>, [`ExtractOutput`](../wiki/TypeAlias.ExtractOutput)\<`S`\>\>
 
-Defined in: [Validate/function/core.ts:94](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Validate/function/core.ts#L94)
+Defined in: [Validate/function/core.ts:94](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/function/core.ts#L94)
 
 Creates a function validator. When invoked the validator only checks that
 the value is callable; use `.implement()` on the returned validator to

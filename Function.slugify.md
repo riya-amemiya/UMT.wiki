@@ -4,7 +4,7 @@
 
 > **slugify**(`string_`): `string`
 
-Defined in: [String/slugify.ts:10](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/String/slugify.ts#L10)
+Defined in: [String/slugify.ts:10](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/String/slugify.ts#L10)
 
 Convert a string to a URL-friendly slug
 

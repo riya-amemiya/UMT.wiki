@@ -4,7 +4,7 @@
 
 > **BinaryNotParser**\<`X`\> = `X` *extends* `"1"` ? `"0"` : `"1"`
 
-Defined in: [types/logic/binaryNot.ts:4](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/types/logic/binaryNot.ts#L4)
+Defined in: [types/logic/binaryNot.ts:4](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/types/logic/binaryNot.ts#L4)
 
 ## Type Parameters
 

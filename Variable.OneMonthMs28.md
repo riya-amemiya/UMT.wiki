@@ -4,6 +4,6 @@
 
 > `const` **OneMonthMs28**: `2419200000`
 
-Defined in: [Consts/clock.ts:29](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Consts/clock.ts#L29)
+Defined in: [Consts/clock.ts:29](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Consts/clock.ts#L29)
 
 Number of milliseconds in one month (28 days)

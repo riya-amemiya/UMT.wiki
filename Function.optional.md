@@ -4,7 +4,7 @@
 
 > **optional**\<`T`, `R`\>(`validator`): [`OptionalValidator`](../wiki/TypeAlias.OptionalValidator)\<`T`, `R`\>
 
-Defined in: [Validate/object/optional.ts:32](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Validate/object/optional.ts#L32)
+Defined in: [Validate/object/optional.ts:32](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/object/optional.ts#L32)
 
 Wraps a validator to accept undefined values
 

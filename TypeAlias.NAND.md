@@ -4,7 +4,7 @@
 
 > **NAND**\<`X`, `Y`\> = [`NOT`](../wiki/TypeAlias.NOT)\<[`AND`](../wiki/TypeAlias.AND)\<`X`, `Y`\>\>
 
-Defined in: [types/logic/nand.ts:4](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/types/logic/nand.ts#L4)
+Defined in: [types/logic/nand.ts:4](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/types/logic/nand.ts#L4)
 
 ## Type Parameters
 

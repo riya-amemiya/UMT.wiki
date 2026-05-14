@@ -4,7 +4,7 @@
 
 > **successFunction**\<`V`\>(`value`): [`SuccessType`](../wiki/Interface.SuccessType)\<`V`\>
 
-Defined in: [Error/safeExecute.ts:41](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Error/safeExecute.ts#L41)
+Defined in: [Error/safeExecute.ts:41](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Error/safeExecute.ts#L41)
 
 Creates a success result
 

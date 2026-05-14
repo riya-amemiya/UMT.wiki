@@ -4,7 +4,7 @@
 
 > **isWeekend**(`date`): `boolean`
 
-Defined in: [Date/isWeekend.ts:9](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Date/isWeekend.ts#L9)
+Defined in: [Date/isWeekend.ts:9](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Date/isWeekend.ts#L9)
 
 Returns true when the given date is Saturday or Sunday.
 

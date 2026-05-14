@@ -4,7 +4,7 @@
 
 > **pick\_**\<`T`, `K`\>(`validator`, `keys`, `message?`): [`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<`Pick`\<`T`, `K`\[`number`\]\>\>
 
-Defined in: [Validate/object/pick.ts:23](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Validate/object/pick.ts#L23)
+Defined in: [Validate/object/pick.ts:23](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/object/pick.ts#L23)
 
 Picks the given keys from an existing object validator and returns a new
 object validator covering only those keys.

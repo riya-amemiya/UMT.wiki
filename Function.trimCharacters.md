@@ -4,7 +4,7 @@
 
 > **trimCharacters**(`string_`, `chars`): `string`
 
-Defined in: [String/trimCharacters.ts:11](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/String/trimCharacters.ts#L11)
+Defined in: [String/trimCharacters.ts:11](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/String/trimCharacters.ts#L11)
 
 Removes specified characters from both ends of a string.
 

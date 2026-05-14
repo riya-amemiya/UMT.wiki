@@ -4,7 +4,7 @@
 
 > **omit\_**\<`T`, `K`\>(`validator`, `keys`, `message?`): [`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<`Omit`\<`T`, `K`\[`number`\]\>\>
 
-Defined in: [Validate/object/omit.ts:24](https://github.com/riya-amemiya/UMT/blob/c0d41bff3320a46706dcfeba1ffefa32565abfef/package/main/src/Validate/object/omit.ts#L24)
+Defined in: [Validate/object/omit.ts:24](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/object/omit.ts#L24)
 
 Removes the given keys from an existing object validator and returns a new
 object validator covering the remaining keys.
