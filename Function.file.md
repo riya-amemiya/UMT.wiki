@@ -2,9 +2,9 @@
 
 # Function: file()
 
-> **file**(`message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`File`\>
+> **file**(`message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`File`\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`File`, `File`\>
 
-Defined in: [Validate/file/core.ts:18](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/file/core.ts#L18)
+Defined in: [Validate/file/core.ts:22](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/file/core.ts#L22)
 
 Creates a validator that checks whether a value is a `File` (or `Blob` in
 runtimes where `File` is not available)
@@ -19,6 +19,6 @@ Custom error message for type validation
 
 ## Returns
 
-- Validator function for File / Blob instances
+(`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`File`\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`File`, `File`\>
 
-(`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`File`\>
+- Validator function for File / Blob instances

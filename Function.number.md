@@ -2,9 +2,9 @@
 
 # Function: number()
 
-> **number**\<`T`\>(`option?`, `message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`number`\>
+> **number**\<`T`\>(`option?`, `message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`number`\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`number`, `number`\>
 
-Defined in: [Validate/number/core.ts:16](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/number/core.ts#L16)
+Defined in: [Validate/number/core.ts:23](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/number/core.ts#L23)
 
 Creates a number validator with optional validation rules
 
@@ -32,6 +32,6 @@ Custom error message for type validation
 
 ## Returns
 
-- Validator function that checks if the value is a number and applies validation rules
+(`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`number`\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`number`, `number`\>
 
-(`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`number`\>
+- Validator function that checks if the value is a number and applies validation rules

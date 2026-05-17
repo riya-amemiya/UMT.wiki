@@ -2,14 +2,14 @@
 
 # Function: any()
 
-> **any**(): (`value`) => [`AnyReturnType`](../wiki/Interface.AnyReturnType)
+> **any**(): (`value`) => [`AnyReturnType`](../wiki/Interface.AnyReturnType) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`any`, `any`\>
 
-Defined in: [Validate/any/core.ts:31](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/any/core.ts#L31)
+Defined in: [Validate/any/core.ts:43](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/any/core.ts#L43)
 
 Creates a validator that accepts any value
 
 ## Returns
 
-- Validator that always succeeds
+(`value`) => [`AnyReturnType`](../wiki/Interface.AnyReturnType) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`any`, `any`\>
 
-(`value`) => [`AnyReturnType`](../wiki/Interface.AnyReturnType)
+- Validator that always succeeds

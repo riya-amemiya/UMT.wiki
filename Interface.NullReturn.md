@@ -2,7 +2,7 @@
 
 # Interface: NullReturn
 
-Defined in: [Validate/object/nullable.ts:1](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/object/nullable.ts#L1)
+Defined in: [Validate/object/nullable.ts:6](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/object/nullable.ts#L6)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [Validate/object/nullable.ts:1](https://github.com/riya-amemiya/UMT/
 
 > **message**: `string`
 
-Defined in: [Validate/object/nullable.ts:3](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/object/nullable.ts#L3)
+Defined in: [Validate/object/nullable.ts:8](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/object/nullable.ts#L8)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [Validate/object/nullable.ts:3](https://github.com/riya-amemiya/UMT/
 
 > **type**: `"null"`
 
-Defined in: [Validate/object/nullable.ts:4](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/object/nullable.ts#L4)
+Defined in: [Validate/object/nullable.ts:9](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/object/nullable.ts#L9)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [Validate/object/nullable.ts:4](https://github.com/riya-amemiya/UMT/
 
 > **validate**: `boolean`
 
-Defined in: [Validate/object/nullable.ts:2](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/object/nullable.ts#L2)
+Defined in: [Validate/object/nullable.ts:7](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/object/nullable.ts#L7)

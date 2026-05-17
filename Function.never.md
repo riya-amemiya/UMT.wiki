@@ -2,9 +2,9 @@
 
 # Function: never()
 
-> **never**(`message?`): (`value`) => [`NeverReturnType`](../wiki/Interface.NeverReturnType)
+> **never**(`message?`): (`value`) => [`NeverReturnType`](../wiki/Interface.NeverReturnType) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`never`, `never`\>
 
-Defined in: [Validate/never/core.ts:25](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/never/core.ts#L25)
+Defined in: [Validate/never/core.ts:29](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/never/core.ts#L29)
 
 Creates a validator that always fails
 
@@ -18,6 +18,6 @@ Custom error message for validation failure
 
 ## Returns
 
-- Validator that always returns a failing result
+(`value`) => [`NeverReturnType`](../wiki/Interface.NeverReturnType) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`never`, `never`\>
 
-(`value`) => [`NeverReturnType`](../wiki/Interface.NeverReturnType)
+- Validator that always returns a failing result

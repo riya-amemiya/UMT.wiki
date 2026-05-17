@@ -2,9 +2,9 @@
 
 # Function: optional()
 
-> **optional**\<`T`, `R`\>(`validator`): [`OptionalValidator`](../wiki/TypeAlias.OptionalValidator)\<`T`, `R`\>
+> **optional**\<`T`, `R`\>(`validator`): (`value?`) => [`UndefinedReturn`](../wiki/Interface.UndefinedReturn) \| `R` & `object` & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`T` \| `undefined`, `T` \| `undefined`\>
 
-Defined in: [Validate/object/optional.ts:32](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/object/optional.ts#L32)
+Defined in: [Validate/object/optional.ts:37](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/object/optional.ts#L37)
 
 Wraps a validator to accept undefined values
 
@@ -32,6 +32,6 @@ Validator function to make optional
 
 ## Returns
 
-[`OptionalValidator`](../wiki/TypeAlias.OptionalValidator)\<`T`, `R`\>
+(`value?`) => [`UndefinedReturn`](../wiki/Interface.UndefinedReturn) \| `R` & `object` & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`T` \| `undefined`, `T` \| `undefined`\>
 
 - Validator that passes for undefined or delegates to the wrapped validator

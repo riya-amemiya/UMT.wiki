@@ -2,9 +2,9 @@
 
 # Function: nullable()
 
-> **nullable**\<`T`, `R`\>(`validator`): (`value`) => [`NullReturn`](../wiki/Interface.NullReturn) \| `R`
+> **nullable**\<`T`, `R`\>(`validator`): (`value`) => [`NullReturn`](../wiki/Interface.NullReturn) \| `R` & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`T` \| `null`, `T` \| `null`\>
 
-Defined in: [Validate/object/nullable.ts:14](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/object/nullable.ts#L14)
+Defined in: [Validate/object/nullable.ts:19](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/object/nullable.ts#L19)
 
 Wraps a validator to accept null values
 
@@ -32,6 +32,6 @@ Validator function to make nullable
 
 ## Returns
 
-- Validator that passes for null or delegates to the wrapped validator
+(`value`) => [`NullReturn`](../wiki/Interface.NullReturn) \| `R` & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`T` \| `null`, `T` \| `null`\>
 
-(`value`) => [`NullReturn`](../wiki/Interface.NullReturn) \| `R`
+- Validator that passes for null or delegates to the wrapped validator

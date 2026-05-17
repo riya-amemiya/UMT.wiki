@@ -2,7 +2,7 @@
 
 # Interface: ObjectShape
 
-Defined in: [Validate/object/core.ts:17](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/object/core.ts#L17)
+Defined in: [Validate/object/core.ts:21](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/object/core.ts#L21)
 
 Shape map describing per-property validators consumed by `object()`
 
