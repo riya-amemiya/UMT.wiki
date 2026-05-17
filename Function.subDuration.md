@@ -4,7 +4,7 @@
 
 > **subDuration**(`date`, `amount`, `unit`): `Date`
 
-Defined in: [Date/subDuration.ts:15](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Date/subDuration.ts#L15)
+Defined in: [Date/subDuration.ts:15](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Date/subDuration.ts#L15)
 
 Subtracts a duration from a date and returns a new Date.
 Equivalent to addDuration(date, -amount, unit).

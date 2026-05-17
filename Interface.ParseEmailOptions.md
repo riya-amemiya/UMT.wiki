@@ -2,7 +2,7 @@
 
 # Interface: ParseEmailOptions
 
-Defined in: [Validate/parseEmail.ts:21](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/parseEmail.ts#L21)
+Defined in: [Validate/parseEmail.ts:21](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Validate/parseEmail.ts#L21)
 
 ## Properties
 
@@ -10,4 +10,4 @@ Defined in: [Validate/parseEmail.ts:21](https://github.com/riya-amemiya/UMT/blob
 
 > **level**: [`ParseEmailLevel`](../wiki/TypeAlias.ParseEmailLevel)
 
-Defined in: [Validate/parseEmail.ts:22](https://github.com/riya-amemiya/UMT/blob/39263e650c25e35def676313b10f8ed0432b798e/package/main/src/Validate/parseEmail.ts#L22)
+Defined in: [Validate/parseEmail.ts:22](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Validate/parseEmail.ts#L22)

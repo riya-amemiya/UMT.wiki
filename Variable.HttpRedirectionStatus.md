@@ -4,7 +4,7 @@
 
 > `const` **HttpRedirectionStatus**: `object`
 
-Defined in: [Consts/httpStatus/httpRedirectionStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Consts/httpStatus/httpRedirectionStatus.ts#L7)
+Defined in: [Consts/httpStatus/httpRedirectionStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Consts/httpStatus/httpRedirectionStatus.ts#L7)
 
 HTTP 3xx Redirection Status Codes
 Indicates that further action needs to be taken by the user agent in order to fulfill the request

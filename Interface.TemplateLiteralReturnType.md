@@ -2,7 +2,7 @@
 
 # Interface: TemplateLiteralReturnType\<T\>
 
-Defined in: [Validate/templateLiteral/core.ts:61](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/templateLiteral/core.ts#L61)
+Defined in: [Validate/templateLiteral/core.ts:65](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Validate/templateLiteral/core.ts#L65)
 
 Return type produced by a `templateLiteral` validator. Preserves the
 literal template string type through the `type` field so consumers like
@@ -22,7 +22,7 @@ The inferred template literal type
 
 > **message**: `string`
 
-Defined in: [Validate/templateLiteral/core.ts:63](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/templateLiteral/core.ts#L63)
+Defined in: [Validate/templateLiteral/core.ts:67](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Validate/templateLiteral/core.ts#L67)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [Validate/templateLiteral/core.ts:63](https://github.com/riya-amemiy
 
 > **type**: `T`
 
-Defined in: [Validate/templateLiteral/core.ts:64](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/templateLiteral/core.ts#L64)
+Defined in: [Validate/templateLiteral/core.ts:68](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Validate/templateLiteral/core.ts#L68)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: [Validate/templateLiteral/core.ts:64](https://github.com/riya-amemiy
 
 > **validate**: `boolean`
 
-Defined in: [Validate/templateLiteral/core.ts:62](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/templateLiteral/core.ts#L62)
+Defined in: [Validate/templateLiteral/core.ts:66](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Validate/templateLiteral/core.ts#L66)

@@ -4,7 +4,7 @@
 
 > **partial**\<`T`\>(`validator`, `message?`): [`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<[`PartialShape`](../wiki/TypeAlias.PartialShape)\<`T`\>\>
 
-Defined in: [Validate/object/partial.ts:32](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/Validate/object/partial.ts#L32)
+Defined in: [Validate/object/partial.ts:32](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Validate/object/partial.ts#L32)
 
 Wraps every property validator of `validator` with `optional()`. Validators
 that are already optional are kept as-is so the wrapper stays idempotent.

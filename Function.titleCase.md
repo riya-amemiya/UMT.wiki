@@ -4,7 +4,7 @@
 
 > **titleCase**(`string_`): `string`
 
-Defined in: [String/titleCase.ts:12](https://github.com/riya-amemiya/UMT/blob/ee0086178393bc18d7a6a3fb90943499bff291a5/package/main/src/String/titleCase.ts#L12)
+Defined in: [String/titleCase.ts:12](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/String/titleCase.ts#L12)
 
 Converts a string to Title Case (each word capitalized, separated by spaces).
 
