@@ -2,9 +2,9 @@
 
 # Function: omit\_()
 
-> **omit\_**\<`T`, `K`\>(`validator`, `keys`, `message?`): [`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<`Omit`\<`T`, `K`\[`number`\]\>\>
+> **omit\_**\<`T`, `K`\>(`validator`, `keys`, `message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<[`InferObject`](../wiki/TypeAlias.InferObject)\<`Omit`\<`T`, `K`\[`number`\]\>\>\> & `object` & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<[`InferObject`](../wiki/TypeAlias.InferObject)\<`Omit`\<`T`, `K`\[`number`\]\>\>, [`InferObject`](../wiki/TypeAlias.InferObject)\<`Omit`\<`T`, `K`\[`number`\]\>\>\>
 
-Defined in: [Validate/object/omit.ts:24](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Validate/object/omit.ts#L24)
+Defined in: [Validate/object/omit.ts:30](https://github.com/riya-amemiya/UMT/blob/9be9ea844af24d78472a0bdf14c68f8a0884c4cc/package/main/src/Validate/object/omit.ts#L30)
 
 Removes the given keys from an existing object validator and returns a new
 object validator covering the remaining keys.
@@ -45,6 +45,6 @@ Custom error message for the omitted validator
 
 ## Returns
 
-[`ObjectValidator`](../wiki/TypeAlias.ObjectValidator)\<`Omit`\<`T`, `K`\[`number`\]\>\>
+(`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<[`InferObject`](../wiki/TypeAlias.InferObject)\<`Omit`\<`T`, `K`\[`number`\]\>\>\> & `object` & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<[`InferObject`](../wiki/TypeAlias.InferObject)\<`Omit`\<`T`, `K`\[`number`\]\>\>, [`InferObject`](../wiki/TypeAlias.InferObject)\<`Omit`\<`T`, `K`\[`number`\]\>\>\>
 
 - New validator without omitted keys
