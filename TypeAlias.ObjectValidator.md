@@ -1,10 +1,10 @@
 [umt](../wiki/globals) / ObjectValidator
 
-# Type Alias: ObjectValidator\<T, U\>
+# Type Alias: ObjectValidator\<T\>
 
-> **ObjectValidator**\<`T`, `U`\> = (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`{ [key in keyof PickPartial<U, OptionalKeys<U>>]: PickPartial<U, OptionalKeys<U>>[key] }`\> & `object`
+> **ObjectValidator**\<`T`\> = (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<[`InferObject`](../wiki/TypeAlias.InferObject)\<`T`\>\> & `object`
 
-Defined in: [Validate/object/core.ts:31](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Validate/object/core.ts#L31)
+Defined in: [Validate/object/core.ts:55](https://github.com/riya-amemiya/UMT/blob/331dd73174baf2e046cda603a5c1a838f76cdea3/package/main/src/Validate/object/core.ts#L55)
 
 Object validator augmented with the original `shape` map. The shape map is
 exposed so derived helpers such as `pick()`, `omit()`, `partial()`, and
@@ -21,7 +21,3 @@ exposed so derived helpers such as `pick()`, `omit()`, `partial()`, and
 ### T
 
 `T` *extends* [`ObjectShape`](../wiki/Interface.ObjectShape)
-
-### U
-
-`U` = `{ [key in keyof T]: ValidateType<ReturnType<T[key]>["type"]> }`
