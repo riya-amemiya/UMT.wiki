@@ -4,7 +4,7 @@
 
 > **prime**(`message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`number`\>
 
-Defined in: [Validate/number/prime.ts:14](https://github.com/riya-amemiya/UMT/blob/22c2422bf00923101b15ee2961d2ddbe6112cd7c/package/main/src/Validate/number/prime.ts#L14)
+Defined in: [Validate/number/prime.ts:14](https://github.com/riya-amemiya/UMT/blob/14187c18b1075ef54d569c854a836376d3d07c82/package/main/src/Validate/number/prime.ts#L14)
 
 Creates a validator for checking if a number is prime
 

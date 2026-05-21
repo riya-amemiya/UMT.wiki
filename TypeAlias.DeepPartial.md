@@ -4,7 +4,7 @@
 
 > **DeepPartial**\<`T`\> = `T` *extends* `Record`\<`PropertyKey`, `any`\> ? `{ [P in keyof T]?: DeepPartial<T[P]> }` : `T`
 
-Defined in: [types/logic/deepPartial.ts:36](https://github.com/riya-amemiya/UMT/blob/22c2422bf00923101b15ee2961d2ddbe6112cd7c/package/main/src/types/logic/deepPartial.ts#L36)
+Defined in: [types/logic/deepPartial.ts:36](https://github.com/riya-amemiya/UMT/blob/14187c18b1075ef54d569c854a836376d3d07c82/package/main/src/types/logic/deepPartial.ts#L36)
 
 Recursively makes all properties in T optional, including nested objects.
 Unlike TypeScript's built-in Partial<T> which only affects top-level properties,

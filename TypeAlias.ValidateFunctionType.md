@@ -4,7 +4,7 @@
 
 > **ValidateFunctionType**\<`T`\> = (`value`) => `boolean`
 
-Defined in: [Validate/type.ts:56](https://github.com/riya-amemiya/UMT/blob/22c2422bf00923101b15ee2961d2ddbe6112cd7c/package/main/src/Validate/type.ts#L56)
+Defined in: [Validate/type.ts:56](https://github.com/riya-amemiya/UMT/blob/14187c18b1075ef54d569c854a836376d3d07c82/package/main/src/Validate/type.ts#L56)
 
 Type for validation functions that take a value and return a boolean
 
