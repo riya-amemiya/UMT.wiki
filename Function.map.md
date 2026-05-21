@@ -4,7 +4,7 @@
 
 > **map**\<`KV`, `VV`, `K`, `V`\>(`keyValidator?`, `valueValidator?`, `message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`Map`\<`K`, `V`\>\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`Map`\<`K`, `V`\>, `Map`\<`K`, `V`\>\>
 
-Defined in: [Validate/map/core.ts:32](https://github.com/riya-amemiya/UMT/blob/b515086ce31c2138236c62e4601e455b29eeb8cb/package/main/src/Validate/map/core.ts#L32)
+Defined in: [Validate/map/core.ts:32](https://github.com/riya-amemiya/UMT/blob/22c2422bf00923101b15ee2961d2ddbe6112cd7c/package/main/src/Validate/map/core.ts#L32)
 
 Creates a Map validator. The validator can optionally accept per-entry key
 and value validators that are applied to every entry of the map. When the
