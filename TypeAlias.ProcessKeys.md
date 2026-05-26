@@ -4,7 +4,7 @@
 
 > **ProcessKeys**\<`T`, `K`\> = `{ [I in keyof K]: K[I] extends string ? ConstructNestedObject<K[I], GetValueAtPath<T, K[I]>> : never }`\[`number`\]
 
-Defined in: [types/object/pickDeep.ts:28](https://github.com/riya-amemiya/UMT/blob/14187c18b1075ef54d569c854a836376d3d07c82/package/main/src/types/object/pickDeep.ts#L28)
+Defined in: [types/object/pickDeep.ts:28](https://github.com/riya-amemiya/UMT/blob/98c94577ded278a7d31379e1d80499b366b4a8e4/package/main/src/types/object/pickDeep.ts#L28)
 
 ## Type Parameters
 

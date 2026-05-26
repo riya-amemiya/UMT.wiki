@@ -1,10 +1,10 @@
-[umt](../wiki/globals) / instanceof\_
+[umt](../wiki/globals) / instanceOf
 
-# Function: instanceof\_()
+# Function: instanceOf()
 
-> **instanceof\_**\<`T`\>(`classConstructor`, `message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`T`\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`T`, `T`\>
+> **instanceOf**\<`T`\>(`classConstructor`, `message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`T`\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`T`, `T`\>
 
-Defined in: [Validate/instanceof/core.ts:26](https://github.com/riya-amemiya/UMT/blob/14187c18b1075ef54d569c854a836376d3d07c82/package/main/src/Validate/instanceof/core.ts#L26)
+Defined in: [Validate/instanceof/core.ts:26](https://github.com/riya-amemiya/UMT/blob/98c94577ded278a7d31379e1d80499b366b4a8e4/package/main/src/Validate/instanceof/core.ts#L26)
 
 Creates a validator that checks whether a value is an instance of the given
 constructor. Subclasses of the constructor satisfy the validator, matching

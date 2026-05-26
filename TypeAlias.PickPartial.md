@@ -4,7 +4,7 @@
 
 > **PickPartial**\<`T`, `K`\> = `Omit`\<`T`, `K`\> & `Partial`\<`Pick`\<`T`, `K`\>\>
 
-Defined in: [types/object/pickPartial.ts:6](https://github.com/riya-amemiya/UMT/blob/14187c18b1075ef54d569c854a836376d3d07c82/package/main/src/types/object/pickPartial.ts#L6)
+Defined in: [types/object/pickPartial.ts:6](https://github.com/riya-amemiya/UMT/blob/98c94577ded278a7d31379e1d80499b366b4a8e4/package/main/src/types/object/pickPartial.ts#L6)
 
 Makes specified keys optional in an object type
 
