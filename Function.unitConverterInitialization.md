@@ -4,7 +4,7 @@
 
 > **unitConverterInitialization**\<`T`, `K`\>(`toBaseUnitRatios`): (`value`, `from`, `to`) => `number`
 
-Defined in: [Unit/unitConverterInitialization.ts:20](https://github.com/riya-amemiya/UMT/blob/98c94577ded278a7d31379e1d80499b366b4a8e4/package/main/src/Unit/unitConverterInitialization.ts#L20)
+Defined in: [Unit/unitConverterInitialization.ts:20](https://github.com/riya-amemiya/UMT/blob/e691e0ef648ea1fb0ea7351351e57dc72a2359f1/package/main/src/Unit/unitConverterInitialization.ts#L20)
 
 Unit converter initialization function
 Creates a converter function that can convert between different units using base unit ratios

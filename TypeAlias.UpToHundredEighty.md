@@ -4,4 +4,4 @@
 
 > **UpToHundredEighty** = `170` \| `171` \| `172` \| `173` \| `174` \| `175` \| `176` \| `177` \| `178` \| `179` \| `180`
 
-Defined in: [types/int/upToHundredEighty.ts:1](https://github.com/riya-amemiya/UMT/blob/98c94577ded278a7d31379e1d80499b366b4a8e4/package/main/src/types/int/upToHundredEighty.ts#L1)
+Defined in: [types/int/upToHundredEighty.ts:1](https://github.com/riya-amemiya/UMT/blob/e691e0ef648ea1fb0ea7351351e57dc72a2359f1/package/main/src/types/int/upToHundredEighty.ts#L1)

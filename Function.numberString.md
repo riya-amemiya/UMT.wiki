@@ -4,7 +4,7 @@
 
 > **numberString**(`message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
 
-Defined in: [Validate/string/numberString.ts:14](https://github.com/riya-amemiya/UMT/blob/98c94577ded278a7d31379e1d80499b366b4a8e4/package/main/src/Validate/string/numberString.ts#L14)
+Defined in: [Validate/string/numberString.ts:14](https://github.com/riya-amemiya/UMT/blob/e691e0ef648ea1fb0ea7351351e57dc72a2359f1/package/main/src/Validate/string/numberString.ts#L14)
 
 Creates a validator for checking if a string represents a valid number
 
