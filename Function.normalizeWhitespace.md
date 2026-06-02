@@ -4,7 +4,7 @@
 
 > **normalizeWhitespace**(`string_`): `string`
 
-Defined in: [String/normalizeWhitespace.ts:10](https://github.com/riya-amemiya/UMT/blob/ea0876a68c4117e777efcd16c7c979a34b2a8e30/package/main/src/String/normalizeWhitespace.ts#L10)
+Defined in: [String/normalizeWhitespace.ts:10](https://github.com/riya-amemiya/UMT/blob/1eaec0f1091c10d041baeb72b9dd83ee75831c8e/package/main/src/String/normalizeWhitespace.ts#L10)
 
 Collapses consecutive whitespace characters into a single space and trims
 the result. Unlike `deleteSpaces`, which removes all whitespace, this keeps

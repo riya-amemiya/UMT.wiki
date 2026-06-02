@@ -4,7 +4,7 @@
 
 > **Decimal4bitTobinary**\<`X`\> = `X` *extends* `"0"` ? `"0000"` : `X` *extends* `"1"` ? `"0001"` : `X` *extends* `"2"` ? `"0010"` : `X` *extends* `"3"` ? `"0011"` : `X` *extends* `"4"` ? `"0100"` : `X` *extends* `"5"` ? `"0101"` : `X` *extends* `"6"` ? `"0110"` : `X` *extends* `"7"` ? `"0111"` : `X` *extends* `"8"` ? `"1000"` : `X` *extends* `"9"` ? `"1001"` : ... *extends* ... ? ... : ...
 
-Defined in: [types/logic/decimal4bitTobinary.ts:2](https://github.com/riya-amemiya/UMT/blob/ea0876a68c4117e777efcd16c7c979a34b2a8e30/package/main/src/types/logic/decimal4bitTobinary.ts#L2)
+Defined in: [types/logic/decimal4bitTobinary.ts:2](https://github.com/riya-amemiya/UMT/blob/1eaec0f1091c10d041baeb72b9dd83ee75831c8e/package/main/src/types/logic/decimal4bitTobinary.ts#L2)
 
 ## Type Parameters
 

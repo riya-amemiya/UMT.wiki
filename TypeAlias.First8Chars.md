@@ -4,7 +4,7 @@
 
 > **First8Chars**\<`S`, `T`\> = `T`\[`"length"`\] *extends* `8` ? `T` *extends* \[infer C1, infer C2, infer C3, infer C4, infer C5, infer C6, infer C7, infer C8, `...unknown[]`\] ? `` `${C1 & string}${C2 & string}${C3 & string}${C4 & string}${C5 & string}${C6 & string}${C7 & string}${C8 & string}` `` : `never` : `S` *extends* `` `${infer Head}${infer Rest}` `` ? `First8Chars`\<`Rest`, \[`...T`, `Head`\]\> : `never`
 
-Defined in: [types/logic/first8Chars.ts:2](https://github.com/riya-amemiya/UMT/blob/ea0876a68c4117e777efcd16c7c979a34b2a8e30/package/main/src/types/logic/first8Chars.ts#L2)
+Defined in: [types/logic/first8Chars.ts:2](https://github.com/riya-amemiya/UMT/blob/1eaec0f1091c10d041baeb72b9dd83ee75831c8e/package/main/src/types/logic/first8Chars.ts#L2)
 
 ## Type Parameters
 

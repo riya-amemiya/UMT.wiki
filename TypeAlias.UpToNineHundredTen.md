@@ -4,4 +4,4 @@
 
 > **UpToNineHundredTen** = `900` \| `901` \| `902` \| `903` \| `904` \| `905` \| `906` \| `907` \| `908` \| `909` \| `910`
 
-Defined in: [types/int/upToNineHundredTen.ts:1](https://github.com/riya-amemiya/UMT/blob/ea0876a68c4117e777efcd16c7c979a34b2a8e30/package/main/src/types/int/upToNineHundredTen.ts#L1)
+Defined in: [types/int/upToNineHundredTen.ts:1](https://github.com/riya-amemiya/UMT/blob/1eaec0f1091c10d041baeb72b9dd83ee75831c8e/package/main/src/types/int/upToNineHundredTen.ts#L1)

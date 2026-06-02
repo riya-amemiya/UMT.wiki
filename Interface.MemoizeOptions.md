@@ -2,7 +2,7 @@
 
 # Interface: MemoizeOptions\<K\>
 
-Defined in: [Function/memoize.ts:4](https://github.com/riya-amemiya/UMT/blob/ea0876a68c4117e777efcd16c7c979a34b2a8e30/package/main/src/Function/memoize.ts#L4)
+Defined in: [Function/memoize.ts:4](https://github.com/riya-amemiya/UMT/blob/1eaec0f1091c10d041baeb72b9dd83ee75831c8e/package/main/src/Function/memoize.ts#L4)
 
 Options for the memoize function.
 
@@ -18,7 +18,7 @@ Options for the memoize function.
 
 > `optional` **maxSize?**: `number`
 
-Defined in: [Function/memoize.ts:6](https://github.com/riya-amemiya/UMT/blob/ea0876a68c4117e777efcd16c7c979a34b2a8e30/package/main/src/Function/memoize.ts#L6)
+Defined in: [Function/memoize.ts:6](https://github.com/riya-amemiya/UMT/blob/1eaec0f1091c10d041baeb72b9dd83ee75831c8e/package/main/src/Function/memoize.ts#L6)
 
 Maximum number of entries to store in the cache.
 
@@ -28,7 +28,7 @@ Maximum number of entries to store in the cache.
 
 > `optional` **resolver?**: (...`arguments_`) => `K`
 
-Defined in: [Function/memoize.ts:8](https://github.com/riya-amemiya/UMT/blob/ea0876a68c4117e777efcd16c7c979a34b2a8e30/package/main/src/Function/memoize.ts#L8)
+Defined in: [Function/memoize.ts:8](https://github.com/riya-amemiya/UMT/blob/1eaec0f1091c10d041baeb72b9dd83ee75831c8e/package/main/src/Function/memoize.ts#L8)
 
 Custom function to generate cache keys from arguments.
 

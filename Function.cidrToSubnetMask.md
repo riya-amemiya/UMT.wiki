@@ -4,7 +4,7 @@
 
 > **cidrToSubnetMask**(`cidr`): `string`
 
-Defined in: [IP/cidrToSubnetMask.ts:9](https://github.com/riya-amemiya/UMT/blob/ea0876a68c4117e777efcd16c7c979a34b2a8e30/package/main/src/IP/cidrToSubnetMask.ts#L9)
+Defined in: [IP/cidrToSubnetMask.ts:9](https://github.com/riya-amemiya/UMT/blob/1eaec0f1091c10d041baeb72b9dd83ee75831c8e/package/main/src/IP/cidrToSubnetMask.ts#L9)
 
 Converts CIDR notation to a subnet mask
 
