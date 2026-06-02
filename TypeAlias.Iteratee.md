@@ -4,7 +4,7 @@
 
 > **Iteratee**\<`T`\> = [`IterateeFunction`](../wiki/TypeAlias.IterateeFunction)\<`T`\> \| keyof `T`
 
-Defined in: [Object/keyBy.ts:3](https://github.com/riya-amemiya/UMT/blob/1eaec0f1091c10d041baeb72b9dd83ee75831c8e/package/main/src/Object/keyBy.ts#L3)
+Defined in: [Object/keyBy.ts:3](https://github.com/riya-amemiya/UMT/blob/8686c5a1a53d988070334ac68f22bc5344cc437e/package/main/src/Object/keyBy.ts#L3)
 
 ## Type Parameters
 

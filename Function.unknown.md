@@ -4,7 +4,7 @@
 
 > **unknown**(): (`value`) => [`UnknownReturnType`](../wiki/Interface.UnknownReturnType) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`unknown`, `unknown`\>
 
-Defined in: [Validate/unknown/core.ts:40](https://github.com/riya-amemiya/UMT/blob/1eaec0f1091c10d041baeb72b9dd83ee75831c8e/package/main/src/Validate/unknown/core.ts#L40)
+Defined in: [Validate/unknown/core.ts:40](https://github.com/riya-amemiya/UMT/blob/8686c5a1a53d988070334ac68f22bc5344cc437e/package/main/src/Validate/unknown/core.ts#L40)
 
 Creates a validator that accepts any value but typed as unknown
 
