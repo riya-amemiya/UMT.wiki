@@ -4,7 +4,7 @@
 
 > **attachStandard**\<`Input`, `Output`, `F`\>(`validator`): `F` & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`Input`, `Output`\>
 
-Defined in: [Validate/standardSchema.ts:118](https://github.com/riya-amemiya/UMT/blob/e691e0ef648ea1fb0ea7351351e57dc72a2359f1/package/main/src/Validate/standardSchema.ts#L118)
+Defined in: [Validate/standardSchema.ts:118](https://github.com/riya-amemiya/UMT/blob/684ca88f8d24e169f1e360c24a3c3e9734b6d88f/package/main/src/Validate/standardSchema.ts#L118)
 
 Attaches a Standard Schema V1 `~standard` property to a UMT validator
 function in place. The validator's existing call signature, attached

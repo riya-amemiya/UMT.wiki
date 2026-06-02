@@ -4,7 +4,7 @@
 
 > **fromBase64**(`base64String`): `string`
 
-Defined in: [String/fromBase64.ts:8](https://github.com/riya-amemiya/UMT/blob/e691e0ef648ea1fb0ea7351351e57dc72a2359f1/package/main/src/String/fromBase64.ts#L8)
+Defined in: [String/fromBase64.ts:8](https://github.com/riya-amemiya/UMT/blob/684ca88f8d24e169f1e360c24a3c3e9734b6d88f/package/main/src/String/fromBase64.ts#L8)
 
 Converts Base64 to string
 

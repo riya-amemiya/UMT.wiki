@@ -4,7 +4,7 @@
 
 > **pickBy**\<`T`\>(`object`, `predicate`): `Partial`\<`T`\>
 
-Defined in: [Object/pickBy.ts:11](https://github.com/riya-amemiya/UMT/blob/e691e0ef648ea1fb0ea7351351e57dc72a2359f1/package/main/src/Object/pickBy.ts#L11)
+Defined in: [Object/pickBy.ts:11](https://github.com/riya-amemiya/UMT/blob/684ca88f8d24e169f1e360c24a3c3e9734b6d88f/package/main/src/Object/pickBy.ts#L11)
 
 Creates a new object containing only entries for which the predicate returns true.
 
