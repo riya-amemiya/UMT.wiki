@@ -4,7 +4,7 @@
 
 > **ArrayReverse**\<`S`, `T`\> = `S` *extends* \[infer F, `...(infer R)`\] ? `ArrayReverse`\<`R`, \[`F`, `...T`\]\> : `T`
 
-Defined in: [types/logic/arrayReverse.ts:2](https://github.com/riya-amemiya/UMT/blob/e691e0ef648ea1fb0ea7351351e57dc72a2359f1/package/main/src/types/logic/arrayReverse.ts#L2)
+Defined in: [types/logic/arrayReverse.ts:2](https://github.com/riya-amemiya/UMT/blob/f1c51319cc32c774b828f77fc7d815e1a937bac7/package/main/src/types/logic/arrayReverse.ts#L2)
 
 ## Type Parameters
 
