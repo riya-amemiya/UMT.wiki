@@ -2,7 +2,7 @@
 
 # Interface: BigIntReturnType
 
-Defined in: [Validate/bigint/core.ts:18](https://github.com/riya-amemiya/UMT/blob/8686c5a1a53d988070334ac68f22bc5344cc437e/package/main/src/Validate/bigint/core.ts#L18)
+Defined in: [Validate/bigint/core.ts:18](https://github.com/riya-amemiya/UMT/blob/6e8545507feda6c84bce7e6c04e7d5df8aef3974/package/main/src/Validate/bigint/core.ts#L18)
 
 Return type produced by a `bigint` validator. Structurally compatible with
 `ValidateCoreReturnType<bigint>`, but exposes the literal `"bigint"` tag
@@ -15,7 +15,7 @@ through the `type` field so `ValidateType<"bigint">` can map it back to the
 
 > **message**: `string`
 
-Defined in: [Validate/bigint/core.ts:20](https://github.com/riya-amemiya/UMT/blob/8686c5a1a53d988070334ac68f22bc5344cc437e/package/main/src/Validate/bigint/core.ts#L20)
+Defined in: [Validate/bigint/core.ts:20](https://github.com/riya-amemiya/UMT/blob/6e8545507feda6c84bce7e6c04e7d5df8aef3974/package/main/src/Validate/bigint/core.ts#L20)
 
 ***
 
@@ -23,7 +23,7 @@ Defined in: [Validate/bigint/core.ts:20](https://github.com/riya-amemiya/UMT/blo
 
 > **type**: `"bigint"`
 
-Defined in: [Validate/bigint/core.ts:21](https://github.com/riya-amemiya/UMT/blob/8686c5a1a53d988070334ac68f22bc5344cc437e/package/main/src/Validate/bigint/core.ts#L21)
+Defined in: [Validate/bigint/core.ts:21](https://github.com/riya-amemiya/UMT/blob/6e8545507feda6c84bce7e6c04e7d5df8aef3974/package/main/src/Validate/bigint/core.ts#L21)
 
 ***
 
@@ -31,4 +31,4 @@ Defined in: [Validate/bigint/core.ts:21](https://github.com/riya-amemiya/UMT/blo
 
 > **validate**: `boolean`
 
-Defined in: [Validate/bigint/core.ts:19](https://github.com/riya-amemiya/UMT/blob/8686c5a1a53d988070334ac68f22bc5344cc437e/package/main/src/Validate/bigint/core.ts#L19)
+Defined in: [Validate/bigint/core.ts:19](https://github.com/riya-amemiya/UMT/blob/6e8545507feda6c84bce7e6c04e7d5df8aef3974/package/main/src/Validate/bigint/core.ts#L19)
