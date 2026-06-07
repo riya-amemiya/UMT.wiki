@@ -4,7 +4,7 @@
 
 > **wordCount**(`string_`): `number`
 
-Defined in: [String/wordCount.ts:12](https://github.com/riya-amemiya/UMT/blob/6e8545507feda6c84bce7e6c04e7d5df8aef3974/package/main/src/String/wordCount.ts#L12)
+Defined in: [String/wordCount.ts:12](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/String/wordCount.ts#L12)
 
 Counts words in a string using the same boundaries as `words`.
 

@@ -4,7 +4,7 @@
 
 > **pickKeys**\<`T`, `K`\>(`validator`, `keys`, `message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<[`InferObject`](../wiki/TypeAlias.InferObject)\<`Pick`\<`T`, `K`\[`number`\]\>\>\> & `object` & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<[`InferObject`](../wiki/TypeAlias.InferObject)\<`Pick`\<`T`, `K`\[`number`\]\>\>, [`InferObject`](../wiki/TypeAlias.InferObject)\<`Pick`\<`T`, `K`\[`number`\]\>\>\>
 
-Defined in: [Validate/object/pickKeys.ts:30](https://github.com/riya-amemiya/UMT/blob/6e8545507feda6c84bce7e6c04e7d5df8aef3974/package/main/src/Validate/object/pickKeys.ts#L30)
+Defined in: [Validate/object/pickKeys.ts:30](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/Validate/object/pickKeys.ts#L30)
 
 Picks the given keys from an existing object validator and returns a new
 object validator covering only those keys.

@@ -4,7 +4,7 @@
 
 > **omit**\<`T`, `K`\>(`object`, ...`keys`): `Omit`\<`T`, `K`\>
 
-Defined in: [Object/omit.ts:7](https://github.com/riya-amemiya/UMT/blob/6e8545507feda6c84bce7e6c04e7d5df8aef3974/package/main/src/Object/omit.ts#L7)
+Defined in: [Object/omit.ts:7](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/Object/omit.ts#L7)
 
 Creates an object without the specified keys
 

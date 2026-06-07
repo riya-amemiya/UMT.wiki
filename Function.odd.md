@@ -4,7 +4,7 @@
 
 > **odd**(`message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`number`\>
 
-Defined in: [Validate/number/odd.ts:4](https://github.com/riya-amemiya/UMT/blob/6e8545507feda6c84bce7e6c04e7d5df8aef3974/package/main/src/Validate/number/odd.ts#L4)
+Defined in: [Validate/number/odd.ts:4](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/Validate/number/odd.ts#L4)
 
 ## Parameters
 

@@ -4,7 +4,7 @@
 
 > **uuid**(`versions?`, `message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
 
-Defined in: [Validate/string/uuid.ts:20](https://github.com/riya-amemiya/UMT/blob/6e8545507feda6c84bce7e6c04e7d5df8aef3974/package/main/src/Validate/string/uuid.ts#L20)
+Defined in: [Validate/string/uuid.ts:20](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/Validate/string/uuid.ts#L20)
 
 Creates a validator for checking if a string is a valid UUID
 

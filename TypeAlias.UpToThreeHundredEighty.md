@@ -4,4 +4,4 @@
 
 > **UpToThreeHundredEighty** = `370` \| `371` \| `372` \| `373` \| `374` \| `375` \| `376` \| `377` \| `378` \| `379` \| `380`
 
-Defined in: [types/int/upToThreeHundredEighty.ts:1](https://github.com/riya-amemiya/UMT/blob/6e8545507feda6c84bce7e6c04e7d5df8aef3974/package/main/src/types/int/upToThreeHundredEighty.ts#L1)
+Defined in: [types/int/upToThreeHundredEighty.ts:1](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/types/int/upToThreeHundredEighty.ts#L1)

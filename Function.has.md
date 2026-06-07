@@ -4,7 +4,9 @@
 
 > **has**\<`T`\>(`object`, `path`): `boolean`
 
-Defined in: [Object/has.ts:22](https://github.com/riya-amemiya/UMT/blob/6e8545507feda6c84bce7e6c04e7d5df8aef3974/package/main/src/Object/has.ts#L22)
+Defined in: [Object/has.ts:22](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/Object/has.ts#L22)
+
+Determines if an object has a specified path
 
 ## Type Parameters
 
@@ -18,10 +20,35 @@ Defined in: [Object/has.ts:22](https://github.com/riya-amemiya/UMT/blob/6e854550
 
 `T`
 
+Object to check
+
 ### path
 
 `string` \| `string`[]
 
+Path to check
+
 ## Returns
 
 `boolean`
+
+Returns true if path exists, false otherwise
+
+## Example
+
+```ts
+has({ a: { b: 1 } }, "a.b"); // true
+has({ a: { b: 1 } }, ["a", "b"]); // true
+has({ a: { b: 1 } }, "a.c"); // false
+```
+
+## Remarks
+
+**Prototype pollution warning:** This function does not filter out
+prototype-polluting keys (`__proto__`, `constructor`, `prototype`).
+If processing user-controlled input, sanitize with the appropriate
+`removePrototype*` helper before calling this function:
+- `removePrototype` — shallow sanitization of a single object
+- `removePrototypeDeep` — recursive sanitization of a single object (for deeply nested data)
+- `removePrototypeMap` — shallow sanitization of an array of objects
+- `removePrototypeMapDeep` — recursive sanitization of an array of objects (for deeply nested data)
