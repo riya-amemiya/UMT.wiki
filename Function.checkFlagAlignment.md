@@ -4,7 +4,7 @@
 
 > **checkFlagAlignment**\<`T`\>(`matrix`): `boolean`
 
-Defined in: [Array/checkFlagAlignment.ts:11](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/Array/checkFlagAlignment.ts#L11)
+Defined in: [Array/checkFlagAlignment.ts:11](https://github.com/riya-amemiya/UMT/blob/664fd7e69eae1ec418aa890264ad9672ca3a68e4/package/main/src/Array/checkFlagAlignment.ts#L11)
 
 Check if flags are aligned in any direction (horizontal, vertical, or diagonal)
 

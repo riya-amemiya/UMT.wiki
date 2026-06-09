@@ -4,7 +4,7 @@
 
 > **StandardSchemaV1InferInput**\<`Schema`\> = `NonNullable`\<`Schema`\[`"~standard"`\]\[`"types"`\]\>\[`"input"`\]
 
-Defined in: [Validate/standardSchema.ts:74](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/Validate/standardSchema.ts#L74)
+Defined in: [Validate/standardSchema.ts:74](https://github.com/riya-amemiya/UMT/blob/664fd7e69eae1ec418aa890264ad9672ca3a68e4/package/main/src/Validate/standardSchema.ts#L74)
 
 Infers the input type of a Standard Schema V1 implementation.
 

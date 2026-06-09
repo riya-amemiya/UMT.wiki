@@ -4,7 +4,7 @@
 
 > **markOptional**(`target`, `propertyKey`): `void`
 
-Defined in: [Decorator/markOptional.ts:8](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/Decorator/markOptional.ts#L8)
+Defined in: [Decorator/markOptional.ts:8](https://github.com/riya-amemiya/UMT/blob/664fd7e69eae1ec418aa890264ad9672ca3a68e4/package/main/src/Decorator/markOptional.ts#L8)
 
 Marks a field as accepting `undefined` without running its rules.
 

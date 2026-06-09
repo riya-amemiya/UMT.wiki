@@ -4,7 +4,7 @@
 
 > **Binary1bitNandParser**\<`X`, `Y`\> = `X` *extends* `"1"` ? `Y` *extends* `"1"` ? `"0"` : `"1"` : `"1"`
 
-Defined in: [types/logic/binary1bitNand.ts:7](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/types/logic/binary1bitNand.ts#L7)
+Defined in: [types/logic/binary1bitNand.ts:7](https://github.com/riya-amemiya/UMT/blob/664fd7e69eae1ec418aa890264ad9672ca3a68e4/package/main/src/types/logic/binary1bitNand.ts#L7)
 
 ## Type Parameters
 

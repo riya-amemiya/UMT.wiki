@@ -4,4 +4,4 @@
 
 > **UpToFourHundredSixty** = `450` \| `451` \| `452` \| `453` \| `454` \| `455` \| `456` \| `457` \| `458` \| `459` \| `460`
 
-Defined in: [types/int/upToFourHundredSixty.ts:1](https://github.com/riya-amemiya/UMT/blob/b4ab0d697754c9823152a1bf451fce7446120afa/package/main/src/types/int/upToFourHundredSixty.ts#L1)
+Defined in: [types/int/upToFourHundredSixty.ts:1](https://github.com/riya-amemiya/UMT/blob/664fd7e69eae1ec418aa890264ad9672ca3a68e4/package/main/src/types/int/upToFourHundredSixty.ts#L1)
