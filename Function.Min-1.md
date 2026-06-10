@@ -4,7 +4,7 @@
 
 > **Min**(`minimum`): (`target`, `propertyKey`) => `void`
 
-Defined in: [Decorator/Min.ts:19](https://github.com/riya-amemiya/UMT/blob/664fd7e69eae1ec418aa890264ad9672ca3a68e4/package/main/src/Decorator/Min.ts#L19)
+Defined in: [Decorator/Min.ts:19](https://github.com/riya-amemiya/UMT/blob/f37f69c2b5026fb6cc43b1ea1670ddb45cba59b1/package/main/src/Decorator/Min.ts#L19)
 
 Property decorator factory that requires a numeric field to be greater than
 or equal to `minimum`. Non-numeric values fail. Reuses the existing
