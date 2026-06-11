@@ -4,4 +4,4 @@
 
 > **DoubleDigitInt** = [`UpToTwenty`](../wiki/TypeAlias.UpToTwenty) \| [`UpToThirty`](../wiki/TypeAlias.UpToThirty) \| [`UpToForty`](../wiki/TypeAlias.UpToForty) \| [`UpToFifty`](../wiki/TypeAlias.UpToFifty) \| [`UpToSixty`](../wiki/TypeAlias.UpToSixty) \| [`UpToSeventy`](../wiki/TypeAlias.UpToSeventy) \| [`UpToEighty`](../wiki/TypeAlias.UpToEighty) \| [`UpToNinety`](../wiki/TypeAlias.UpToNinety) \| [`UpToNinetyNine`](../wiki/TypeAlias.UpToNinetyNine)
 
-Defined in: [types/int/doubleDigitInt.ts:11](https://github.com/riya-amemiya/UMT/blob/f37f69c2b5026fb6cc43b1ea1670ddb45cba59b1/package/main/src/types/int/doubleDigitInt.ts#L11)
+Defined in: [types/int/doubleDigitInt.ts:11](https://github.com/riya-amemiya/UMT/blob/96b1ea6ed35f4fdd0e954671128bebf09f3db2a4/package/main/src/types/int/doubleDigitInt.ts#L11)
