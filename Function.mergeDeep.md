@@ -4,7 +4,7 @@
 
 > **mergeDeep**\<`T`, `U`\>(`target`, ...`sources`): `T` & [`UnionToIntersection`](../wiki/TypeAlias.UnionToIntersection)\<`U`\[`number`\]\>
 
-Defined in: [Object/mergeDeep.ts:60](https://github.com/riya-amemiya/UMT/blob/57cf8ae0a9746b1dc15ce08952efdc377c86abd8/package/main/src/Object/mergeDeep.ts#L60)
+Defined in: [Object/mergeDeep.ts:60](https://github.com/riya-amemiya/UMT/blob/b9db4963576a0bd298997e026b04dffea7eb905a/package/main/src/Object/mergeDeep.ts#L60)
 
 Deeply merges multiple objects into a single object
 
