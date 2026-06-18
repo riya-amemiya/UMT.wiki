@@ -2,7 +2,7 @@
 
 # Interface: ThrottledAsyncFunction()\<A, R\>
 
-Defined in: [Async/throttleAsync.ts:1](https://github.com/riya-amemiya/UMT/blob/3500b7d69e5096dc1c925d8c5ae6a02d02461057/package/main/src/Async/throttleAsync.ts#L1)
+Defined in: [Async/throttleAsync.ts:1](https://github.com/riya-amemiya/UMT/blob/57cf8ae0a9746b1dc15ce08952efdc377c86abd8/package/main/src/Async/throttleAsync.ts#L1)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [Async/throttleAsync.ts:1](https://github.com/riya-amemiya/UMT/blob/
 
 > **ThrottledAsyncFunction**(...`arguments_`): `Promise`\<`R`\>
 
-Defined in: [Async/throttleAsync.ts:2](https://github.com/riya-amemiya/UMT/blob/3500b7d69e5096dc1c925d8c5ae6a02d02461057/package/main/src/Async/throttleAsync.ts#L2)
+Defined in: [Async/throttleAsync.ts:2](https://github.com/riya-amemiya/UMT/blob/57cf8ae0a9746b1dc15ce08952efdc377c86abd8/package/main/src/Async/throttleAsync.ts#L2)
 
 ## Parameters
 
@@ -34,7 +34,7 @@ Defined in: [Async/throttleAsync.ts:2](https://github.com/riya-amemiya/UMT/blob/
 
 > **cancel**: () => `void`
 
-Defined in: [Async/throttleAsync.ts:3](https://github.com/riya-amemiya/UMT/blob/3500b7d69e5096dc1c925d8c5ae6a02d02461057/package/main/src/Async/throttleAsync.ts#L3)
+Defined in: [Async/throttleAsync.ts:3](https://github.com/riya-amemiya/UMT/blob/57cf8ae0a9746b1dc15ce08952efdc377c86abd8/package/main/src/Async/throttleAsync.ts#L3)
 
 #### Returns
 

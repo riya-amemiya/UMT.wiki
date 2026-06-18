@@ -2,7 +2,7 @@
 
 # Interface: OneOfReturnType\<T\>
 
-Defined in: [Validate/string/oneOf.ts:23](https://github.com/riya-amemiya/UMT/blob/3500b7d69e5096dc1c925d8c5ae6a02d02461057/package/main/src/Validate/string/oneOf.ts#L23)
+Defined in: [Validate/string/oneOf.ts:23](https://github.com/riya-amemiya/UMT/blob/57cf8ae0a9746b1dc15ce08952efdc377c86abd8/package/main/src/Validate/string/oneOf.ts#L23)
 
 Return type produced by a `oneOf` validator. Structurally compatible with
 `ValidateCoreReturnType<unknown>`, but exposes the literal union via a
@@ -21,7 +21,7 @@ and `intersection()` without being collapsed by `ValidateType`.
 
 > **message**: `string`
 
-Defined in: [Validate/string/oneOf.ts:25](https://github.com/riya-amemiya/UMT/blob/3500b7d69e5096dc1c925d8c5ae6a02d02461057/package/main/src/Validate/string/oneOf.ts#L25)
+Defined in: [Validate/string/oneOf.ts:25](https://github.com/riya-amemiya/UMT/blob/57cf8ae0a9746b1dc15ce08952efdc377c86abd8/package/main/src/Validate/string/oneOf.ts#L25)
 
 ***
 
@@ -29,7 +29,7 @@ Defined in: [Validate/string/oneOf.ts:25](https://github.com/riya-amemiya/UMT/bl
 
 > **type**: [`LiteralBrand`](../wiki/TypeAlias.LiteralBrand)\<`T`\>
 
-Defined in: [Validate/string/oneOf.ts:26](https://github.com/riya-amemiya/UMT/blob/3500b7d69e5096dc1c925d8c5ae6a02d02461057/package/main/src/Validate/string/oneOf.ts#L26)
+Defined in: [Validate/string/oneOf.ts:26](https://github.com/riya-amemiya/UMT/blob/57cf8ae0a9746b1dc15ce08952efdc377c86abd8/package/main/src/Validate/string/oneOf.ts#L26)
 
 ***
 
@@ -37,4 +37,4 @@ Defined in: [Validate/string/oneOf.ts:26](https://github.com/riya-amemiya/UMT/bl
 
 > **validate**: `boolean`
 
-Defined in: [Validate/string/oneOf.ts:24](https://github.com/riya-amemiya/UMT/blob/3500b7d69e5096dc1c925d8c5ae6a02d02461057/package/main/src/Validate/string/oneOf.ts#L24)
+Defined in: [Validate/string/oneOf.ts:24](https://github.com/riya-amemiya/UMT/blob/57cf8ae0a9746b1dc15ce08952efdc377c86abd8/package/main/src/Validate/string/oneOf.ts#L24)
