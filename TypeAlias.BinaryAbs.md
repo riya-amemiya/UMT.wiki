@@ -4,7 +4,7 @@
 
 > **BinaryAbs**\<`X`\> = `X` *extends* `` `${infer F}${infer _}` `` ? `F` *extends* `"1"` ? [`BinaryComplement`](../wiki/TypeAlias.BinaryComplement)\<`X`\> : `X` : `never`
 
-Defined in: [types/logic/binaryAbs.ts:4](https://github.com/riya-amemiya/UMT/blob/b9db4963576a0bd298997e026b04dffea7eb905a/package/main/src/types/logic/binaryAbs.ts#L4)
+Defined in: [types/logic/binaryAbs.ts:4](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/types/logic/binaryAbs.ts#L4)
 
 ## Type Parameters
 

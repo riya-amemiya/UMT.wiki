@@ -4,7 +4,7 @@
 
 > **ensureSuffix**(`string_`, `suffix`): `string`
 
-Defined in: [String/ensureSuffix.ts:11](https://github.com/riya-amemiya/UMT/blob/b9db4963576a0bd298997e026b04dffea7eb905a/package/main/src/String/ensureSuffix.ts#L11)
+Defined in: [String/ensureSuffix.ts:11](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/String/ensureSuffix.ts#L11)
 
 Ensures a string ends with the given suffix, appending it only when it is
 not already present.

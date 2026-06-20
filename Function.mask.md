@@ -4,7 +4,7 @@
 
 > **mask**(`string_`, `options?`): `string`
 
-Defined in: [String/mask.ts:21](https://github.com/riya-amemiya/UMT/blob/b9db4963576a0bd298997e026b04dffea7eb905a/package/main/src/String/mask.ts#L21)
+Defined in: [String/mask.ts:21](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/String/mask.ts#L21)
 
 Masks the middle portion of a string with a fill character, preserving the
 leading and trailing visible counts. Surrogate-pair safe.

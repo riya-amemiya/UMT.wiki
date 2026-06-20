@@ -2,7 +2,7 @@
 
 # Interface: ValidateReturnType\<T\>
 
-Defined in: [Validate/type.ts:46](https://github.com/riya-amemiya/UMT/blob/b9db4963576a0bd298997e026b04dffea7eb905a/package/main/src/Validate/type.ts#L46)
+Defined in: [Validate/type.ts:46](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Validate/type.ts#L46)
 
 Extended validation result type including type information and validation function
 
@@ -20,7 +20,7 @@ The type being validated
 
 > `optional` **message?**: `string`
 
-Defined in: [Validate/type.ts:49](https://github.com/riya-amemiya/UMT/blob/b9db4963576a0bd298997e026b04dffea7eb905a/package/main/src/Validate/type.ts#L49)
+Defined in: [Validate/type.ts:49](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Validate/type.ts#L49)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [Validate/type.ts:49](https://github.com/riya-amemiya/UMT/blob/b9db4
 
 > **type**: [`Types`](../wiki/TypeAlias.Types)\<`T`\>
 
-Defined in: [Validate/type.ts:47](https://github.com/riya-amemiya/UMT/blob/b9db4963576a0bd298997e026b04dffea7eb905a/package/main/src/Validate/type.ts#L47)
+Defined in: [Validate/type.ts:47](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Validate/type.ts#L47)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [Validate/type.ts:47](https://github.com/riya-amemiya/UMT/blob/b9db4
 
 > **validate**: [`ValidateFunctionType`](../wiki/TypeAlias.ValidateFunctionType)\<`T`\>
 
-Defined in: [Validate/type.ts:48](https://github.com/riya-amemiya/UMT/blob/b9db4963576a0bd298997e026b04dffea7eb905a/package/main/src/Validate/type.ts#L48)
+Defined in: [Validate/type.ts:48](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Validate/type.ts#L48)

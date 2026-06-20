@@ -4,7 +4,7 @@
 
 > **Formatter** = (`value`, ...`arguments_`) => `string`
 
-Defined in: [types/string/formatString/formatter.ts:13](https://github.com/riya-amemiya/UMT/blob/b9db4963576a0bd298997e026b04dffea7eb905a/package/main/src/types/string/formatString/formatter.ts#L13)
+Defined in: [types/string/formatString/formatter.ts:13](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/types/string/formatString/formatter.ts#L13)
 
 Function type for formatString formatter functions.
 

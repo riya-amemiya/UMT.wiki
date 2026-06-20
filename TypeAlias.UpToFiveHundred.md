@@ -4,4 +4,4 @@
 
 > **UpToFiveHundred** = `490` \| `491` \| `492` \| `493` \| `494` \| `495` \| `496` \| `497` \| `498` \| `499` \| `500`
 
-Defined in: [types/int/upToFiveHundred.ts:1](https://github.com/riya-amemiya/UMT/blob/b9db4963576a0bd298997e026b04dffea7eb905a/package/main/src/types/int/upToFiveHundred.ts#L1)
+Defined in: [types/int/upToFiveHundred.ts:1](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/types/int/upToFiveHundred.ts#L1)
