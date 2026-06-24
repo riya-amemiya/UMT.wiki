@@ -2,7 +2,7 @@
 
 # Interface: ThrottledFunction()\<T\>
 
-Defined in: [Function/throttle.ts:4](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Function/throttle.ts#L4)
+Defined in: [Function/throttle.ts:4](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/Function/throttle.ts#L4)
 
 A throttled function with a cancel method.
 
@@ -14,7 +14,7 @@ A throttled function with a cancel method.
 
 > **ThrottledFunction**(...`arguments_`): `void`
 
-Defined in: [Function/throttle.ts:7](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Function/throttle.ts#L7)
+Defined in: [Function/throttle.ts:7](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/Function/throttle.ts#L7)
 
 A throttled function with a cancel method.
 
@@ -34,7 +34,7 @@ A throttled function with a cancel method.
 
 > **cancel**: () => `void`
 
-Defined in: [Function/throttle.ts:9](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Function/throttle.ts#L9)
+Defined in: [Function/throttle.ts:9](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/Function/throttle.ts#L9)
 
 Cancels any pending throttled invocation.
 

@@ -2,7 +2,7 @@
 
 # Interface: StandardSchemaV1PathSegment
 
-Defined in: [Validate/standardSchema.ts:61](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Validate/standardSchema.ts#L61)
+Defined in: [Validate/standardSchema.ts:61](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/Validate/standardSchema.ts#L61)
 
 The path segment interface for nested issues.
 
@@ -12,4 +12,4 @@ The path segment interface for nested issues.
 
 > `readonly` **key**: `PropertyKey`
 
-Defined in: [Validate/standardSchema.ts:62](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Validate/standardSchema.ts#L62)
+Defined in: [Validate/standardSchema.ts:62](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/Validate/standardSchema.ts#L62)

@@ -4,7 +4,7 @@
 
 > **\_ValidateType2**\<`T`\> = `T` *extends* `"undefined"` ? `undefined` : `T` *extends* `"null"` ? `null` : `T`
 
-Defined in: [Validate/type.ts:80](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Validate/type.ts#L80)
+Defined in: [Validate/type.ts:80](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/Validate/type.ts#L80)
 
 ## Type Parameters
 

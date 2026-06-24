@@ -4,4 +4,4 @@
 
 > **UpToTwoHundredTen** = `200` \| `201` \| `202` \| `203` \| `204` \| `205` \| `206` \| `207` \| `208` \| `209` \| `210`
 
-Defined in: [types/int/upToTwoHundredTen.ts:1](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/types/int/upToTwoHundredTen.ts#L1)
+Defined in: [types/int/upToTwoHundredTen.ts:1](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/types/int/upToTwoHundredTen.ts#L1)

@@ -4,7 +4,7 @@
 
 > **ChunkArrayType**\<`T`, `N`\> = [`Chunk`](../wiki/TypeAlias.Chunk)\<`T`, `N`\>
 
-Defined in: [types/array/chunk.ts:18](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/types/array/chunk.ts#L18)
+Defined in: [types/array/chunk.ts:18](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/types/array/chunk.ts#L18)
 
 ## Type Parameters
 

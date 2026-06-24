@@ -4,7 +4,7 @@
 
 > **calculatorInitialization**\<`T`\>(`exchange`): (`x`) => `string`
 
-Defined in: [Math/calculator/calculatorInitialization.ts:10](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Math/calculator/calculatorInitialization.ts#L10)
+Defined in: [Math/calculator/calculatorInitialization.ts:10](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/Math/calculator/calculatorInitialization.ts#L10)
 
 Initializes a calculator function with exchange rates
 

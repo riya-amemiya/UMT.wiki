@@ -4,7 +4,7 @@
 
 > **isValueNaN**(`value`, `loose?`): `boolean`
 
-Defined in: [Validate/isValueNaN.ts:12](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Validate/isValueNaN.ts#L12)
+Defined in: [Validate/isValueNaN.ts:12](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/Validate/isValueNaN.ts#L12)
 
 Determines if a value is NaN
 

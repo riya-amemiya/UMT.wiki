@@ -2,7 +2,7 @@
 
 # Class: TTLCache\<K, V\>
 
-Defined in: [DataStructure/ttlCache.ts:39](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/DataStructure/ttlCache.ts#L39)
+Defined in: [DataStructure/ttlCache.ts:39](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/ttlCache.ts#L39)
 
 A time-to-live (TTL) cache that automatically expires entries
 after a configured duration.
@@ -49,7 +49,7 @@ The type of cache values
 
 > **new TTLCache**\<`K`, `V`\>(`options`): `TTLCache`\<`K`, `V`\>
 
-Defined in: [DataStructure/ttlCache.ts:56](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/DataStructure/ttlCache.ts#L56)
+Defined in: [DataStructure/ttlCache.ts:56](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/ttlCache.ts#L56)
 
 Creates a new TTLCache instance.
 
@@ -82,7 +82,7 @@ const cache = new TTLCache<string, number>({
 
 > **get** **size**(): `number`
 
-Defined in: [DataStructure/ttlCache.ts:73](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/DataStructure/ttlCache.ts#L73)
+Defined in: [DataStructure/ttlCache.ts:73](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/ttlCache.ts#L73)
 
 Returns the number of entries in the cache
 (including potentially expired entries).
@@ -107,7 +107,7 @@ The current number of entries
 
 > **clear**(): `void`
 
-Defined in: [DataStructure/ttlCache.ts:188](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/DataStructure/ttlCache.ts#L188)
+Defined in: [DataStructure/ttlCache.ts:188](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/ttlCache.ts#L188)
 
 Removes all entries from the cache.
 
@@ -130,7 +130,7 @@ console.log(cache.size); // 0
 
 > **delete**(`key`): `boolean`
 
-Defined in: [DataStructure/ttlCache.ts:173](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/DataStructure/ttlCache.ts#L173)
+Defined in: [DataStructure/ttlCache.ts:173](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/ttlCache.ts#L173)
 
 Removes an entry from the cache by key.
 
@@ -163,7 +163,7 @@ cache.delete("b"); // false
 
 > **get**(`key`): `V` \| `undefined`
 
-Defined in: [DataStructure/ttlCache.ts:90](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/DataStructure/ttlCache.ts#L90)
+Defined in: [DataStructure/ttlCache.ts:90](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/ttlCache.ts#L90)
 
 Retrieves a value by key. Returns undefined if the key
 does not exist or has expired.
@@ -196,7 +196,7 @@ cache.get("a"); // 1
 
 > **has**(`key`): `boolean`
 
-Defined in: [DataStructure/ttlCache.ts:148](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/DataStructure/ttlCache.ts#L148)
+Defined in: [DataStructure/ttlCache.ts:148](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/ttlCache.ts#L148)
 
 Checks whether a non-expired key exists in the cache.
 Removes the entry if it has expired.
@@ -230,7 +230,7 @@ cache.has("b"); // false
 
 > **set**(`key`, `value`, `ttl?`): `void`
 
-Defined in: [DataStructure/ttlCache.ts:117](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/DataStructure/ttlCache.ts#L117)
+Defined in: [DataStructure/ttlCache.ts:117](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/ttlCache.ts#L117)
 
 Inserts or updates a key-value pair with an optional TTL override.
 If maxSize is configured and the cache is full, the oldest entry
