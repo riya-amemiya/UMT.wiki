@@ -4,7 +4,7 @@
 
 > **flexibleNumberConversion**(`value`): `number`
 
-Defined in: [Math/flexibleNumberConversion.ts:28](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/Math/flexibleNumberConversion.ts#L28)
+Defined in: [Math/flexibleNumberConversion.ts:28](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/Math/flexibleNumberConversion.ts#L28)
 
 Flexible function to convert various inputs to numbers whenever possible
 

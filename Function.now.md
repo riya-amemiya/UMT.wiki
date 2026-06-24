@@ -4,7 +4,7 @@
 
 > **now**(`timeDifference?`): `Date`
 
-Defined in: [Date/now.ts:13](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Date/now.ts#L13)
+Defined in: [Date/now.ts:13](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/Date/now.ts#L13)
 
 Get the current time with a specified UTC offset, regardless of the local timezone
 

@@ -4,7 +4,7 @@
 
 > **buildUrl**(`base`, `parameters?`): `string`
 
-Defined in: [URL/buildUrl.ts:27](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/URL/buildUrl.ts#L27)
+Defined in: [URL/buildUrl.ts:27](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/URL/buildUrl.ts#L27)
 
 Builds a URL with query parameters appended.
 

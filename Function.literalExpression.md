@@ -4,7 +4,7 @@
 
 > **literalExpression**(`x`): `string`
 
-Defined in: [Math/calculator/literalExpression.ts:13](https://github.com/riya-amemiya/UMT/blob/cfb06290b06982bcfe05954bb3519fffd606724d/package/main/src/Math/calculator/literalExpression.ts#L13)
+Defined in: [Math/calculator/literalExpression.ts:13](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/Math/calculator/literalExpression.ts#L13)
 
 Solves literal equations with variables
 

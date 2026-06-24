@@ -2,7 +2,7 @@
 
 # Class: LRUCache\<K, V\>
 
-Defined in: [DataStructure/lruCache.ts:39](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/lruCache.ts#L39)
+Defined in: [DataStructure/lruCache.ts:39](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/DataStructure/lruCache.ts#L39)
 
 A Least Recently Used (LRU) cache implementation
 using a Map for O(1) get/set operations.
@@ -59,7 +59,7 @@ The type of cache values
 
 > **new LRUCache**\<`K`, `V`\>(`capacity`): `LRUCache`\<`K`, `V`\>
 
-Defined in: [DataStructure/lruCache.ts:52](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/lruCache.ts#L52)
+Defined in: [DataStructure/lruCache.ts:52](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/DataStructure/lruCache.ts#L52)
 
 Creates a new LRUCache instance.
 
@@ -89,7 +89,7 @@ const cache = new LRUCache<string, number>(100);
 
 > **get** **size**(): `number`
 
-Defined in: [DataStructure/lruCache.ts:67](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/lruCache.ts#L67)
+Defined in: [DataStructure/lruCache.ts:67](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/DataStructure/lruCache.ts#L67)
 
 Returns the number of entries in the cache.
 
@@ -113,7 +113,7 @@ The current number of cached entries
 
 > **clear**(): `void`
 
-Defined in: [DataStructure/lruCache.ts:165](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/lruCache.ts#L165)
+Defined in: [DataStructure/lruCache.ts:165](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/DataStructure/lruCache.ts#L165)
 
 Removes all entries from the cache.
 
@@ -137,7 +137,7 @@ console.log(cache.size); // 0
 
 > **delete**(`key`): `boolean`
 
-Defined in: [DataStructure/lruCache.ts:149](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/lruCache.ts#L149)
+Defined in: [DataStructure/lruCache.ts:149](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/DataStructure/lruCache.ts#L149)
 
 Removes an entry from the cache by key.
 
@@ -170,7 +170,7 @@ cache.delete("b"); // false
 
 > **get**(`key`): `V` \| `undefined`
 
-Defined in: [DataStructure/lruCache.ts:84](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/lruCache.ts#L84)
+Defined in: [DataStructure/lruCache.ts:84](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/DataStructure/lruCache.ts#L84)
 
 Retrieves a value by key and marks it as most recently used.
 
@@ -203,7 +203,7 @@ cache.get("b"); // undefined
 
 > **has**(`key`): `boolean`
 
-Defined in: [DataStructure/lruCache.ts:132](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/lruCache.ts#L132)
+Defined in: [DataStructure/lruCache.ts:132](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/DataStructure/lruCache.ts#L132)
 
 Checks whether a key exists in the cache.
 Does not affect the recently-used order.
@@ -237,7 +237,7 @@ cache.has("b"); // false
 
 > **set**(`key`, `value`): `void`
 
-Defined in: [DataStructure/lruCache.ts:109](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/DataStructure/lruCache.ts#L109)
+Defined in: [DataStructure/lruCache.ts:109](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/DataStructure/lruCache.ts#L109)
 
 Inserts or updates a key-value pair.
 If the cache is at capacity, the least recently used entry is evicted.

@@ -4,4 +4,4 @@
 
 > **PropertyName** = `string` \| `number` \| `symbol`
 
-Defined in: [Object/keyBy.ts:1](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/Object/keyBy.ts#L1)
+Defined in: [Object/keyBy.ts:1](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/Object/keyBy.ts#L1)

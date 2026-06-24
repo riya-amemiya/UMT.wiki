@@ -4,7 +4,7 @@
 
 > **isNullish**(`value`): value is null \| undefined
 
-Defined in: [Predicate/isNullish.ts:11](https://github.com/riya-amemiya/UMT/blob/11a045e9378b031ef60720d5f775e6fa3181dd3a/package/main/src/Predicate/isNullish.ts#L11)
+Defined in: [Predicate/isNullish.ts:11](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/Predicate/isNullish.ts#L11)
 
 Checks whether a value is null or undefined
 
