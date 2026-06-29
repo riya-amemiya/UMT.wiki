@@ -4,7 +4,7 @@
 
 > **mode**(`array`): `number`[]
 
-Defined in: [Math/mode.ts:12](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/Math/mode.ts#L12)
+Defined in: [Math/mode.ts:12](https://github.com/riya-amemiya/UMT/blob/89779cd4141854a1041b0fbddf40b07eacb05a63/package/main/src/Math/mode.ts#L12)
 
 Finds the most frequently occurring value(s) in an array
 

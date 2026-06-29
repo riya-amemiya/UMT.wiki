@@ -4,7 +4,7 @@
 
 > **quotient**(`x`, `y`): `number`[]
 
-Defined in: [Math/quotient.ts:11](https://github.com/riya-amemiya/UMT/blob/ea30b3bf6853969e1f5df4f712e264883098f611/package/main/src/Math/quotient.ts#L11)
+Defined in: [Math/quotient.ts:11](https://github.com/riya-amemiya/UMT/blob/89779cd4141854a1041b0fbddf40b07eacb05a63/package/main/src/Math/quotient.ts#L11)
 
 Computes quotient and remainder of division
 
