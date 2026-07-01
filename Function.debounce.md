@@ -4,7 +4,7 @@
 
 > **debounce**\<`T`\>(`function_`, `wait`, `options?`): [`DebouncedFunction`](../wiki/Interface.DebouncedFunction)\<`T`\>
 
-Defined in: [Function/debounce.ts:42](https://github.com/riya-amemiya/UMT/blob/89779cd4141854a1041b0fbddf40b07eacb05a63/package/main/src/Function/debounce.ts#L42)
+Defined in: [Function/debounce.ts:42](https://github.com/riya-amemiya/UMT/blob/91f9a550dc40cf5658548d118bce2a6c4e22857d/package/main/src/Function/debounce.ts#L42)
 
 Creates a debounced version of the provided function that delays
 invoking it until after the specified wait time has elapsed since
