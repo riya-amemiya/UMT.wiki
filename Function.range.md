@@ -4,7 +4,7 @@
 
 > **range**(`start`, `end?`, `step?`): `number`[]
 
-Defined in: [Array/range.ts:10](https://github.com/riya-amemiya/UMT/blob/91f9a550dc40cf5658548d118bce2a6c4e22857d/package/main/src/Array/range.ts#L10)
+Defined in: [Array/range.ts:10](https://github.com/riya-amemiya/UMT/blob/b05a4a56f2f1fc1fff8b2bbdb1388e784fe011bd/package/main/src/Array/range.ts#L10)
 
 Generates an array of sequential numbers
 
