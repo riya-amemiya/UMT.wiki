@@ -4,7 +4,7 @@
 
 > **never**(`message?`): (`value`) => [`NeverReturnType`](../wiki/Interface.NeverReturnType) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`never`, `never`\>
 
-Defined in: [Validate/never/core.ts:29](https://github.com/riya-amemiya/UMT/blob/b05a4a56f2f1fc1fff8b2bbdb1388e784fe011bd/package/main/src/Validate/never/core.ts#L29)
+Defined in: [Validate/never/core.ts:29](https://github.com/riya-amemiya/UMT/blob/d2859020c364fb4c864914d645d0d7446bd96b48/package/main/src/Validate/never/core.ts#L29)
 
 Creates a validator that always fails
 

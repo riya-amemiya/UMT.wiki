@@ -4,7 +4,7 @@
 
 > **toHalfWidth**(`string_`): `string`
 
-Defined in: [String/toHalfWidth.ts:6](https://github.com/riya-amemiya/UMT/blob/b05a4a56f2f1fc1fff8b2bbdb1388e784fe011bd/package/main/src/String/toHalfWidth.ts#L6)
+Defined in: [String/toHalfWidth.ts:6](https://github.com/riya-amemiya/UMT/blob/d2859020c364fb4c864914d645d0d7446bd96b48/package/main/src/String/toHalfWidth.ts#L6)
 
 Convert full-width characters to half-width characters
 
