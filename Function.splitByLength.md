@@ -4,7 +4,7 @@
 
 > **splitByLength**(`string_`, `length`): `string`[]
 
-Defined in: [String/splitByLength.ts:10](https://github.com/riya-amemiya/UMT/blob/d2859020c364fb4c864914d645d0d7446bd96b48/package/main/src/String/splitByLength.ts#L10)
+Defined in: [String/splitByLength.ts:10](https://github.com/riya-amemiya/UMT/blob/bd64723ecd70a79031af789bae7e299f21e9b116/package/main/src/String/splitByLength.ts#L10)
 
 Splits a string into chunks of the specified length. Surrogate-pair safe,
 so characters outside the Basic Multilingual Plane are not split.
