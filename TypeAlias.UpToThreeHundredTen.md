@@ -4,4 +4,4 @@
 
 > **UpToThreeHundredTen** = `300` \| `301` \| `302` \| `303` \| `304` \| `305` \| `306` \| `307` \| `308` \| `309` \| `310`
 
-Defined in: [types/int/upToThreeHundredTen.ts:1](https://github.com/riya-amemiya/UMT/blob/bd64723ecd70a79031af789bae7e299f21e9b116/package/main/src/types/int/upToThreeHundredTen.ts#L1)
+Defined in: [types/int/upToThreeHundredTen.ts:1](https://github.com/riya-amemiya/UMT/blob/59748c8552bb877110c44476de15950c2a431541/package/main/src/types/int/upToThreeHundredTen.ts#L1)

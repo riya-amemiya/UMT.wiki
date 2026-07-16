@@ -4,7 +4,7 @@
 
 > **min**(...`number_`): `number`
 
-Defined in: [Math/min.ts:8](https://github.com/riya-amemiya/UMT/blob/bd64723ecd70a79031af789bae7e299f21e9b116/package/main/src/Math/min.ts#L8)
+Defined in: [Math/min.ts:7](https://github.com/riya-amemiya/UMT/blob/59748c8552bb877110c44476de15950c2a431541/package/main/src/Math/min.ts#L7)
 
 Returns the minimum value from the input numbers
 
@@ -27,7 +27,3 @@ Minimum value
 ```ts
 min(1, 2, 3); // 1
 ```
-
-## Description
-
-Automatically removes duplicates using Set

@@ -4,7 +4,7 @@
 
 > **getObjectsCommon**\<`T`\>(`object`, ...`objects`): `Partial`\<`T`\>
 
-Defined in: [Object/getObjectsCommon.ts:35](https://github.com/riya-amemiya/UMT/blob/bd64723ecd70a79031af789bae7e299f21e9b116/package/main/src/Object/getObjectsCommon.ts#L35)
+Defined in: [Object/getObjectsCommon.ts:35](https://github.com/riya-amemiya/UMT/blob/59748c8552bb877110c44476de15950c2a431541/package/main/src/Object/getObjectsCommon.ts#L35)
 
 Extract key-value pairs common to all input objects.
 

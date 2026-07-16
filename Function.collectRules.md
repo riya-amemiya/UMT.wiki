@@ -4,7 +4,7 @@
 
 > **collectRules**(`instance`): `Map`\<`PropertyKey`, [`FieldMeta`](../wiki/Interface.FieldMeta)\>
 
-Defined in: [Decorator/collectRules.ts:11](https://github.com/riya-amemiya/UMT/blob/bd64723ecd70a79031af789bae7e299f21e9b116/package/main/src/Decorator/collectRules.ts#L11)
+Defined in: [Decorator/collectRules.ts:11](https://github.com/riya-amemiya/UMT/blob/59748c8552bb877110c44476de15950c2a431541/package/main/src/Decorator/collectRules.ts#L11)
 
 Collects the field metadata for an instance by walking its prototype
 chain. Rules declared on a subclass override rules with the same key on a

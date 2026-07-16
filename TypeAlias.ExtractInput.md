@@ -4,7 +4,7 @@
 
 > **ExtractInput**\<`S`\> = `S` *extends* `object` ? `I` : `undefined`
 
-Defined in: [Validate/function/core.ts:51](https://github.com/riya-amemiya/UMT/blob/bd64723ecd70a79031af789bae7e299f21e9b116/package/main/src/Validate/function/core.ts#L51)
+Defined in: [Validate/function/core.ts:51](https://github.com/riya-amemiya/UMT/blob/59748c8552bb877110c44476de15950c2a431541/package/main/src/Validate/function/core.ts#L51)
 
 ## Type Parameters
 

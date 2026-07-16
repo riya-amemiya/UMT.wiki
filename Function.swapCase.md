@@ -4,7 +4,7 @@
 
 > **swapCase**(`string_`): `string`
 
-Defined in: [String/swapCase.ts:9](https://github.com/riya-amemiya/UMT/blob/bd64723ecd70a79031af789bae7e299f21e9b116/package/main/src/String/swapCase.ts#L9)
+Defined in: [String/swapCase.ts:9](https://github.com/riya-amemiya/UMT/blob/59748c8552bb877110c44476de15950c2a431541/package/main/src/String/swapCase.ts#L9)
 
 Swaps the case of each letter in a string, turning uppercase letters into
 lowercase and vice versa. Characters without case are left unchanged.
