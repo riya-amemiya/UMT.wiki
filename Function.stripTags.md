@@ -4,7 +4,7 @@
 
 > **stripTags**(`string_`): `string`
 
-Defined in: [String/stripTags.ts:11](https://github.com/riya-amemiya/UMT/blob/6b99ed7e299cd3137663834b90ace9cff0fa7b81/package/main/src/String/stripTags.ts#L11)
+Defined in: [String/stripTags.ts:11](https://github.com/riya-amemiya/UMT/blob/d192f5e778066dfa5aab63eccc32f57b03c4d6c8/package/main/src/String/stripTags.ts#L11)
 
 Removes HTML/XML tags from a string, keeping the text content.
 Unlike `escapeHtml`, which escapes special characters, this deletes the
