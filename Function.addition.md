@@ -4,7 +4,7 @@
 
 > **addition**(...`numbers`): `number`
 
-Defined in: [Math/addition.ts:9](https://github.com/riya-amemiya/UMT/blob/59748c8552bb877110c44476de15950c2a431541/package/main/src/Math/addition.ts#L9)
+Defined in: [Math/addition.ts:9](https://github.com/riya-amemiya/UMT/blob/6b99ed7e299cd3137663834b90ace9cff0fa7b81/package/main/src/Math/addition.ts#L9)
 
 Addition without floating point errors
 

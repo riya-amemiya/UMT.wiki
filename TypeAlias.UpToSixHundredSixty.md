@@ -4,4 +4,4 @@
 
 > **UpToSixHundredSixty** = `650` \| `651` \| `652` \| `653` \| `654` \| `655` \| `656` \| `657` \| `658` \| `659` \| `660`
 
-Defined in: [types/int/upToSixHundredSixty.ts:1](https://github.com/riya-amemiya/UMT/blob/59748c8552bb877110c44476de15950c2a431541/package/main/src/types/int/upToSixHundredSixty.ts#L1)
+Defined in: [types/int/upToSixHundredSixty.ts:1](https://github.com/riya-amemiya/UMT/blob/6b99ed7e299cd3137663834b90ace9cff0fa7b81/package/main/src/types/int/upToSixHundredSixty.ts#L1)
