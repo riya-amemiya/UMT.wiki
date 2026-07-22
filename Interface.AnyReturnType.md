@@ -2,7 +2,7 @@
 
 # Interface: AnyReturnType
 
-Defined in: [Validate/any/core.ts:18](https://github.com/riya-amemiya/UMT/blob/d192f5e778066dfa5aab63eccc32f57b03c4d6c8/package/main/src/Validate/any/core.ts#L18)
+Defined in: [Validate/any/core.ts:18](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Validate/any/core.ts#L18)
 
 Return type produced by an `any` validator. Exposes the literal `"any"`
 tag through the `type` field so `ValidateType<"any">` can map it back to
@@ -14,7 +14,7 @@ the `any` runtime type when consumed by downstream helpers.
 
 > **message**: `string`
 
-Defined in: [Validate/any/core.ts:20](https://github.com/riya-amemiya/UMT/blob/d192f5e778066dfa5aab63eccc32f57b03c4d6c8/package/main/src/Validate/any/core.ts#L20)
+Defined in: [Validate/any/core.ts:20](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Validate/any/core.ts#L20)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [Validate/any/core.ts:20](https://github.com/riya-amemiya/UMT/blob/d
 
 > **type**: `"any"`
 
-Defined in: [Validate/any/core.ts:21](https://github.com/riya-amemiya/UMT/blob/d192f5e778066dfa5aab63eccc32f57b03c4d6c8/package/main/src/Validate/any/core.ts#L21)
+Defined in: [Validate/any/core.ts:21](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Validate/any/core.ts#L21)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [Validate/any/core.ts:21](https://github.com/riya-amemiya/UMT/blob/d
 
 > **validate**: `boolean`
 
-Defined in: [Validate/any/core.ts:19](https://github.com/riya-amemiya/UMT/blob/d192f5e778066dfa5aab63eccc32f57b03c4d6c8/package/main/src/Validate/any/core.ts#L19)
+Defined in: [Validate/any/core.ts:19](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Validate/any/core.ts#L19)

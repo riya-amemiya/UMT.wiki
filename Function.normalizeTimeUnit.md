@@ -6,7 +6,7 @@
 
 > **normalizeTimeUnit**(`unit`, `to`): [`TimeUnit`](../wiki/TypeAlias.TimeUnit)
 
-Defined in: [Time/normalizeTimeUnit.ts:24](https://github.com/riya-amemiya/UMT/blob/d192f5e778066dfa5aab63eccc32f57b03c4d6c8/package/main/src/Time/normalizeTimeUnit.ts#L24)
+Defined in: [Time/normalizeTimeUnit.ts:24](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Time/normalizeTimeUnit.ts#L24)
 
 Normalize time unit.
 
@@ -34,7 +34,7 @@ Normalized time unit
 
 > **normalizeTimeUnit**(`unit`, `to`): [`TimeUnitShort`](../wiki/TypeAlias.TimeUnitShort)
 
-Defined in: [Time/normalizeTimeUnit.ts:28](https://github.com/riya-amemiya/UMT/blob/d192f5e778066dfa5aab63eccc32f57b03c4d6c8/package/main/src/Time/normalizeTimeUnit.ts#L28)
+Defined in: [Time/normalizeTimeUnit.ts:28](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Time/normalizeTimeUnit.ts#L28)
 
 Normalize time unit.
 
