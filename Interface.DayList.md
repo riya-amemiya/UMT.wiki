@@ -2,7 +2,7 @@
 
 # Interface: DayList
 
-Defined in: [Date/getDay.ts:3](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Date/getDay.ts#L3)
+Defined in: [Date/getDay.ts:3](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Date/getDay.ts#L3)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [Date/getDay.ts:3](https://github.com/riya-amemiya/UMT/blob/a160d05e
 
 > **de**: \[`"So"`, `"Mo"`, `"Di"`, `"Mi"`, `"Do"`, `"Fr"`, `"Sa"`\]
 
-Defined in: [Date/getDay.ts:4](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Date/getDay.ts#L4)
+Defined in: [Date/getDay.ts:4](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Date/getDay.ts#L4)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [Date/getDay.ts:4](https://github.com/riya-amemiya/UMT/blob/a160d05e
 
 > **en**: \[`"Sun"`, `"Mon"`, `"Tue"`, `"Wed"`, `"Thu"`, `"Fri"`, `"Sat"`\]
 
-Defined in: [Date/getDay.ts:6](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Date/getDay.ts#L6)
+Defined in: [Date/getDay.ts:6](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Date/getDay.ts#L6)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [Date/getDay.ts:6](https://github.com/riya-amemiya/UMT/blob/a160d05e
 
 > **fr**: \[`"Dim"`, `"Lun"`, `"Mar"`, `"Mer"`, `"Jeu"`, `"Ven"`, `"Sam"`\]
 
-Defined in: [Date/getDay.ts:8](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Date/getDay.ts#L8)
+Defined in: [Date/getDay.ts:8](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Date/getDay.ts#L8)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [Date/getDay.ts:8](https://github.com/riya-amemiya/UMT/blob/a160d05e
 
 > **ja**: \[`"日"`, `"月"`, `"火"`, `"水"`, `"木"`, `"金"`, `"土"`\]
 
-Defined in: [Date/getDay.ts:7](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Date/getDay.ts#L7)
+Defined in: [Date/getDay.ts:7](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Date/getDay.ts#L7)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [Date/getDay.ts:7](https://github.com/riya-amemiya/UMT/blob/a160d05e
 
 > **ko**: \[`"일"`, `"월"`, `"화"`, `"수"`, `"목"`, `"금"`, `"토"`\]
 
-Defined in: [Date/getDay.ts:5](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Date/getDay.ts#L5)
+Defined in: [Date/getDay.ts:5](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Date/getDay.ts#L5)

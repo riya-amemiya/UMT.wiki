@@ -4,7 +4,7 @@
 
 > **TemplateLiteralPart** = `string` \| [`TemplateLiteralAnyValidator`](../wiki/TypeAlias.TemplateLiteralAnyValidator)
 
-Defined in: [Validate/templateLiteral/core.ts:24](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Validate/templateLiteral/core.ts#L24)
+Defined in: [Validate/templateLiteral/core.ts:24](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Validate/templateLiteral/core.ts#L24)
 
 Allowed parts of a template literal definition. Each element is either a
 string literal that must appear verbatim, or a primitive validator whose

@@ -4,7 +4,7 @@
 
 > **isPerfectSquare**(`number_`): `boolean`
 
-Defined in: [Validate/isPerfectSquare.ts:11](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Validate/isPerfectSquare.ts#L11)
+Defined in: [Validate/isPerfectSquare.ts:11](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Validate/isPerfectSquare.ts#L11)
 
 Determines if a given integer is a perfect square
 

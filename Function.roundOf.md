@@ -4,7 +4,7 @@
 
 > **roundOf**(`value`, `precision?`): `number`
 
-Defined in: [Math/roundOf.ts:10](https://github.com/riya-amemiya/UMT/blob/a160d05eeef70c7ac2dcd62189e7bf0a95cc6ea8/package/main/src/Math/roundOf.ts#L10)
+Defined in: [Math/roundOf.ts:10](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Math/roundOf.ts#L10)
 
 Rounds a number to specified decimal places
 
