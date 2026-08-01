@@ -2,7 +2,7 @@
 
 # Interface: StandardSchemaV1Types\<Input, Output\>
 
-Defined in: [Validate/standardSchema.ts:66](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/Validate/standardSchema.ts#L66)
+Defined in: [Validate/standardSchema.ts:66](https://github.com/riya-amemiya/UMT/blob/90e8c4bb205402eddbf2a42821b2058a0b362ed4/package/main/src/Validate/standardSchema.ts#L66)
 
 The Standard Schema V1 types interface.
 
@@ -22,7 +22,7 @@ The Standard Schema V1 types interface.
 
 > `readonly` **input**: `Input`
 
-Defined in: [Validate/standardSchema.ts:68](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/Validate/standardSchema.ts#L68)
+Defined in: [Validate/standardSchema.ts:68](https://github.com/riya-amemiya/UMT/blob/90e8c4bb205402eddbf2a42821b2058a0b362ed4/package/main/src/Validate/standardSchema.ts#L68)
 
 The input type of the schema.
 
@@ -32,6 +32,6 @@ The input type of the schema.
 
 > `readonly` **output**: `Output`
 
-Defined in: [Validate/standardSchema.ts:70](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/Validate/standardSchema.ts#L70)
+Defined in: [Validate/standardSchema.ts:70](https://github.com/riya-amemiya/UMT/blob/90e8c4bb205402eddbf2a42821b2058a0b362ed4/package/main/src/Validate/standardSchema.ts#L70)
 
 The output type of the schema.
