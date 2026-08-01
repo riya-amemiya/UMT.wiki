@@ -4,7 +4,7 @@
 
 > **joinPath**(...`segments`): `string`
 
-Defined in: [URL/joinPath.ts:24](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/URL/joinPath.ts#L24)
+Defined in: [URL/joinPath.ts:24](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/URL/joinPath.ts#L24)
 
 Joins multiple path segments into a single path,
 normalizing slashes between segments.

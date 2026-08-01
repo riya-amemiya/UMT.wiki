@@ -4,7 +4,7 @@
 
 > **DeepRequired**\<`T`\> = `T` *extends* `Record`\<`PropertyKey`, `any`\> ? `{ [P in keyof T]-?: DeepRequired<T[P]> }` : `T`
 
-Defined in: [types/logic/deepRequired.ts:35](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/types/logic/deepRequired.ts#L35)
+Defined in: [types/logic/deepRequired.ts:35](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/types/logic/deepRequired.ts#L35)
 
 Recursively makes all properties in T required, including nested objects.
 Unlike TypeScript's built-in Required<T> which only affects top-level properties,

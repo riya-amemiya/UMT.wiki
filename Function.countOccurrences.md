@@ -4,7 +4,7 @@
 
 > **countOccurrences**(`string_`, `search`): `number`
 
-Defined in: [String/countOccurrences.ts:11](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/String/countOccurrences.ts#L11)
+Defined in: [String/countOccurrences.ts:11](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/String/countOccurrences.ts#L11)
 
 Counts the number of non-overlapping occurrences of a substring within a
 string. Returns 0 when the search string is empty.

@@ -4,4 +4,4 @@
 
 > **FourDigit** = `` `${IntWithoutZero}${Int}${Int}${Int}` ``
 
-Defined in: [types/int/fourDigit.ts:4](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/types/int/fourDigit.ts#L4)
+Defined in: [types/int/fourDigit.ts:4](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/types/int/fourDigit.ts#L4)

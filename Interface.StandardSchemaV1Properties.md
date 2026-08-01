@@ -2,7 +2,7 @@
 
 # Interface: StandardSchemaV1Properties\<Input, Output\>
 
-Defined in: [Validate/standardSchema.ts:23](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Validate/standardSchema.ts#L23)
+Defined in: [Validate/standardSchema.ts:23](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/Validate/standardSchema.ts#L23)
 
 The Standard Schema V1 properties interface.
 
@@ -22,7 +22,7 @@ The Standard Schema V1 properties interface.
 
 > `readonly` `optional` **types?**: [`StandardSchemaV1Types`](../wiki/Interface.StandardSchemaV1Types)\<`Input`, `Output`\>
 
-Defined in: [Validate/standardSchema.ts:33](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Validate/standardSchema.ts#L33)
+Defined in: [Validate/standardSchema.ts:33](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/Validate/standardSchema.ts#L33)
 
 Inferred types associated with the schema.
 
@@ -32,7 +32,7 @@ Inferred types associated with the schema.
 
 > `readonly` **validate**: (`value`) => [`StandardSchemaV1Result`](../wiki/TypeAlias.StandardSchemaV1Result)\<`Output`\> \| `Promise`\<[`StandardSchemaV1Result`](../wiki/TypeAlias.StandardSchemaV1Result)\<`Output`\>\>
 
-Defined in: [Validate/standardSchema.ts:29](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Validate/standardSchema.ts#L29)
+Defined in: [Validate/standardSchema.ts:29](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/Validate/standardSchema.ts#L29)
 
 Validates unknown input values.
 
@@ -52,7 +52,7 @@ Validates unknown input values.
 
 > `readonly` **vendor**: `string`
 
-Defined in: [Validate/standardSchema.ts:27](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Validate/standardSchema.ts#L27)
+Defined in: [Validate/standardSchema.ts:27](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/Validate/standardSchema.ts#L27)
 
 The vendor name of the schema library.
 
@@ -62,6 +62,6 @@ The vendor name of the schema library.
 
 > `readonly` **version**: `1`
 
-Defined in: [Validate/standardSchema.ts:25](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/Validate/standardSchema.ts#L25)
+Defined in: [Validate/standardSchema.ts:25](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/Validate/standardSchema.ts#L25)
 
 The version number of the standard.

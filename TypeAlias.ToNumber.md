@@ -4,7 +4,7 @@
 
 > **ToNumber**\<`S`\> = `S` *extends* `` `${infer N extends number}` `` ? `N` : `never`
 
-Defined in: [types/logic/toNumber.ts:2](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/types/logic/toNumber.ts#L2)
+Defined in: [types/logic/toNumber.ts:2](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/types/logic/toNumber.ts#L2)
 
 ## Type Parameters
 

@@ -524,6 +524,7 @@
 - [isPlainObject](../wiki/Function.isPlainObject)
 - [isPrimeNumber](../wiki/Function.isPrimeNumber)
 - [isPrivateIp](../wiki/Function.isPrivateIp)
+- [isSame](../wiki/Function.isSame)
 - [isSameDay](../wiki/Function.isSameDay)
 - [isString](../wiki/Function.isString)
 - [IsString](../wiki/Function.IsString-1)

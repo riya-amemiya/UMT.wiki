@@ -4,7 +4,7 @@
 
 > **reverseString**(`char`): `string`
 
-Defined in: [String/reverseString.ts:7](https://github.com/riya-amemiya/UMT/blob/3b68dd2ee3745129bd14587d271a76fbeeade9e6/package/main/src/String/reverseString.ts#L7)
+Defined in: [String/reverseString.ts:7](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/String/reverseString.ts#L7)
 
 Reverses a string
 
