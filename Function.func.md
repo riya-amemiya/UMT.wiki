@@ -4,7 +4,7 @@
 
 > **func**\<`S`\>(`schema?`, `message?`): [`FunctionValidator`](../wiki/Interface.FunctionValidator)\<[`ExtractInput`](../wiki/TypeAlias.ExtractInput)\<`S`\>, [`ExtractOutput`](../wiki/TypeAlias.ExtractOutput)\<`S`\>\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<[`InferFunction`](../wiki/TypeAlias.InferFunction)\<[`ExtractInput`](../wiki/TypeAlias.ExtractInput)\<`S`\>, [`ExtractOutput`](../wiki/TypeAlias.ExtractOutput)\<`S`\>\>, [`InferFunction`](../wiki/TypeAlias.InferFunction)\<[`ExtractInput`](../wiki/TypeAlias.ExtractInput)\<`S`\>, [`ExtractOutput`](../wiki/TypeAlias.ExtractOutput)\<`S`\>\>\>
 
-Defined in: [Validate/function/core.ts:100](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/Validate/function/core.ts#L100)
+Defined in: [Validate/function/core.ts:100](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/Validate/function/core.ts#L100)
 
 Creates a function validator. When invoked the validator only checks that
 the value is callable; use `.implement()` on the returned validator to

@@ -4,7 +4,7 @@
 
 > **decodeBase58**(`input`): `Uint8Array`
 
-Defined in: [Crypto/decodeBase58.ts:14](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/Crypto/decodeBase58.ts#L14)
+Defined in: [Crypto/decodeBase58.ts:14](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/Crypto/decodeBase58.ts#L14)
 
 Decodes a Base58 string to Uint8Array
 

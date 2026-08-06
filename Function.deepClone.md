@@ -4,7 +4,7 @@
 
 > **deepClone**\<`T`\>(`value`): `T`
 
-Defined in: [Object/deepClone.ts:74](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/Object/deepClone.ts#L74)
+Defined in: [Object/deepClone.ts:74](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/Object/deepClone.ts#L74)
 
 Creates a deep clone of the given value.
 

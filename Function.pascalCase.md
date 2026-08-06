@@ -4,7 +4,7 @@
 
 > **pascalCase**(`string_`): `string`
 
-Defined in: [String/pascalCase.ts:12](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/String/pascalCase.ts#L12)
+Defined in: [String/pascalCase.ts:12](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/String/pascalCase.ts#L12)
 
 Converts a string to PascalCase.
 

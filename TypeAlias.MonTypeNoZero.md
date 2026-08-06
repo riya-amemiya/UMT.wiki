@@ -4,4 +4,4 @@
 
 > **MonTypeNoZero** = \`$\{1 \| 2 \| 3 \| 4 \| 5 \| 6 \| 7 \| 8 \| 9\}\` \| \`$\{1\}$\{0 \| 1 \| 2\}\`
 
-Defined in: [types/date/monTypeNoZero.ts:1](https://github.com/riya-amemiya/UMT/blob/d3c359ad4882fe28fbfd77dd023794bb7a3f90bf/package/main/src/types/date/monTypeNoZero.ts#L1)
+Defined in: [types/date/monTypeNoZero.ts:1](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/types/date/monTypeNoZero.ts#L1)
