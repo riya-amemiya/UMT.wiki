@@ -4,7 +4,7 @@
 
 > **waitFor**\<`T`\>(`condition`, `options?`): `Promise`\<`NonNullable`\<`T`\>\>
 
-Defined in: [Async/waitFor.ts:21](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/Async/waitFor.ts#L21)
+Defined in: [Async/waitFor.ts:21](https://github.com/riya-amemiya/UMT/blob/a733931a5b4b6346dbf7f0d688ee4d1d8a254bcf/package/main/src/Async/waitFor.ts#L21)
 
 Repeatedly evaluates a condition until it returns a truthy value or the
 timeout elapses. Resolves with the final truthy value.

@@ -4,7 +4,7 @@
 
 > **partition**\<`T`\>(`array`, `predicate`): \[`T`[], `T`[]\]
 
-Defined in: [Array/partition.ts:9](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/Array/partition.ts#L9)
+Defined in: [Array/partition.ts:9](https://github.com/riya-amemiya/UMT/blob/a733931a5b4b6346dbf7f0d688ee4d1d8a254bcf/package/main/src/Array/partition.ts#L9)
 
 Splits an array into two arrays based on a predicate
 

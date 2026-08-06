@@ -4,7 +4,7 @@
 
 > **zip**\<`T`\>(...`arrays`): [`ZipArrayType`](../wiki/TypeAlias.ZipArrayType)\<`T`\>
 
-Defined in: [Array/zip.ts:11](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/Array/zip.ts#L11)
+Defined in: [Array/zip.ts:11](https://github.com/riya-amemiya/UMT/blob/a733931a5b4b6346dbf7f0d688ee4d1d8a254bcf/package/main/src/Array/zip.ts#L11)
 
 Creates a new array by combining elements from multiple arrays at corresponding positions
 

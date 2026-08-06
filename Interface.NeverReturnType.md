@@ -2,7 +2,7 @@
 
 # Interface: NeverReturnType
 
-Defined in: [Validate/never/core.ts:18](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/Validate/never/core.ts#L18)
+Defined in: [Validate/never/core.ts:18](https://github.com/riya-amemiya/UMT/blob/a733931a5b4b6346dbf7f0d688ee4d1d8a254bcf/package/main/src/Validate/never/core.ts#L18)
 
 Return type produced by a `never` validator. Exposes the literal `"never"`
 tag through the `type` field so `ValidateType<"never">` can map it back to
@@ -14,7 +14,7 @@ the `never` runtime type when consumed by downstream helpers.
 
 > **message**: `string`
 
-Defined in: [Validate/never/core.ts:20](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/Validate/never/core.ts#L20)
+Defined in: [Validate/never/core.ts:20](https://github.com/riya-amemiya/UMT/blob/a733931a5b4b6346dbf7f0d688ee4d1d8a254bcf/package/main/src/Validate/never/core.ts#L20)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [Validate/never/core.ts:20](https://github.com/riya-amemiya/UMT/blob
 
 > **type**: `"never"`
 
-Defined in: [Validate/never/core.ts:21](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/Validate/never/core.ts#L21)
+Defined in: [Validate/never/core.ts:21](https://github.com/riya-amemiya/UMT/blob/a733931a5b4b6346dbf7f0d688ee4d1d8a254bcf/package/main/src/Validate/never/core.ts#L21)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [Validate/never/core.ts:21](https://github.com/riya-amemiya/UMT/blob
 
 > **validate**: `boolean`
 
-Defined in: [Validate/never/core.ts:19](https://github.com/riya-amemiya/UMT/blob/c84172908b29d2771ffa667140b198476db79508/package/main/src/Validate/never/core.ts#L19)
+Defined in: [Validate/never/core.ts:19](https://github.com/riya-amemiya/UMT/blob/a733931a5b4b6346dbf7f0d688ee4d1d8a254bcf/package/main/src/Validate/never/core.ts#L19)
