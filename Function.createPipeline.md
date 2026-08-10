@@ -4,7 +4,7 @@
 
 > **createPipeline**\<`T`\>(`initialValue`): [`Pipeline`](../wiki/Interface.Pipeline)\<`T`\>
 
-Defined in: [Tool/createPipeline.ts:21](https://github.com/riya-amemiya/UMT/blob/a733931a5b4b6346dbf7f0d688ee4d1d8a254bcf/package/main/src/Tool/createPipeline.ts#L21)
+Defined in: [Tool/createPipeline.ts:21](https://github.com/riya-amemiya/UMT/blob/6aa78bf7b3d7330021c33c4def64b51543828112/package/main/src/Tool/createPipeline.ts#L21)
 
 Function that creates a Pipeline instance
 

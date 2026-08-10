@@ -4,7 +4,7 @@
 
 > **pop**\<`T`\>(`array`): `T` \| `undefined`
 
-Defined in: [Array/pop.ts:6](https://github.com/riya-amemiya/UMT/blob/a733931a5b4b6346dbf7f0d688ee4d1d8a254bcf/package/main/src/Array/pop.ts#L6)
+Defined in: [Array/pop.ts:6](https://github.com/riya-amemiya/UMT/blob/6aa78bf7b3d7330021c33c4def64b51543828112/package/main/src/Array/pop.ts#L6)
 
 Removes the last element from an array and returns it.
 
