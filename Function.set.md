@@ -4,7 +4,7 @@
 
 > **set**\<`T`\>(`object`, `path`, `value`): `T`
 
-Defined in: [Object/set.ts:21](https://github.com/riya-amemiya/UMT/blob/6aa78bf7b3d7330021c33c4def64b51543828112/package/main/src/Object/set.ts#L21)
+Defined in: [Object/set.ts:21](https://github.com/riya-amemiya/UMT/blob/d121eea5ae51eeaad6cdf6724f880fa7fedf6758/package/main/src/Object/set.ts#L21)
 
 Sets a value at a deeply nested path on an object, mutating it.
 Creates intermediate objects as needed.

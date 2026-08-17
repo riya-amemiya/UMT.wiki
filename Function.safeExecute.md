@@ -4,7 +4,7 @@
 
 > **safeExecute**\<`V`, `E`\>(`callback`): [`Result`](../wiki/TypeAlias.Result)\<`V`, `E`\>
 
-Defined in: [Error/safeExecute.ts:53](https://github.com/riya-amemiya/UMT/blob/6aa78bf7b3d7330021c33c4def64b51543828112/package/main/src/Error/safeExecute.ts#L53)
+Defined in: [Error/safeExecute.ts:53](https://github.com/riya-amemiya/UMT/blob/d121eea5ae51eeaad6cdf6724f880fa7fedf6758/package/main/src/Error/safeExecute.ts#L53)
 
 Safely executes a callback function and returns a Result type
 Catches any errors and wraps them in a Result type

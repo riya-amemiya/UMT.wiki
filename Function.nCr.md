@@ -4,7 +4,7 @@
 
 > **nCr**(`n`, `r`): `number`
 
-Defined in: [Math/nCr.ts:14](https://github.com/riya-amemiya/UMT/blob/6aa78bf7b3d7330021c33c4def64b51543828112/package/main/src/Math/nCr.ts#L14)
+Defined in: [Math/nCr.ts:14](https://github.com/riya-amemiya/UMT/blob/d121eea5ae51eeaad6cdf6724f880fa7fedf6758/package/main/src/Math/nCr.ts#L14)
 
 Calculates combinations (nCr) - number of ways to choose r items from n items
 

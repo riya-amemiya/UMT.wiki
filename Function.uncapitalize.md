@@ -4,7 +4,7 @@
 
 > **uncapitalize**(`string_`): `string`
 
-Defined in: [String/uncapitalize.ts:10](https://github.com/riya-amemiya/UMT/blob/6aa78bf7b3d7330021c33c4def64b51543828112/package/main/src/String/uncapitalize.ts#L10)
+Defined in: [String/uncapitalize.ts:10](https://github.com/riya-amemiya/UMT/blob/d121eea5ae51eeaad6cdf6724f880fa7fedf6758/package/main/src/String/uncapitalize.ts#L10)
 
 Lowercases the first grapheme of a string. Surrogate-pair safe.
 

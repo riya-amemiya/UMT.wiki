@@ -4,4 +4,4 @@
 
 > **UpToSevenHundredEighty** = `770` \| `771` \| `772` \| `773` \| `774` \| `775` \| `776` \| `777` \| `778` \| `779` \| `780`
 
-Defined in: [types/int/upToSevenHundredEighty.ts:1](https://github.com/riya-amemiya/UMT/blob/6aa78bf7b3d7330021c33c4def64b51543828112/package/main/src/types/int/upToSevenHundredEighty.ts#L1)
+Defined in: [types/int/upToSevenHundredEighty.ts:1](https://github.com/riya-amemiya/UMT/blob/d121eea5ae51eeaad6cdf6724f880fa7fedf6758/package/main/src/types/int/upToSevenHundredEighty.ts#L1)

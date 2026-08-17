@@ -4,7 +4,7 @@
 
 > **IsBoolean**(`target`, `propertyKey`): `void`
 
-Defined in: [Decorator/IsBoolean.ts:17](https://github.com/riya-amemiya/UMT/blob/6aa78bf7b3d7330021c33c4def64b51543828112/package/main/src/Decorator/IsBoolean.ts#L17)
+Defined in: [Decorator/IsBoolean.ts:17](https://github.com/riya-amemiya/UMT/blob/d121eea5ae51eeaad6cdf6724f880fa7fedf6758/package/main/src/Decorator/IsBoolean.ts#L17)
 
 Property decorator that requires the decorated field to hold a boolean.
 The rule is consumed by [validateInstance](../wiki/Function.validateInstance) and [Validatable](../wiki/Function.Validatable).
