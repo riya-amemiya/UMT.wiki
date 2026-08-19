@@ -4,7 +4,7 @@
 
 > **lazyTake**\<`T`\>(`iterable`, `n`): `Generator`\<`T`, `void`, `undefined`\>
 
-Defined in: [Iterator/lazyTake.ts:10](https://github.com/riya-amemiya/UMT/blob/d121eea5ae51eeaad6cdf6724f880fa7fedf6758/package/main/src/Iterator/lazyTake.ts#L10)
+Defined in: [Iterator/lazyTake.ts:10](https://github.com/riya-amemiya/UMT/blob/46c8cbbbce89666762fe25113b4c593f9b9dd3f1/package/main/src/Iterator/lazyTake.ts#L10)
 
 Lazily takes the first n values from an iterable
 

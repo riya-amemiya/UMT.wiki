@@ -4,7 +4,7 @@
 
 > **padStart**(`string_`, `targetLength`, `padString`): `string`
 
-Defined in: [String/padStart.ts:14](https://github.com/riya-amemiya/UMT/blob/d121eea5ae51eeaad6cdf6724f880fa7fedf6758/package/main/src/String/padStart.ts#L14)
+Defined in: [String/padStart.ts:14](https://github.com/riya-amemiya/UMT/blob/46c8cbbbce89666762fe25113b4c593f9b9dd3f1/package/main/src/String/padStart.ts#L14)
 
 Pads the start of a string with another string until the target length is reached
 

@@ -4,7 +4,7 @@
 
 > **NOT**\<`X`\> = [`isBoolean`](../wiki/TypeAlias.isBoolean)\<`X`\> *extends* `true` ? `false` : `true`
 
-Defined in: [types/logic/not.ts:3](https://github.com/riya-amemiya/UMT/blob/d121eea5ae51eeaad6cdf6724f880fa7fedf6758/package/main/src/types/logic/not.ts#L3)
+Defined in: [types/logic/not.ts:3](https://github.com/riya-amemiya/UMT/blob/46c8cbbbce89666762fe25113b4c593f9b9dd3f1/package/main/src/types/logic/not.ts#L3)
 
 ## Type Parameters
 
