@@ -4,7 +4,7 @@
 
 > **isPrimeNumber**(`n`): `boolean`
 
-Defined in: [Validate/isPrimeNumber.ts:11](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/Validate/isPrimeNumber.ts#L11)
+Defined in: [Validate/isPrimeNumber.ts:11](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/Validate/isPrimeNumber.ts#L11)
 
 Determines if a number is prime
 

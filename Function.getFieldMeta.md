@@ -4,7 +4,7 @@
 
 > **getFieldMeta**(`target`, `propertyKey`): [`FieldMeta`](../wiki/Interface.FieldMeta)
 
-Defined in: [Decorator/getFieldMeta.ts:11](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/Decorator/getFieldMeta.ts#L11)
+Defined in: [Decorator/getFieldMeta.ts:11](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/Decorator/getFieldMeta.ts#L11)
 
 Returns the metadata entry for a field, creating an empty one on first
 access.

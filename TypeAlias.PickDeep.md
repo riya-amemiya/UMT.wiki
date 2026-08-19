@@ -4,7 +4,7 @@
 
 > **PickDeep**\<`T`, `K`\> = [`UnionToIntersection`](../wiki/TypeAlias.UnionToIntersection)\<[`ProcessKeys`](../wiki/TypeAlias.ProcessKeys)\<`T`, `K`\>\>
 
-Defined in: [types/object/pickDeep.ts:38](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/types/object/pickDeep.ts#L38)
+Defined in: [types/object/pickDeep.ts:38](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/types/object/pickDeep.ts#L38)
 
 ## Type Parameters
 

@@ -4,7 +4,7 @@
 
 > **AND**\<`X`, `Y`\> = [`isBoolean`](../wiki/TypeAlias.isBoolean)\<`X`\> *extends* `true` ? [`isBoolean`](../wiki/TypeAlias.isBoolean)\<`Y`\> *extends* `true` ? `true` : `false` : `false`
 
-Defined in: [types/logic/and.ts:3](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/types/logic/and.ts#L3)
+Defined in: [types/logic/and.ts:3](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/types/logic/and.ts#L3)
 
 ## Type Parameters
 

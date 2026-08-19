@@ -4,7 +4,7 @@
 
 > **invert**\<`K`, `V`\>(`object`): `Record`\<`V`, `K`\>
 
-Defined in: [Object/invert.ts:12](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/Object/invert.ts#L12)
+Defined in: [Object/invert.ts:12](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/Object/invert.ts#L12)
 
 Creates a new object with keys and values swapped.
 If multiple keys share the same value, later entries overwrite earlier ones.

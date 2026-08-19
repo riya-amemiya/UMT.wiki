@@ -4,7 +4,7 @@
 
 > **rangeAdvance**(`start`, `end`, `conditionalExpression?`): `number`[]
 
-Defined in: [Advance/rangeAdvance.ts:15](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/Advance/rangeAdvance.ts#L15)
+Defined in: [Advance/rangeAdvance.ts:15](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/Advance/rangeAdvance.ts#L15)
 
 Returns an array of numbers that satisfy the conditional expression
 

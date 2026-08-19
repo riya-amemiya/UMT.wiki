@@ -4,7 +4,7 @@
 
 > **deleteSpaces**(`string_`): `string`
 
-Defined in: [String/deleteSpaces.ts:11](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/String/deleteSpaces.ts#L11)
+Defined in: [String/deleteSpaces.ts:11](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/String/deleteSpaces.ts#L11)
 
 Removes all whitespace characters from a string
 

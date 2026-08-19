@@ -4,7 +4,7 @@
 
 > **ExtractValidatorTag**\<`V`\> = `V` *extends* (`value`) => `object` ? `T` : `never`
 
-Defined in: [Validate/templateLiteral/core.ts:26](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/Validate/templateLiteral/core.ts#L26)
+Defined in: [Validate/templateLiteral/core.ts:26](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/Validate/templateLiteral/core.ts#L26)
 
 ## Type Parameters
 

@@ -4,7 +4,7 @@
 
 > **RequiredShape**\<`T`\> = `{ [K in keyof T]: UnwrapOptional<T[K]> extends ObjectShape[string] ? UnwrapOptional<T[K]> : T[K] }`
 
-Defined in: [Validate/object/required.ts:20](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/Validate/object/required.ts#L20)
+Defined in: [Validate/object/required.ts:20](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/Validate/object/required.ts#L20)
 
 ## Type Parameters
 

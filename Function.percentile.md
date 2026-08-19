@@ -4,7 +4,7 @@
 
 > **percentile**(`array`, `percentile`): `number`
 
-Defined in: [Math/percentile.ts:13](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/Math/percentile.ts#L13)
+Defined in: [Math/percentile.ts:13](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/Math/percentile.ts#L13)
 
 Calculate the nth percentile of values in an array
 
