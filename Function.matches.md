@@ -4,7 +4,7 @@
 
 > **matches**(`pattern`): (`object`) => `boolean`
 
-Defined in: [Predicate/matches.ts:12](https://github.com/riya-amemiya/UMT/blob/46c8cbbbce89666762fe25113b4c593f9b9dd3f1/package/main/src/Predicate/matches.ts#L12)
+Defined in: [Predicate/matches.ts:12](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/Predicate/matches.ts#L12)
 
 Creates a predicate that checks whether an object matches
 all properties of the given pattern using strict equality

@@ -4,7 +4,7 @@
 
 > **multiples**(`x`, `n`): `number`[]
 
-Defined in: [Math/multiples.ts:8](https://github.com/riya-amemiya/UMT/blob/46c8cbbbce89666762fe25113b4c593f9b9dd3f1/package/main/src/Math/multiples.ts#L8)
+Defined in: [Math/multiples.ts:8](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/Math/multiples.ts#L8)
 
 Generate an array of multiples of a number
 

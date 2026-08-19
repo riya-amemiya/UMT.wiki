@@ -4,7 +4,7 @@
 
 > **format**(`date`, `formatString?`): `string`
 
-Defined in: [Date/format.ts:36](https://github.com/riya-amemiya/UMT/blob/46c8cbbbce89666762fe25113b4c593f9b9dd3f1/package/main/src/Date/format.ts#L36)
+Defined in: [Date/format.ts:36](https://github.com/riya-amemiya/UMT/blob/0aeebda97de71452310c7a3f3c53b2fd8eeec97a/package/main/src/Date/format.ts#L36)
 
 Converts a date to a string according to the specified format pattern.
 
