@@ -4,7 +4,7 @@
 
 > **timeout**\<`T`\>(`promise`, `ms`): `Promise`\<`T`\>
 
-Defined in: [Async/timeout.ts:10](https://github.com/riya-amemiya/UMT/blob/13cdbdab83f35340598f379d18c6293d3bf4b8f0/package/main/src/Async/timeout.ts#L10)
+Defined in: [Async/timeout.ts:10](https://github.com/riya-amemiya/UMT/blob/2cb22a238a6a468880012f92ba124a3f935f36e7/package/main/src/Async/timeout.ts#L10)
 
 Wraps a promise with a timeout, rejecting if it does not
 resolve within the specified milliseconds

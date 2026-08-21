@@ -4,7 +4,7 @@
 
 > **addFieldRule**(`target`, `propertyKey`, `rule`): `void`
 
-Defined in: [Decorator/addFieldRule.ts:10](https://github.com/riya-amemiya/UMT/blob/13cdbdab83f35340598f379d18c6293d3bf4b8f0/package/main/src/Decorator/addFieldRule.ts#L10)
+Defined in: [Decorator/addFieldRule.ts:10](https://github.com/riya-amemiya/UMT/blob/2cb22a238a6a468880012f92ba124a3f935f36e7/package/main/src/Decorator/addFieldRule.ts#L10)
 
 Registers a validation rule for a class field.
 
