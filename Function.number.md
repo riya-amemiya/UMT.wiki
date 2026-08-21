@@ -4,7 +4,7 @@
 
 > **number**\<`T`\>(`option?`, `message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`number`\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`number`, `number`\>
 
-Defined in: [Validate/number/core.ts:23](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/Validate/number/core.ts#L23)
+Defined in: [Validate/number/core.ts:23](https://github.com/riya-amemiya/UMT/blob/13cdbdab83f35340598f379d18c6293d3bf4b8f0/package/main/src/Validate/number/core.ts#L23)
 
 Creates a number validator with optional validation rules
 

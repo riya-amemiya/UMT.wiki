@@ -4,7 +4,7 @@
 
 > **randomChoice**\<`T`\>(`items`): `T`
 
-Defined in: [Random/randomChoice.ts:9](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/Random/randomChoice.ts#L9)
+Defined in: [Random/randomChoice.ts:9](https://github.com/riya-amemiya/UMT/blob/13cdbdab83f35340598f379d18c6293d3bf4b8f0/package/main/src/Random/randomChoice.ts#L9)
 
 Returns a uniformly random element from the input array.
 

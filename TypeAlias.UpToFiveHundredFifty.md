@@ -4,4 +4,4 @@
 
 > **UpToFiveHundredFifty** = `540` \| `541` \| `542` \| `543` \| `544` \| `545` \| `546` \| `547` \| `548` \| `549` \| `550`
 
-Defined in: [types/int/upToFiveHundredFifty.ts:1](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/types/int/upToFiveHundredFifty.ts#L1)
+Defined in: [types/int/upToFiveHundredFifty.ts:1](https://github.com/riya-amemiya/UMT/blob/13cdbdab83f35340598f379d18c6293d3bf4b8f0/package/main/src/types/int/upToFiveHundredFifty.ts#L1)

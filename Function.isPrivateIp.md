@@ -4,7 +4,7 @@
 
 > **isPrivateIp**(`ip`): `boolean`
 
-Defined in: [IP/isPrivateIp.ts:8](https://github.com/riya-amemiya/UMT/blob/f546cfdfea6322b1011fac23f68de582c9aacb32/package/main/src/IP/isPrivateIp.ts#L8)
+Defined in: [IP/isPrivateIp.ts:8](https://github.com/riya-amemiya/UMT/blob/13cdbdab83f35340598f379d18c6293d3bf4b8f0/package/main/src/IP/isPrivateIp.ts#L8)
 
 Checks if an IP address is within private IP ranges
 
