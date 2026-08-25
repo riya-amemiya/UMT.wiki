@@ -4,7 +4,7 @@
 
 > **debounceAsync**\<`A`, `R`\>(`function_`, `wait`): [`DebouncedAsyncFunction`](../wiki/Interface.DebouncedAsyncFunction)\<`A`, `R`\>
 
-Defined in: [Async/debounceAsync.ts:19](https://github.com/riya-amemiya/UMT/blob/2cb22a238a6a468880012f92ba124a3f935f36e7/package/main/src/Async/debounceAsync.ts#L19)
+Defined in: [Async/debounceAsync.ts:19](https://github.com/riya-amemiya/UMT/blob/67a45ea18622428b9f304a5e4f1ca78d8ab34786/package/main/src/Async/debounceAsync.ts#L19)
 
 Creates a debounced async function. Subsequent calls within `wait` ms reset
 the timer and share a single resolution; the latest arguments win.

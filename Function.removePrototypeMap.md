@@ -4,7 +4,7 @@
 
 > **removePrototypeMap**\<`T`\>(`objects`): `Omit`\<`T`, `"__proto__"` \| `"constructor"` \| `"prototype"`\>[]
 
-Defined in: [Object/removePrototypeMap.ts:11](https://github.com/riya-amemiya/UMT/blob/2cb22a238a6a468880012f92ba124a3f935f36e7/package/main/src/Object/removePrototypeMap.ts#L11)
+Defined in: [Object/removePrototypeMap.ts:11](https://github.com/riya-amemiya/UMT/blob/67a45ea18622428b9f304a5e4f1ca78d8ab34786/package/main/src/Object/removePrototypeMap.ts#L11)
 
 Creates a new array of objects with prototype polluting properties removed
 from each item.

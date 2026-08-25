@@ -4,4 +4,4 @@
 
 > **UpToSevenHundred** = `690` \| `691` \| `692` \| `693` \| `694` \| `695` \| `696` \| `697` \| `698` \| `699` \| `700`
 
-Defined in: [types/int/upToSevenHundred.ts:1](https://github.com/riya-amemiya/UMT/blob/2cb22a238a6a468880012f92ba124a3f935f36e7/package/main/src/types/int/upToSevenHundred.ts#L1)
+Defined in: [types/int/upToSevenHundred.ts:1](https://github.com/riya-amemiya/UMT/blob/67a45ea18622428b9f304a5e4f1ca78d8ab34786/package/main/src/types/int/upToSevenHundred.ts#L1)
