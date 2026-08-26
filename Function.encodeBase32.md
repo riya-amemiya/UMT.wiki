@@ -4,7 +4,7 @@
 
 > **encodeBase32**(`input`): `string`
 
-Defined in: [Crypto/encodeBase32.ts:9](https://github.com/riya-amemiya/UMT/blob/67a45ea18622428b9f304a5e4f1ca78d8ab34786/package/main/src/Crypto/encodeBase32.ts#L9)
+Defined in: [Crypto/encodeBase32.ts:9](https://github.com/riya-amemiya/UMT/blob/4c1cad56a6078986aa292281dff4c4b0b729faa8/package/main/src/Crypto/encodeBase32.ts#L9)
 
 Encodes a string or Uint8Array to Base32 format
 

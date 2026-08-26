@@ -4,7 +4,7 @@
 
 > **getDecimalLength**(`value`): `number`
 
-Defined in: [Math/getDecimalLength.ts:10](https://github.com/riya-amemiya/UMT/blob/67a45ea18622428b9f304a5e4f1ca78d8ab34786/package/main/src/Math/getDecimalLength.ts#L10)
+Defined in: [Math/getDecimalLength.ts:10](https://github.com/riya-amemiya/UMT/blob/4c1cad56a6078986aa292281dff4c4b0b729faa8/package/main/src/Math/getDecimalLength.ts#L10)
 
 Gets the number of decimal places in a number
 
