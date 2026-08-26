@@ -4,7 +4,7 @@
 
 > **pickDeep**\<`T`, `K`\>(`object`, ...`keys`): [`PickDeep`](../wiki/TypeAlias.PickDeep)\<`T`, `K`\>
 
-Defined in: [Object/pickDeep.ts:30](https://github.com/riya-amemiya/UMT/blob/4c1cad56a6078986aa292281dff4c4b0b729faa8/package/main/src/Object/pickDeep.ts#L30)
+Defined in: [Object/pickDeep.ts:30](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Object/pickDeep.ts#L30)
 
 Creates a new object by deeply selecting properties from the source object based on specified keys.
 

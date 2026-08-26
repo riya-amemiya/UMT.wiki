@@ -4,7 +4,7 @@
 
 > **diff**(`left`, `right`, `unit`): `number`
 
-Defined in: [Date/diff.ts:18](https://github.com/riya-amemiya/UMT/blob/4c1cad56a6078986aa292281dff4c4b0b729faa8/package/main/src/Date/diff.ts#L18)
+Defined in: [Date/diff.ts:18](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Date/diff.ts#L18)
 
 Returns the difference between two dates in the given unit, truncated toward zero.
 Calendar-aware for "M" (months) and "y" (years).

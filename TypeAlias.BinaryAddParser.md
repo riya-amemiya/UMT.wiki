@@ -4,7 +4,7 @@
 
 > **BinaryAddParser**\<`A`, `B`, `C`\> = \[`A`, `B`\] *extends* \[`` `${infer A1}${infer A2}` ``, `` `${infer B1}${infer B2}` ``\] ? `A1` *extends* `"0"` ? `B1` *extends* `"0"` ? `C` *extends* `"0"` ? `` `${BinaryAddParser<A2, B2, "0">}0` `` : `` `${BinaryAddParser<A2, B2, "0">}1` `` : `C` *extends* `"0"` ? `` `${BinaryAddParser<A2, B2, "0">}1` `` : `` `${BinaryAddParser<A2, B2, "1">}0` `` : `B1` *extends* `"0"` ? `C` *extends* `"0"` ? `` `${BinaryAddParser<A2, B2, "0">}1` `` : `` `${BinaryAddParser<A2, B2, "1">}0` `` : `C` *extends* `"0"` ? `` `${BinaryAddParser<A2, B2, "1">}0` `` : `` `${BinaryAddParser<A2, B2, "1">}1` `` : `` `${C}` ``
 
-Defined in: [types/logic/binaryAdd.ts:5](https://github.com/riya-amemiya/UMT/blob/4c1cad56a6078986aa292281dff4c4b0b729faa8/package/main/src/types/logic/binaryAdd.ts#L5)
+Defined in: [types/logic/binaryAdd.ts:5](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/types/logic/binaryAdd.ts#L5)
 
 ## Type Parameters
 

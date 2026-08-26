@@ -4,7 +4,7 @@
 
 > **drop**\<`T`\>(`array`, `n?`, `direction?`): `T`[]
 
-Defined in: [Array/drop.ts:13](https://github.com/riya-amemiya/UMT/blob/4c1cad56a6078986aa292281dff4c4b0b729faa8/package/main/src/Array/drop.ts#L13)
+Defined in: [Array/drop.ts:13](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Array/drop.ts#L13)
 
 Returns a new array with n elements removed from the specified direction
 

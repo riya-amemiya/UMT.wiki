@@ -4,7 +4,7 @@
 
 > **getArraysCommon**\<`O`, `T`\>(`array`, ...`arrays`): `O`
 
-Defined in: [Array/getArraysCommon.ts:8](https://github.com/riya-amemiya/UMT/blob/4c1cad56a6078986aa292281dff4c4b0b729faa8/package/main/src/Array/getArraysCommon.ts#L8)
+Defined in: [Array/getArraysCommon.ts:8](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Array/getArraysCommon.ts#L8)
 
 Extract common elements from multiple arrays
 

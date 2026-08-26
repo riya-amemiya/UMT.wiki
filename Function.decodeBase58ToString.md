@@ -4,7 +4,7 @@
 
 > **decodeBase58ToString**(`input`): `string`
 
-Defined in: [Crypto/decodeBase58ToString.ts:9](https://github.com/riya-amemiya/UMT/blob/4c1cad56a6078986aa292281dff4c4b0b729faa8/package/main/src/Crypto/decodeBase58ToString.ts#L9)
+Defined in: [Crypto/decodeBase58ToString.ts:9](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Crypto/decodeBase58ToString.ts#L9)
 
 Decodes a Base58 string to a UTF-8 string
 

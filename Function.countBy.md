@@ -4,7 +4,7 @@
 
 > **countBy**\<`T`, `K`\>(`array`, `iteratee`): `Record`\<`K`, `number`\>
 
-Defined in: [Array/countBy.ts:10](https://github.com/riya-amemiya/UMT/blob/4c1cad56a6078986aa292281dff4c4b0b729faa8/package/main/src/Array/countBy.ts#L10)
+Defined in: [Array/countBy.ts:10](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Array/countBy.ts#L10)
 
 Counts elements of an array grouped by an iteratee key
 

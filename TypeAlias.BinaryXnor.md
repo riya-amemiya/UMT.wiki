@@ -4,7 +4,7 @@
 
 > **BinaryXnor**\<`X`, `Y`\> = [`BinaryXnorParser`](../wiki/TypeAlias.BinaryXnorParser)\<`X`, `Y`\>
 
-Defined in: [types/logic/binaryXnor.ts:2](https://github.com/riya-amemiya/UMT/blob/4c1cad56a6078986aa292281dff4c4b0b729faa8/package/main/src/types/logic/binaryXnor.ts#L2)
+Defined in: [types/logic/binaryXnor.ts:2](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/types/logic/binaryXnor.ts#L2)
 
 ## Type Parameters
 
