@@ -4,7 +4,7 @@
 
 > **omitBy**\<`T`\>(`object`, `predicate`): `Partial`\<`T`\>
 
-Defined in: [Object/omitBy.ts:11](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Object/omitBy.ts#L11)
+Defined in: [Object/omitBy.ts:11](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Object/omitBy.ts#L11)
 
 Creates a new object containing only entries for which the predicate returns false.
 

@@ -4,7 +4,7 @@
 
 > **bigint**\<`T`\>(`option?`, `message?`): (`value`) => [`BigIntReturnType`](../wiki/Interface.BigIntReturnType) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`bigint`, `bigint`\>
 
-Defined in: [Validate/bigint/core.ts:31](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Validate/bigint/core.ts#L31)
+Defined in: [Validate/bigint/core.ts:31](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Validate/bigint/core.ts#L31)
 
 Creates a bigint validator with optional validation rules
 

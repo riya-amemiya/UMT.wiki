@@ -4,7 +4,7 @@
 
 > **string**\<`T`\>(`option?`, `message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`string`\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`string`, `string`\>
 
-Defined in: [Validate/string/core.ts:23](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Validate/string/core.ts#L23)
+Defined in: [Validate/string/core.ts:23](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Validate/string/core.ts#L23)
 
 Creates a string validator with optional validation rules
 

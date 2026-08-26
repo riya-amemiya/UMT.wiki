@@ -4,7 +4,7 @@
 
 > `const` **HttpStatus**: `object`
 
-Defined in: [Consts/httpStatus/index.ts:8](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Consts/httpStatus/index.ts#L8)
+Defined in: [Consts/httpStatus/index.ts:8](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Consts/httpStatus/index.ts#L8)
 
 ## Type Declaration
 

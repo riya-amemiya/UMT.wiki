@@ -2,7 +2,7 @@
 
 # Interface: Pipeline()\<T\>
 
-Defined in: [Tool/createPipeline.ts:7](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Tool/createPipeline.ts#L7)
+Defined in: [Tool/createPipeline.ts:7](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Tool/createPipeline.ts#L7)
 
 Interface representing a pipeline.
 When called without arguments, returns the stored value.
@@ -20,7 +20,7 @@ The type of value being processed in the pipeline
 
 > **Pipeline**(): `T`
 
-Defined in: [Tool/createPipeline.ts:8](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Tool/createPipeline.ts#L8)
+Defined in: [Tool/createPipeline.ts:8](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Tool/createPipeline.ts#L8)
 
 Interface representing a pipeline.
 When called without arguments, returns the stored value.
@@ -34,7 +34,7 @@ When called with a function argument, applies the function and generates a new P
 
 > **Pipeline**\<`U`\>(`transformer`): `Pipeline`\<`U`\>
 
-Defined in: [Tool/createPipeline.ts:9](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Tool/createPipeline.ts#L9)
+Defined in: [Tool/createPipeline.ts:9](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Tool/createPipeline.ts#L9)
 
 Interface representing a pipeline.
 When called without arguments, returns the stored value.

@@ -4,7 +4,7 @@
 
 > **shuffle**\<`T`\>(`array`): `T`[]
 
-Defined in: [Array/shuffle.ts:7](https://github.com/riya-amemiya/UMT/blob/5c9deca8589e6647c671a60edae3fc65f9604311/package/main/src/Array/shuffle.ts#L7)
+Defined in: [Array/shuffle.ts:7](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Array/shuffle.ts#L7)
 
 Randomly shuffles the elements of an array
 
