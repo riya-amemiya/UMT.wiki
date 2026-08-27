@@ -4,7 +4,7 @@
 
 > **date**(`message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`Date`\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`Date`, `Date`\>
 
-Defined in: [Validate/date/core.ts:20](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/Validate/date/core.ts#L20)
+Defined in: [Validate/date/core.ts:20](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/Validate/date/core.ts#L20)
 
 Creates a Date validator. The validator checks both that the value is an
 instance of Date and that it represents a valid moment in time (i.e. its

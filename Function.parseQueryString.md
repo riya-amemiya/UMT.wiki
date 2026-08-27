@@ -4,7 +4,7 @@
 
 > **parseQueryString**(`query`): `Record`\<`string`, `string`\>
 
-Defined in: [URL/parseQueryString.ts:28](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/URL/parseQueryString.ts#L28)
+Defined in: [URL/parseQueryString.ts:28](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/URL/parseQueryString.ts#L28)
 
 Parses a query string into a key-value record.
 

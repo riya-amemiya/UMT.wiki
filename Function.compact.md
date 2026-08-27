@@ -4,7 +4,7 @@
 
 > **compact**\<`T`\>(`array`): `T`[]
 
-Defined in: [Array/compact.ts:9](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/Array/compact.ts#L9)
+Defined in: [Array/compact.ts:9](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/Array/compact.ts#L9)
 
 Creates an array with all falsey values removed
 
