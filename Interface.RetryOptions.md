@@ -2,7 +2,7 @@
 
 # Interface: RetryOptions
 
-Defined in: [Async/retry.ts:3](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Async/retry.ts#L3)
+Defined in: [Async/retry.ts:3](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/Async/retry.ts#L3)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [Async/retry.ts:3](https://github.com/riya-amemiya/UMT/blob/d04bbb1e
 
 > `optional` **backoff?**: `"fixed"` \| `"exponential"` \| `"linear"`
 
-Defined in: [Async/retry.ts:6](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Async/retry.ts#L6)
+Defined in: [Async/retry.ts:6](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/Async/retry.ts#L6)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [Async/retry.ts:6](https://github.com/riya-amemiya/UMT/blob/d04bbb1e
 
 > `optional` **delay?**: `number`
 
-Defined in: [Async/retry.ts:5](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Async/retry.ts#L5)
+Defined in: [Async/retry.ts:5](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/Async/retry.ts#L5)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [Async/retry.ts:5](https://github.com/riya-amemiya/UMT/blob/d04bbb1e
 
 > `optional` **jitter?**: `boolean`
 
-Defined in: [Async/retry.ts:7](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Async/retry.ts#L7)
+Defined in: [Async/retry.ts:7](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/Async/retry.ts#L7)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [Async/retry.ts:7](https://github.com/riya-amemiya/UMT/blob/d04bbb1e
 
 > `optional` **onRetry?**: (`error`, `attempt`) => `void`
 
-Defined in: [Async/retry.ts:9](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Async/retry.ts#L9)
+Defined in: [Async/retry.ts:9](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/Async/retry.ts#L9)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [Async/retry.ts:9](https://github.com/riya-amemiya/UMT/blob/d04bbb1e
 
 > `optional` **retries?**: `number`
 
-Defined in: [Async/retry.ts:4](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Async/retry.ts#L4)
+Defined in: [Async/retry.ts:4](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/Async/retry.ts#L4)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [Async/retry.ts:4](https://github.com/riya-amemiya/UMT/blob/d04bbb1e
 
 > `optional` **shouldRetry?**: (`error`, `attempt`) => `boolean`
 
-Defined in: [Async/retry.ts:8](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Async/retry.ts#L8)
+Defined in: [Async/retry.ts:8](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/Async/retry.ts#L8)
 
 #### Parameters
 
@@ -86,4 +86,4 @@ Defined in: [Async/retry.ts:8](https://github.com/riya-amemiya/UMT/blob/d04bbb1e
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [Async/retry.ts:10](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Async/retry.ts#L10)
+Defined in: [Async/retry.ts:10](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/Async/retry.ts#L10)

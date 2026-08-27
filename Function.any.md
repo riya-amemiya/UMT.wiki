@@ -4,7 +4,7 @@
 
 > **any**(): (`value`) => [`AnyReturnType`](../wiki/Interface.AnyReturnType) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`any`, `any`\>
 
-Defined in: [Validate/any/core.ts:43](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/Validate/any/core.ts#L43)
+Defined in: [Validate/any/core.ts:43](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/Validate/any/core.ts#L43)
 
 Creates a validator that accepts any value
 

@@ -4,4 +4,4 @@
 
 > **SecondsTypeInt** = [`MinutesTypeInt`](../wiki/TypeAlias.MinutesTypeInt)
 
-Defined in: [types/clock/secondsTypeInt.ts:3](https://github.com/riya-amemiya/UMT/blob/d04bbb1e9ed67780586a0cc9693c967c3747126d/package/main/src/types/clock/secondsTypeInt.ts#L3)
+Defined in: [types/clock/secondsTypeInt.ts:3](https://github.com/riya-amemiya/UMT/blob/49fa9dfa0388e069e314ec8f1cdaa023ef94cc3d/package/main/src/types/clock/secondsTypeInt.ts#L3)
