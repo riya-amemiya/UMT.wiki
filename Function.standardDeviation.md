@@ -4,7 +4,7 @@
 
 > **standardDeviation**(`values`): `number`
 
-Defined in: [Math/standardDeviation.ts:19](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/Math/standardDeviation.ts#L19)
+Defined in: [Math/standardDeviation.ts:19](https://github.com/riya-amemiya/UMT/blob/22a444d3bceb3c17e83c12e1fd45ea63caaedd1e/package/main/src/Math/standardDeviation.ts#L19)
 
 Calculates the standard deviation of a set of values
 

@@ -4,7 +4,7 @@
 
 > **UnwrapOptional**\<`V`\> = `V` *extends* [`OptionalValidator`](../wiki/TypeAlias.OptionalValidator)\<infer Inner, infer R\> ? (`value`) => `R` : `V`
 
-Defined in: [Validate/object/required.ts:17](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/Validate/object/required.ts#L17)
+Defined in: [Validate/object/required.ts:17](https://github.com/riya-amemiya/UMT/blob/22a444d3bceb3c17e83c12e1fd45ea63caaedd1e/package/main/src/Validate/object/required.ts#L17)
 
 ## Type Parameters
 

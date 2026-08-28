@@ -2,7 +2,7 @@
 
 # Interface: DebouncedFunction()\<T\>
 
-Defined in: [Function/debounce.ts:18](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/Function/debounce.ts#L18)
+Defined in: [Function/debounce.ts:18](https://github.com/riya-amemiya/UMT/blob/22a444d3bceb3c17e83c12e1fd45ea63caaedd1e/package/main/src/Function/debounce.ts#L18)
 
 A debounced function with a cancel method.
 
@@ -14,7 +14,7 @@ A debounced function with a cancel method.
 
 > **DebouncedFunction**(...`arguments_`): `void`
 
-Defined in: [Function/debounce.ts:21](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/Function/debounce.ts#L21)
+Defined in: [Function/debounce.ts:21](https://github.com/riya-amemiya/UMT/blob/22a444d3bceb3c17e83c12e1fd45ea63caaedd1e/package/main/src/Function/debounce.ts#L21)
 
 A debounced function with a cancel method.
 
@@ -34,7 +34,7 @@ A debounced function with a cancel method.
 
 > **cancel**: () => `void`
 
-Defined in: [Function/debounce.ts:25](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/Function/debounce.ts#L25)
+Defined in: [Function/debounce.ts:25](https://github.com/riya-amemiya/UMT/blob/22a444d3bceb3c17e83c12e1fd45ea63caaedd1e/package/main/src/Function/debounce.ts#L25)
 
 Cancels any pending debounced invocation.
 

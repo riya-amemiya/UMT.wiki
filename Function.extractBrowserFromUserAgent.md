@@ -4,7 +4,7 @@
 
 > **extractBrowserFromUserAgent**(`ua`): [`SimplifiedUserAgentInfoBrowser`](../wiki/TypeAlias.SimplifiedUserAgentInfoBrowser)
 
-Defined in: [UA/extractBrowserFromUserAgent.ts:15](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/UA/extractBrowserFromUserAgent.ts#L15)
+Defined in: [UA/extractBrowserFromUserAgent.ts:15](https://github.com/riya-amemiya/UMT/blob/22a444d3bceb3c17e83c12e1fd45ea63caaedd1e/package/main/src/UA/extractBrowserFromUserAgent.ts#L15)
 
 Extracts browser information from a User-Agent string
 

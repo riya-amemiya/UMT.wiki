@@ -4,7 +4,7 @@
 
 > **OptionalValidator**\<`T`, `R`\> = (`value?`) => `R` \| [`UndefinedReturn`](../wiki/Interface.UndefinedReturn) & `object`
 
-Defined in: [Validate/object/optional.ts:18](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/Validate/object/optional.ts#L18)
+Defined in: [Validate/object/optional.ts:18](https://github.com/riya-amemiya/UMT/blob/22a444d3bceb3c17e83c12e1fd45ea63caaedd1e/package/main/src/Validate/object/optional.ts#L18)
 
 Optional validator augmented with a reference to the wrapped validator,
 used by `required()` to unwrap optional layers when rebuilding a shape

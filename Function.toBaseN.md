@@ -4,7 +4,7 @@
 
 > **toBaseN**(`value`, `radix?`): `string`
 
-Defined in: [Math/toBaseN.ts:10](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/Math/toBaseN.ts#L10)
+Defined in: [Math/toBaseN.ts:10](https://github.com/riya-amemiya/UMT/blob/22a444d3bceb3c17e83c12e1fd45ea63caaedd1e/package/main/src/Math/toBaseN.ts#L10)
 
 Converts a number to a string representation in the specified base
 

@@ -4,7 +4,7 @@
 
 > **Max**(`maximum`): (`target`, `propertyKey`) => `void`
 
-Defined in: [Decorator/Max.ts:19](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/Decorator/Max.ts#L19)
+Defined in: [Decorator/Max.ts:19](https://github.com/riya-amemiya/UMT/blob/22a444d3bceb3c17e83c12e1fd45ea63caaedd1e/package/main/src/Decorator/Max.ts#L19)
 
 Property decorator factory that requires a numeric field to be less than or
 equal to `maximum`. Non-numeric values fail. Reuses the existing

@@ -4,7 +4,7 @@
 
 > **ConstructNestedObject**\<`P`, `V`\> = `P` *extends* `` `${infer Key}.${infer Rest}` `` ? `{ [K in Key]: ConstructNestedObject<Rest, V> }` : `{ [K in P]: V }`
 
-Defined in: [types/object/pickDeep.ts:20](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/types/object/pickDeep.ts#L20)
+Defined in: [types/object/pickDeep.ts:20](https://github.com/riya-amemiya/UMT/blob/22a444d3bceb3c17e83c12e1fd45ea63caaedd1e/package/main/src/types/object/pickDeep.ts#L20)
 
 ## Type Parameters
 

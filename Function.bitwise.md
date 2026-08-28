@@ -4,7 +4,7 @@
 
 > **bitwise**(`x`, `k`, `direction?`): `number`
 
-Defined in: [Math/bitwise.ts:13](https://github.com/riya-amemiya/UMT/blob/c361bda42fc03cdff1e804ad7855acbdf2f12989/package/main/src/Math/bitwise.ts#L13)
+Defined in: [Math/bitwise.ts:13](https://github.com/riya-amemiya/UMT/blob/22a444d3bceb3c17e83c12e1fd45ea63caaedd1e/package/main/src/Math/bitwise.ts#L13)
 
 Performs bit rotation on a number
 
