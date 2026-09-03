@@ -4,7 +4,7 @@
 
 > **removeSuffix**(`string_`, `suffix`): `string`
 
-Defined in: [String/removeSuffix.ts:12](https://github.com/riya-amemiya/UMT/blob/de39a421c1f71feb187af685b9f2e12baa82d3ac/package/main/src/String/removeSuffix.ts#L12)
+Defined in: [String/removeSuffix.ts:12](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/String/removeSuffix.ts#L12)
 
 Removes the given suffix from the end of a string once, if present.
 Unlike `trimEndCharacters`, which removes any of a set of characters

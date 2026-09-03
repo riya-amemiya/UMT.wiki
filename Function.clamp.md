@@ -4,7 +4,7 @@
 
 > **clamp**(`value`, `min`, `max`): `number`
 
-Defined in: [Math/clamp.ts:16](https://github.com/riya-amemiya/UMT/blob/de39a421c1f71feb187af685b9f2e12baa82d3ac/package/main/src/Math/clamp.ts#L16)
+Defined in: [Math/clamp.ts:16](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/Math/clamp.ts#L16)
 
 Clamps a number between a minimum and maximum value.
 
