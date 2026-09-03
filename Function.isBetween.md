@@ -4,7 +4,7 @@
 
 > **isBetween**(`date`, `start`, `end`, `unit?`, `inclusivity?`): `boolean`
 
-Defined in: [Date/isBetween.ts:21](https://github.com/riya-amemiya/UMT/blob/89fddcef74aebcdf50f78d9f7ae36c114d9c02aa/package/main/src/Date/isBetween.ts#L21)
+Defined in: [Date/isBetween.ts:21](https://github.com/riya-amemiya/UMT/blob/de39a421c1f71feb187af685b9f2e12baa82d3ac/package/main/src/Date/isBetween.ts#L21)
 
 Returns true when `date` lies between `start` and `end`.
 Without a unit, compares exact timestamps.

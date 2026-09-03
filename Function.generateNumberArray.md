@@ -4,7 +4,7 @@
 
 > **generateNumberArray**(`length`, `min?`, `max?`, `random?`): `number`[]
 
-Defined in: [Array/generateNumberArray.ts:16](https://github.com/riya-amemiya/UMT/blob/89fddcef74aebcdf50f78d9f7ae36c114d9c02aa/package/main/src/Array/generateNumberArray.ts#L16)
+Defined in: [Array/generateNumberArray.ts:16](https://github.com/riya-amemiya/UMT/blob/de39a421c1f71feb187af685b9f2e12baa82d3ac/package/main/src/Array/generateNumberArray.ts#L16)
 
 Generates an array of numbers with the specified length
 

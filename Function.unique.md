@@ -4,7 +4,7 @@
 
 > **unique**\<`T`\>(`array`): `T`[]
 
-Defined in: [Array/unique.ts:6](https://github.com/riya-amemiya/UMT/blob/89fddcef74aebcdf50f78d9f7ae36c114d9c02aa/package/main/src/Array/unique.ts#L6)
+Defined in: [Array/unique.ts:6](https://github.com/riya-amemiya/UMT/blob/de39a421c1f71feb187af685b9f2e12baa82d3ac/package/main/src/Array/unique.ts#L6)
 
 Removes duplicate values from an array
 
