@@ -4,4 +4,4 @@
 
 > **ParseEmailLevel** = `"basic"` \| `"rfc822"` \| `"rfc2822"` \| `"rfc5321"` \| `"rfc5322"`
 
-Defined in: [Validate/parseEmail.ts:1](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/Validate/parseEmail.ts#L1)
+Defined in: [Validate/parseEmail.ts:1](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Validate/parseEmail.ts#L1)

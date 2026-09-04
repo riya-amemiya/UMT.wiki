@@ -4,7 +4,7 @@
 
 > **StringToUnion**\<`S`\> = `S` *extends* `` `${infer F}${infer R}` `` ? `F` \| `StringToUnion`\<`R`\> : `never`
 
-Defined in: [types/logic/stringToUnion.ts:2](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/types/logic/stringToUnion.ts#L2)
+Defined in: [types/logic/stringToUnion.ts:2](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/types/logic/stringToUnion.ts#L2)
 
 ## Type Parameters
 

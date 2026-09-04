@@ -4,7 +4,7 @@
 
 > **getQuarter**(`date`): `1` \| `2` \| `3` \| `4`
 
-Defined in: [Date/getQuarter.ts:12](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/Date/getQuarter.ts#L12)
+Defined in: [Date/getQuarter.ts:12](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Date/getQuarter.ts#L12)
 
 Returns the calendar quarter (1-4) for the date's local month.
 Matches startOf(..., "quarter"): Jan-Mar=1, Apr-Jun=2, Jul-Sep=3,

@@ -2,7 +2,7 @@
 
 # Interface: FunctionValidator()\<Inputs, Output\>
 
-Defined in: [Validate/function/core.ts:82](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/Validate/function/core.ts#L82)
+Defined in: [Validate/function/core.ts:82](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Validate/function/core.ts#L82)
 
 Validator value enriched with an `implement()` method that returns a
 runtime-checked wrapper of a concrete function matching the schema.
@@ -23,7 +23,7 @@ Validator describing the return value
 
 > **FunctionValidator**(`value`): [`FunctionReturnType`](../wiki/Interface.FunctionReturnType)\<`Inputs`, `Output`\>
 
-Defined in: [Validate/function/core.ts:83](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/Validate/function/core.ts#L83)
+Defined in: [Validate/function/core.ts:83](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Validate/function/core.ts#L83)
 
 Validator value enriched with an `implement()` method that returns a
 runtime-checked wrapper of a concrete function matching the schema.
@@ -44,7 +44,7 @@ runtime-checked wrapper of a concrete function matching the schema.
 
 > **implement**: (`function__`) => [`InferFunction`](../wiki/TypeAlias.InferFunction)\<`Inputs`, `Output`\>
 
-Defined in: [Validate/function/core.ts:84](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/Validate/function/core.ts#L84)
+Defined in: [Validate/function/core.ts:84](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Validate/function/core.ts#L84)
 
 #### Parameters
 

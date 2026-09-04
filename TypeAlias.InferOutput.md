@@ -4,7 +4,7 @@
 
 > **InferOutput**\<`Output`\> = `Output` *extends* [`FunctionAnyValidator`](../wiki/TypeAlias.FunctionAnyValidator) ? [`FunctionExtractValidatedType`](../wiki/TypeAlias.FunctionExtractValidatedType)\<`Output`\> : `any`
 
-Defined in: [Validate/function/core.ts:36](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/Validate/function/core.ts#L36)
+Defined in: [Validate/function/core.ts:36](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Validate/function/core.ts#L36)
 
 ## Type Parameters
 

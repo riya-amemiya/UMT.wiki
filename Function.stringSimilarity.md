@@ -4,7 +4,7 @@
 
 > **stringSimilarity**(`string1`, `string2`): `number`
 
-Defined in: [String/stringSimilarity.ts:10](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/String/stringSimilarity.ts#L10)
+Defined in: [String/stringSimilarity.ts:10](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/String/stringSimilarity.ts#L10)
 
 Calculates the similarity between two strings as a percentage
 Uses Levenshtein distance normalized by the length of the longer string

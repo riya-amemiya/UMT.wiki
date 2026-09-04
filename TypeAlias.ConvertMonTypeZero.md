@@ -4,7 +4,7 @@
 
 > **ConvertMonTypeZero**\<`T`\> = `` `${T}` `` *extends* \`$\{1\}$\{0 \| 1 \| 2\}\` ? `T` : `` `${0}${T}` ``
 
-Defined in: [types/date/convertMonTypeZero.ts:1](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/types/date/convertMonTypeZero.ts#L1)
+Defined in: [types/date/convertMonTypeZero.ts:1](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/types/date/convertMonTypeZero.ts#L1)
 
 ## Type Parameters
 

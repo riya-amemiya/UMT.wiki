@@ -4,7 +4,7 @@
 
 > **lazyMap**\<`T`, `U`\>(`iterable`, `function_`): `Generator`\<`U`, `void`, `undefined`\>
 
-Defined in: [Iterator/lazyMap.ts:10](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/Iterator/lazyMap.ts#L10)
+Defined in: [Iterator/lazyMap.ts:10](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Iterator/lazyMap.ts#L10)
 
 Lazily maps values from an iterable using a generator
 

@@ -4,7 +4,7 @@
 
 > **snakeCase**(`string_`): `string`
 
-Defined in: [String/snakeCase.ts:11](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/String/snakeCase.ts#L11)
+Defined in: [String/snakeCase.ts:11](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/String/snakeCase.ts#L11)
 
 Converts a string to snake_case.
 

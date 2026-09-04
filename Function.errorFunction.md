@@ -4,7 +4,7 @@
 
 > **errorFunction**\<`E`\>(`error`): [`ErrorType`](../wiki/Interface.ErrorType)\<`E`\>
 
-Defined in: [Error/safeExecute.ts:31](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/Error/safeExecute.ts#L31)
+Defined in: [Error/safeExecute.ts:31](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Error/safeExecute.ts#L31)
 
 Creates an error result
 

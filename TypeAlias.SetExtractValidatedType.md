@@ -4,7 +4,7 @@
 
 > **SetExtractValidatedType**\<`V`\> = `V` *extends* (`value`) => `object` ? [`ValidateType`](../wiki/TypeAlias.ValidateType)\<`T`\> : `never`
 
-Defined in: [Validate/set/core.ts:18](https://github.com/riya-amemiya/UMT/blob/515c04a267a613cda532de0000f7fc9772ec81f2/package/main/src/Validate/set/core.ts#L18)
+Defined in: [Validate/set/core.ts:18](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Validate/set/core.ts#L18)
 
 ## Type Parameters
 
