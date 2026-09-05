@@ -4,6 +4,6 @@
 
 > `const` **OneMonthMs31**: `2678400000`
 
-Defined in: [Consts/clock.ts:44](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Consts/clock.ts#L44)
+Defined in: [Consts/clock.ts:44](https://github.com/riya-amemiya/UMT/blob/70f342cef70fbf31888075901a96bc32b0bdfc95/package/main/src/Consts/clock.ts#L44)
 
 Number of milliseconds in one month (31 days)

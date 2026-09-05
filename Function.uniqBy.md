@@ -4,7 +4,7 @@
 
 > **uniqBy**\<`T`, `K`\>(`array`, `selector`): `T`
 
-Defined in: [Array/uniqBy.ts:7](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Array/uniqBy.ts#L7)
+Defined in: [Array/uniqBy.ts:7](https://github.com/riya-amemiya/UMT/blob/70f342cef70fbf31888075901a96bc32b0bdfc95/package/main/src/Array/uniqBy.ts#L7)
 
 Removes duplicate values from an array based on a selector function
 

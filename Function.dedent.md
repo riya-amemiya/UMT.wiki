@@ -4,7 +4,7 @@
 
 > **dedent**(`string_`, ...`values`): `string`
 
-Defined in: [String/dedent.ts:19](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/String/dedent.ts#L19)
+Defined in: [String/dedent.ts:19](https://github.com/riya-amemiya/UMT/blob/70f342cef70fbf31888075901a96bc32b0bdfc95/package/main/src/String/dedent.ts#L19)
 
 Removes the minimum common leading whitespace from each line of the input.
 Works as a plain function or as a tagged template literal.

@@ -4,7 +4,7 @@
 
 > **IterateeFunction**\<`T`\> = (`value`) => [`PropertyName`](../wiki/TypeAlias.PropertyName)
 
-Defined in: [Object/keyBy.ts:2](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Object/keyBy.ts#L2)
+Defined in: [Object/keyBy.ts:2](https://github.com/riya-amemiya/UMT/blob/70f342cef70fbf31888075901a96bc32b0bdfc95/package/main/src/Object/keyBy.ts#L2)
 
 ## Type Parameters
 

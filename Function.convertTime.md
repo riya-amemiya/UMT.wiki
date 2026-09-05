@@ -4,7 +4,7 @@
 
 > **convertTime**(`value`, `fromUnit`, `toUnit`): `number`
 
-Defined in: [Time/convertTime.ts:25](https://github.com/riya-amemiya/UMT/blob/ee970310342edbd08457dafffe4517efe004d3c2/package/main/src/Time/convertTime.ts#L25)
+Defined in: [Time/convertTime.ts:25](https://github.com/riya-amemiya/UMT/blob/70f342cef70fbf31888075901a96bc32b0bdfc95/package/main/src/Time/convertTime.ts#L25)
 
 Converts time between different units
 
