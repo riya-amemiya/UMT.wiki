@@ -4,4 +4,4 @@
 
 > **UpToFifty** = `40` \| `41` \| `42` \| `43` \| `44` \| `45` \| `46` \| `47` \| `48` \| `49` \| `50`
 
-Defined in: [types/int/upToFifty.ts:1](https://github.com/riya-amemiya/UMT/blob/70f342cef70fbf31888075901a96bc32b0bdfc95/package/main/src/types/int/upToFifty.ts#L1)
+Defined in: [types/int/upToFifty.ts:1](https://github.com/riya-amemiya/UMT/blob/257848bed72bfadd5689f16af6d20c7fa3cac148/package/main/src/types/int/upToFifty.ts#L1)

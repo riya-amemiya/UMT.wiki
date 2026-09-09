@@ -4,7 +4,7 @@
 
 > **randomFloat**(`min`, `max`): `number`
 
-Defined in: [Random/randomFloat.ts:9](https://github.com/riya-amemiya/UMT/blob/70f342cef70fbf31888075901a96bc32b0bdfc95/package/main/src/Random/randomFloat.ts#L9)
+Defined in: [Random/randomFloat.ts:9](https://github.com/riya-amemiya/UMT/blob/257848bed72bfadd5689f16af6d20c7fa3cac148/package/main/src/Random/randomFloat.ts#L9)
 
 Returns a random float in the half-open interval `[min, max)`.
 

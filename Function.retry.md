@@ -4,7 +4,7 @@
 
 > **retry**\<`T`\>(`function_`, `options?`): `Promise`\<`T`\>
 
-Defined in: [Async/retry.ts:43](https://github.com/riya-amemiya/UMT/blob/70f342cef70fbf31888075901a96bc32b0bdfc95/package/main/src/Async/retry.ts#L43)
+Defined in: [Async/retry.ts:43](https://github.com/riya-amemiya/UMT/blob/257848bed72bfadd5689f16af6d20c7fa3cac148/package/main/src/Async/retry.ts#L43)
 
 Retries an async function until it succeeds or the retry budget is exhausted.
 Supports fixed, linear, or exponential backoff, optional jitter, and

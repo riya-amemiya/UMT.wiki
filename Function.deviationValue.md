@@ -4,7 +4,7 @@
 
 > **deviationValue**(`value`, `averageValue`, `standardDeviationValue`): `number`
 
-Defined in: [Math/deviationValue.ts:9](https://github.com/riya-amemiya/UMT/blob/70f342cef70fbf31888075901a96bc32b0bdfc95/package/main/src/Math/deviationValue.ts#L9)
+Defined in: [Math/deviationValue.ts:9](https://github.com/riya-amemiya/UMT/blob/257848bed72bfadd5689f16af6d20c7fa3cac148/package/main/src/Math/deviationValue.ts#L9)
 
 Calculate standard score (deviation value)
 
