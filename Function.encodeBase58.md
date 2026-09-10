@@ -4,7 +4,7 @@
 
 > **encodeBase58**(`input`): `string`
 
-Defined in: [Crypto/encodeBase58.ts:9](https://github.com/riya-amemiya/UMT/blob/257848bed72bfadd5689f16af6d20c7fa3cac148/package/main/src/Crypto/encodeBase58.ts#L9)
+Defined in: [Crypto/encodeBase58.ts:9](https://github.com/riya-amemiya/UMT/blob/877af40522930b2d3e74699a575a3dc4b2113bd7/package/main/src/Crypto/encodeBase58.ts#L9)
 
 Encodes a string or Uint8Array to Base58 format
 

@@ -4,7 +4,7 @@
 
 > **keyBy**\<`T`\>(`collection`, `iteratee?`): `Record`\<[`PropertyName`](../wiki/TypeAlias.PropertyName), `T`\>
 
-Defined in: [Object/keyBy.ts:20](https://github.com/riya-amemiya/UMT/blob/257848bed72bfadd5689f16af6d20c7fa3cac148/package/main/src/Object/keyBy.ts#L20)
+Defined in: [Object/keyBy.ts:20](https://github.com/riya-amemiya/UMT/blob/877af40522930b2d3e74699a575a3dc4b2113bd7/package/main/src/Object/keyBy.ts#L20)
 
 Creates an object composed of keys generated from the results of running each element of collection through iteratee
 
