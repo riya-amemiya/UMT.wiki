@@ -4,7 +4,7 @@
 
 > **StandardSchemaV1InferOutput**\<`Schema`\> = `NonNullable`\<`Schema`\[`"~standard"`\]\[`"types"`\]\>\[`"output"`\]
 
-Defined in: [Validate/standardSchema.ts:112](https://github.com/riya-amemiya/UMT/blob/877af40522930b2d3e74699a575a3dc4b2113bd7/package/main/src/Validate/standardSchema.ts#L112)
+Defined in: [Validate/standardSchema.ts:112](https://github.com/riya-amemiya/UMT/blob/fdbff92e6d668ebdc7879d383123d32f06ddbfef/package/main/src/Validate/standardSchema.ts#L112)
 
 Infers the output type of a Standard Schema V1 implementation.
 
