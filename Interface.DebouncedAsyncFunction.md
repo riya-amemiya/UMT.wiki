@@ -2,7 +2,7 @@
 
 # Interface: DebouncedAsyncFunction()\<A, R\>
 
-Defined in: [Async/debounceAsync.ts:1](https://github.com/riya-amemiya/UMT/blob/fdbff92e6d668ebdc7879d383123d32f06ddbfef/package/main/src/Async/debounceAsync.ts#L1)
+Defined in: [Async/debounceAsync.ts:1](https://github.com/riya-amemiya/UMT/blob/2f97d2910a2484836a0fb7a399ca740049acca24/package/main/src/Async/debounceAsync.ts#L1)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [Async/debounceAsync.ts:1](https://github.com/riya-amemiya/UMT/blob/
 
 > **DebouncedAsyncFunction**(...`arguments_`): `Promise`\<`R`\>
 
-Defined in: [Async/debounceAsync.ts:2](https://github.com/riya-amemiya/UMT/blob/fdbff92e6d668ebdc7879d383123d32f06ddbfef/package/main/src/Async/debounceAsync.ts#L2)
+Defined in: [Async/debounceAsync.ts:2](https://github.com/riya-amemiya/UMT/blob/2f97d2910a2484836a0fb7a399ca740049acca24/package/main/src/Async/debounceAsync.ts#L2)
 
 ## Parameters
 
@@ -34,7 +34,7 @@ Defined in: [Async/debounceAsync.ts:2](https://github.com/riya-amemiya/UMT/blob/
 
 > **cancel**: () => `void`
 
-Defined in: [Async/debounceAsync.ts:3](https://github.com/riya-amemiya/UMT/blob/fdbff92e6d668ebdc7879d383123d32f06ddbfef/package/main/src/Async/debounceAsync.ts#L3)
+Defined in: [Async/debounceAsync.ts:3](https://github.com/riya-amemiya/UMT/blob/2f97d2910a2484836a0fb7a399ca740049acca24/package/main/src/Async/debounceAsync.ts#L3)
 
 #### Returns
 

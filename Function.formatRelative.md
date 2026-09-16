@@ -4,7 +4,7 @@
 
 > **formatRelative**(`date`, `baseDate?`, `locale?`): `string`
 
-Defined in: [Date/formatRelative.ts:33](https://github.com/riya-amemiya/UMT/blob/fdbff92e6d668ebdc7879d383123d32f06ddbfef/package/main/src/Date/formatRelative.ts#L33)
+Defined in: [Date/formatRelative.ts:33](https://github.com/riya-amemiya/UMT/blob/2f97d2910a2484836a0fb7a399ca740049acca24/package/main/src/Date/formatRelative.ts#L33)
 
 Formats a date relative to a base date using Intl.RelativeTimeFormat.
 Picks the largest unit that fits the absolute delta.
