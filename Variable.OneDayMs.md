@@ -4,6 +4,6 @@
 
 > `const` **OneDayMs**: `86400000`
 
-Defined in: [Consts/clock.ts:19](https://github.com/riya-amemiya/UMT/blob/2f97d2910a2484836a0fb7a399ca740049acca24/package/main/src/Consts/clock.ts#L19)
+Defined in: [Consts/clock.ts:19](https://github.com/riya-amemiya/UMT/blob/d2cf6a6e95e20415361d38524d17f725e5b997ca/package/main/src/Consts/clock.ts#L19)
 
 Number of milliseconds in one day
