@@ -4,7 +4,7 @@
 
 > **getObjectsDiff**\<`T`\>(`object`, ...`objects`): `Partial`\<`T`\>
 
-Defined in: [Object/getObjectsDiff.ts:37](https://github.com/riya-amemiya/UMT/blob/d2cf6a6e95e20415361d38524d17f725e5b997ca/package/main/src/Object/getObjectsDiff.ts#L37)
+Defined in: [Object/getObjectsDiff.ts:37](https://github.com/riya-amemiya/UMT/blob/31aa620280fdf5ef575f659a1d2e6faa8d3cc914/package/main/src/Object/getObjectsDiff.ts#L37)
 
 Extract key-value pairs that appear in exactly one input object.
 

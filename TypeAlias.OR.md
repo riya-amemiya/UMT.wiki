@@ -4,7 +4,7 @@
 
 > **OR**\<`X`, `Y`\> = [`isBoolean`](../wiki/TypeAlias.isBoolean)\<`X`\> *extends* `true` ? `true` : [`isBoolean`](../wiki/TypeAlias.isBoolean)\<`Y`\> *extends* `true` ? `true` : `false`
 
-Defined in: [types/logic/or.ts:3](https://github.com/riya-amemiya/UMT/blob/d2cf6a6e95e20415361d38524d17f725e5b997ca/package/main/src/types/logic/or.ts#L3)
+Defined in: [types/logic/or.ts:3](https://github.com/riya-amemiya/UMT/blob/31aa620280fdf5ef575f659a1d2e6faa8d3cc914/package/main/src/types/logic/or.ts#L3)
 
 ## Type Parameters
 

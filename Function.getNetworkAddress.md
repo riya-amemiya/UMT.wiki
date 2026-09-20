@@ -4,7 +4,7 @@
 
 > **getNetworkAddress**(`ip`, `subnetMask`): `number`
 
-Defined in: [IP/getNetworkAddress.ts:11](https://github.com/riya-amemiya/UMT/blob/d2cf6a6e95e20415361d38524d17f725e5b997ca/package/main/src/IP/getNetworkAddress.ts#L11)
+Defined in: [IP/getNetworkAddress.ts:11](https://github.com/riya-amemiya/UMT/blob/31aa620280fdf5ef575f659a1d2e6faa8d3cc914/package/main/src/IP/getNetworkAddress.ts#L11)
 
 Calculates the network address from an IP address and subnet mask
 

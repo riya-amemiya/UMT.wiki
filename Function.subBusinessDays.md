@@ -4,7 +4,7 @@
 
 > **subBusinessDays**(`date`, `amount`, `holidays?`): `Date`
 
-Defined in: [Date/subBusinessDays.ts:14](https://github.com/riya-amemiya/UMT/blob/d2cf6a6e95e20415361d38524d17f725e5b997ca/package/main/src/Date/subBusinessDays.ts#L14)
+Defined in: [Date/subBusinessDays.ts:14](https://github.com/riya-amemiya/UMT/blob/31aa620280fdf5ef575f659a1d2e6faa8d3cc914/package/main/src/Date/subBusinessDays.ts#L14)
 
 Subtracts business days from a date.
 Equivalent to addBusinessDays(date, -amount, holidays).

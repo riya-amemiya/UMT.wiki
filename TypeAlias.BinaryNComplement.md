@@ -4,7 +4,7 @@
 
 > **BinaryNComplement**\<`X`\> = [`BinaryFullAdder`](../wiki/TypeAlias.BinaryFullAdder)\<[`BinaryComplementParser`](../wiki/TypeAlias.BinaryComplementParser)\<`X`\>, [`StringReverse`](../wiki/TypeAlias.StringReverse)\<`` `1${ShiftString<ZeroString<LengthOfString<X>>>}` ``\>, [`LengthOfString`](../wiki/TypeAlias.LengthOfString)\<`X`\>\>
 
-Defined in: [types/logic/binaryNComplement.ts:9](https://github.com/riya-amemiya/UMT/blob/d2cf6a6e95e20415361d38524d17f725e5b997ca/package/main/src/types/logic/binaryNComplement.ts#L9)
+Defined in: [types/logic/binaryNComplement.ts:9](https://github.com/riya-amemiya/UMT/blob/31aa620280fdf5ef575f659a1d2e6faa8d3cc914/package/main/src/types/logic/binaryNComplement.ts#L9)
 
 ## Type Parameters
 
