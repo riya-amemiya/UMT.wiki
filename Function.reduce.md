@@ -4,7 +4,7 @@
 
 > **reduce**(`x`, `y`): \{ `gcd?`: `undefined`; `x`: `number`; `y`: `number`; \} \| \{ `gcd`: `number`; `x`: `number`; `y`: `number`; \}
 
-Defined in: [Math/reduce.ts:14](https://github.com/riya-amemiya/UMT/blob/31aa620280fdf5ef575f659a1d2e6faa8d3cc914/package/main/src/Math/reduce.ts#L14)
+Defined in: [Math/reduce.ts:14](https://github.com/riya-amemiya/UMT/blob/fd6eb71770f4fac04ee5e76bd6616d578e0a53f5/package/main/src/Math/reduce.ts#L14)
 
 Reduces a fraction to its lowest terms
 
