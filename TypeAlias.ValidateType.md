@@ -4,7 +4,7 @@
 
 > **ValidateType**\<`T`\> = `T` *extends* [`LiteralBrand`](../wiki/TypeAlias.LiteralBrand)\<infer L\> ? `L` : `T` *extends* `"string"` \| `"number"` \| `"boolean"` ? [`_ValidateType`](../wiki/TypeAlias._ValidateType)\<`T`\> : `T` *extends* `"undefined"` \| `"null"` ? [`_ValidateType2`](../wiki/TypeAlias._ValidateType2)\<`T`\> : `T` *extends* `"bigint"` \| `"any"` \| `"unknown"` \| `"never"` ? [`_ValidateType3`](../wiki/TypeAlias._ValidateType3)\<`T`\> : `T`
 
-Defined in: [Validate/type.ts:103](https://github.com/riya-amemiya/UMT/blob/fd6eb71770f4fac04ee5e76bd6616d578e0a53f5/package/main/src/Validate/type.ts#L103)
+Defined in: [Validate/type.ts:103](https://github.com/riya-amemiya/UMT/blob/30eba28d0a52ad9af9796b274fa4223fbfcc94c0/package/main/src/Validate/type.ts#L103)
 
 Maps string literal type names back to their TypeScript types
 

@@ -4,7 +4,7 @@
 
 > **ObjectValidator**\<`T`\> = (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<[`InferObject`](../wiki/TypeAlias.InferObject)\<`T`\>\> & `object`
 
-Defined in: [Validate/object/core.ts:57](https://github.com/riya-amemiya/UMT/blob/fd6eb71770f4fac04ee5e76bd6616d578e0a53f5/package/main/src/Validate/object/core.ts#L57)
+Defined in: [Validate/object/core.ts:57](https://github.com/riya-amemiya/UMT/blob/30eba28d0a52ad9af9796b274fa4223fbfcc94c0/package/main/src/Validate/object/core.ts#L57)
 
 Object validator augmented with the original `shape` map. The shape map is
 exposed so derived helpers such as `pick()`, `omit()`, `partial()`, and

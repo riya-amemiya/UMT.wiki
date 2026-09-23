@@ -4,7 +4,7 @@
 
 > **BinaryToDecimal**\<`X`\> = [`BinaryToDecimalParser`](../wiki/TypeAlias.BinaryToDecimalParser)\<`X`\>
 
-Defined in: [types/logic/binaryToDecimal.ts:28](https://github.com/riya-amemiya/UMT/blob/fd6eb71770f4fac04ee5e76bd6616d578e0a53f5/package/main/src/types/logic/binaryToDecimal.ts#L28)
+Defined in: [types/logic/binaryToDecimal.ts:28](https://github.com/riya-amemiya/UMT/blob/30eba28d0a52ad9af9796b274fa4223fbfcc94c0/package/main/src/types/logic/binaryToDecimal.ts#L28)
 
 ## Type Parameters
 

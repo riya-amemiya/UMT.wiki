@@ -4,7 +4,7 @@
 
 > **NumberToArray**\<`T`, `U`\> = `U`\[`"length"`\] *extends* `T` ? `U` : `NumberToArray`\<`T`, \[`...U`, `U`\[`"length"`\]\]\>
 
-Defined in: [types/math/numberToArray.ts:2](https://github.com/riya-amemiya/UMT/blob/fd6eb71770f4fac04ee5e76bd6616d578e0a53f5/package/main/src/types/math/numberToArray.ts#L2)
+Defined in: [types/math/numberToArray.ts:2](https://github.com/riya-amemiya/UMT/blob/30eba28d0a52ad9af9796b274fa4223fbfcc94c0/package/main/src/types/math/numberToArray.ts#L2)
 
 ## Type Parameters
 

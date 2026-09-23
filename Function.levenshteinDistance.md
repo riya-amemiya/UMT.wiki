@@ -4,7 +4,7 @@
 
 > **levenshteinDistance**(`string1`, `string2`): `number`
 
-Defined in: [String/levenshteinDistance.ts:8](https://github.com/riya-amemiya/UMT/blob/fd6eb71770f4fac04ee5e76bd6616d578e0a53f5/package/main/src/String/levenshteinDistance.ts#L8)
+Defined in: [String/levenshteinDistance.ts:8](https://github.com/riya-amemiya/UMT/blob/30eba28d0a52ad9af9796b274fa4223fbfcc94c0/package/main/src/String/levenshteinDistance.ts#L8)
 
 Calculates the Levenshtein distance between two strings
 Returns the minimum number of single-character edits (insertions, deletions, or substitutions)

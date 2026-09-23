@@ -4,7 +4,7 @@
 
 > **FirstNChars**\<`S`, `N`, `C`, `A`\> = `C`\[`"length"`\] *extends* `N` ? `A` : `S` *extends* `` `${infer Head}${infer Rest}` `` ? `FirstNChars`\<`Rest`, `N`, \[`...C`, `Head`\], `` `${A}${Head}` ``\> : `never`
 
-Defined in: [types/logic/firstNChars.ts:1](https://github.com/riya-amemiya/UMT/blob/fd6eb71770f4fac04ee5e76bd6616d578e0a53f5/package/main/src/types/logic/firstNChars.ts#L1)
+Defined in: [types/logic/firstNChars.ts:1](https://github.com/riya-amemiya/UMT/blob/30eba28d0a52ad9af9796b274fa4223fbfcc94c0/package/main/src/types/logic/firstNChars.ts#L1)
 
 ## Type Parameters
 
