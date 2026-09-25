@@ -4,7 +4,7 @@
 
 > **BinaryAdd**\<`X`, `Y`\> = [`StringReverse`](../wiki/TypeAlias.StringReverse)\<[`First8Chars`](../wiki/TypeAlias.First8Chars)\<[`StringReverse`](../wiki/TypeAlias.StringReverse)\<[`BinaryAddParser`](../wiki/TypeAlias.BinaryAddParser)\<[`StringReverse`](../wiki/TypeAlias.StringReverse)\<`X`\>, [`StringReverse`](../wiki/TypeAlias.StringReverse)\<`Y`\>\>\>\>\>
 
-Defined in: [types/logic/binaryAdd.ts:27](https://github.com/riya-amemiya/UMT/blob/30eba28d0a52ad9af9796b274fa4223fbfcc94c0/package/main/src/types/logic/binaryAdd.ts#L27)
+Defined in: [types/logic/binaryAdd.ts:27](https://github.com/riya-amemiya/UMT/blob/deab51e785273e88088c2d3618bf9ea13556f65b/package/main/src/types/logic/binaryAdd.ts#L27)
 
 ## Type Parameters
 

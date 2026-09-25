@@ -4,7 +4,7 @@
 
 > **newDateInt**\<`T`\>(`year`, `mon`, `day`, `hours?`, `minutes?`, `seconds?`, `milliseconds?`): `Date`
 
-Defined in: [Date/new.ts:26](https://github.com/riya-amemiya/UMT/blob/30eba28d0a52ad9af9796b274fa4223fbfcc94c0/package/main/src/Date/new.ts#L26)
+Defined in: [Date/new.ts:26](https://github.com/riya-amemiya/UMT/blob/deab51e785273e88088c2d3618bf9ea13556f65b/package/main/src/Date/new.ts#L26)
 
 Create a new Date object from numeric values
 
