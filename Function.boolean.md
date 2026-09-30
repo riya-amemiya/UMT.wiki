@@ -4,7 +4,7 @@
 
 > **boolean**(`message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`boolean`\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`boolean`, `boolean`\>
 
-Defined in: [Validate/boolean/core.ts:18](https://github.com/riya-amemiya/UMT/blob/deab51e785273e88088c2d3618bf9ea13556f65b/package/main/src/Validate/boolean/core.ts#L18)
+Defined in: [Validate/boolean/core.ts:18](https://github.com/riya-amemiya/UMT/blob/8fec9ebb9beec73a3c78055e6593ffb67b4cce46/package/main/src/Validate/boolean/core.ts#L18)
 
 Creates a boolean validator
 

@@ -4,7 +4,7 @@
 
 > **exactLength**(`length`, `message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
 
-Defined in: [Validate/string/exactLength.ts:14](https://github.com/riya-amemiya/UMT/blob/deab51e785273e88088c2d3618bf9ea13556f65b/package/main/src/Validate/string/exactLength.ts#L14)
+Defined in: [Validate/string/exactLength.ts:14](https://github.com/riya-amemiya/UMT/blob/8fec9ebb9beec73a3c78055e6593ffb67b4cce46/package/main/src/Validate/string/exactLength.ts#L14)
 
 Creates a validator for checking if a string has an exact length
 
