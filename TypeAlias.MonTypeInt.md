@@ -4,4 +4,4 @@
 
 > **MonTypeInt** = `1` \| `2` \| `3` \| `4` \| `5` \| `6` \| `7` \| `8` \| `9` \| `10` \| `11` \| `12`
 
-Defined in: [types/date/monTypeInt.ts:1](https://github.com/riya-amemiya/UMT/blob/3ef32d37219802816ac5ead8f282445f3169337c/package/main/src/types/date/monTypeInt.ts#L1)
+Defined in: [types/date/monTypeInt.ts:1](https://github.com/riya-amemiya/UMT/blob/73d4d578dd105d373c8d81a4f97bad8012cad158/package/main/src/types/date/monTypeInt.ts#L1)

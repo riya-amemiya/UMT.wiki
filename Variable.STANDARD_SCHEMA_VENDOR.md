@@ -4,7 +4,7 @@
 
 > `const` **STANDARD\_SCHEMA\_VENDOR**: `"umt"` = `"umt"`
 
-Defined in: [Validate/standardSchema.ts:122](https://github.com/riya-amemiya/UMT/blob/3ef32d37219802816ac5ead8f282445f3169337c/package/main/src/Validate/standardSchema.ts#L122)
+Defined in: [Validate/standardSchema.ts:122](https://github.com/riya-amemiya/UMT/blob/73d4d578dd105d373c8d81a4f97bad8012cad158/package/main/src/Validate/standardSchema.ts#L122)
 
 Vendor identifier used by all UMT validators when advertising Standard
 Schema V1 compatibility. External tools may key off this value to attach
