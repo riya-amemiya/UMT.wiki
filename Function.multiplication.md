@@ -4,7 +4,7 @@
 
 > **multiplication**(...`numbers`): `number`
 
-Defined in: [Math/multiplication.ts:18](https://github.com/riya-amemiya/UMT/blob/8fec9ebb9beec73a3c78055e6593ffb67b4cce46/package/main/src/Math/multiplication.ts#L18)
+Defined in: [Math/multiplication.ts:18](https://github.com/riya-amemiya/UMT/blob/3ef32d37219802816ac5ead8f282445f3169337c/package/main/src/Math/multiplication.ts#L18)
 
 Performs multiplication without floating point errors for any number of arguments
 

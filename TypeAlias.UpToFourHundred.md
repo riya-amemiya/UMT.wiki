@@ -4,4 +4,4 @@
 
 > **UpToFourHundred** = `390` \| `391` \| `392` \| `393` \| `394` \| `395` \| `396` \| `397` \| `398` \| `399` \| `400`
 
-Defined in: [types/int/upToFourHundred.ts:1](https://github.com/riya-amemiya/UMT/blob/8fec9ebb9beec73a3c78055e6593ffb67b4cce46/package/main/src/types/int/upToFourHundred.ts#L1)
+Defined in: [types/int/upToFourHundred.ts:1](https://github.com/riya-amemiya/UMT/blob/3ef32d37219802816ac5ead8f282445f3169337c/package/main/src/types/int/upToFourHundred.ts#L1)
