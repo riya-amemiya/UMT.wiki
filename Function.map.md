@@ -4,7 +4,7 @@
 
 > **map**\<`KV`, `VV`, `K`, `V`\>(`keyValidator?`, `valueValidator?`, `message?`): (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`Map`\<`K`, `V`\>\> & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`Map`\<`K`, `V`\>, `Map`\<`K`, `V`\>\>
 
-Defined in: [Validate/map/core.ts:32](https://github.com/riya-amemiya/UMT/blob/7d8a0b8a8497d17798bc6b89dfb84b172d14cb61/package/main/src/Validate/map/core.ts#L32)
+Defined in: [Validate/map/core.ts:32](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/Validate/map/core.ts#L32)
 
 Creates a Map validator. The validator can optionally accept per-entry key
 and value validators that are applied to every entry of the map. When the
@@ -49,7 +49,7 @@ Validator applied to every value
 
 ### message?
 
-`string`
+`string` = `""`
 
 Custom error message for type validation
 

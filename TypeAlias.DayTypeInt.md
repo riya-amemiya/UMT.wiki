@@ -4,7 +4,7 @@
 
 > **DayTypeInt**\<`T`\> = `T` *extends* `2` ? `1` \| `2` \| `3` \| `4` \| `5` \| `6` \| `7` \| `8` \| `9` \| `10` \| `11` \| `12` \| `13` \| `14` \| `15` \| `16` \| `17` \| `18` \| `19` \| `20` \| `21` \| `22` \| `23` \| `24` \| `25` \| `26` \| `27` \| `28` \| `29` : `T` *extends* [`MonthsWithout31DaysInt`](../wiki/TypeAlias.MonthsWithout31DaysInt) ? `1` \| `2` \| `3` \| `4` \| `5` \| `6` \| `7` \| `8` \| `9` \| `10` \| `11` \| `12` \| `13` \| `14` \| `15` \| `16` \| `17` \| `18` \| `19` \| `20` \| `21` \| `22` \| `23` \| `24` \| `25` \| `26` \| `27` \| `28` \| `29` \| `30` : `1` \| `2` \| `3` \| `4` \| `5` \| `6` \| `7` \| `8` \| `9` \| `10` \| `11` \| `12` \| `13` \| `14` \| `15` \| `16` \| `17` \| `18` \| `19` \| `20` \| `21` \| `22` \| `23` \| `24` \| `25` \| `26` \| `27` \| `28` \| `29` \| `30` \| `31`
 
-Defined in: [types/date/dayTypeInt.ts:3](https://github.com/riya-amemiya/UMT/blob/7d8a0b8a8497d17798bc6b89dfb84b172d14cb61/package/main/src/types/date/dayTypeInt.ts#L3)
+Defined in: [types/date/dayTypeInt.ts:3](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/types/date/dayTypeInt.ts#L3)
 
 ## Type Parameters
 

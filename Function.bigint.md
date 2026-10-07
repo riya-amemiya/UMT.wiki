@@ -4,7 +4,7 @@
 
 > **bigint**\<`T`\>(`option?`, `message?`): (`value`) => [`BigIntReturnType`](../wiki/Interface.BigIntReturnType) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`bigint`, `bigint`\>
 
-Defined in: [Validate/bigint/core.ts:31](https://github.com/riya-amemiya/UMT/blob/7d8a0b8a8497d17798bc6b89dfb84b172d14cb61/package/main/src/Validate/bigint/core.ts#L31)
+Defined in: [Validate/bigint/core.ts:31](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/Validate/bigint/core.ts#L31)
 
 Creates a bigint validator with optional validation rules
 
@@ -26,7 +26,7 @@ Array of validation functions to apply
 
 ### message?
 
-`string`
+`string` = `""`
 
 Custom error message for type validation
 

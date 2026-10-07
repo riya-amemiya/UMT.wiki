@@ -4,7 +4,7 @@
 
 > **words**(`string_`, `pattern?`): `string`[]
 
-Defined in: [String/words.ts:12](https://github.com/riya-amemiya/UMT/blob/7d8a0b8a8497d17798bc6b89dfb84b172d14cb61/package/main/src/String/words.ts#L12)
+Defined in: [String/words.ts:12](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/String/words.ts#L12)
 
 Splits a string into words on case boundaries and non-alphanumeric separators.
 Uses Unicode property escapes so CJK and other letters are preserved.

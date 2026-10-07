@@ -4,7 +4,7 @@
 
 > **hasNoLetters**(`text`): `boolean`
 
-Defined in: [String/hasNoLetters.ts:12](https://github.com/riya-amemiya/UMT/blob/7d8a0b8a8497d17798bc6b89dfb84b172d14cb61/package/main/src/String/hasNoLetters.ts#L12)
+Defined in: [String/hasNoLetters.ts:12](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/String/hasNoLetters.ts#L12)
 
 Checks if the string contains no letters (contains only emojis, numbers, or special characters)
 
