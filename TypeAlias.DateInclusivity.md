@@ -4,7 +4,7 @@
 
 > **DateInclusivity** = `"()"` \| `"[]"` \| `"[)"` \| `"(]"`
 
-Defined in: [Date/dateInclusivity.ts:8](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/Date/dateInclusivity.ts#L8)
+Defined in: [Date/dateInclusivity.ts:8](https://github.com/riya-amemiya/UMT/blob/7c7b3100557e9951715a9653b22d7cdb5b835f23/package/main/src/Date/dateInclusivity.ts#L8)
 
 Inclusivity for range comparisons.
 - "()": exclusive start and end

@@ -4,7 +4,7 @@
 
 > **GetValueAtPath**\<`T`, `P`\> = `P` *extends* `` `${infer Key}.${infer Rest}` `` ? `Key` *extends* keyof `T` ? `T`\[`Key`\] *extends* `object` ? `GetValueAtPath`\<`T`\[`Key`\], `Rest`\> : `never` : `never` : `P` *extends* keyof `T` ? `T`\[`P`\] : `never`
 
-Defined in: [types/object/pickDeep.ts:6](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/types/object/pickDeep.ts#L6)
+Defined in: [types/object/pickDeep.ts:6](https://github.com/riya-amemiya/UMT/blob/7c7b3100557e9951715a9653b22d7cdb5b835f23/package/main/src/types/object/pickDeep.ts#L6)
 
 ## Type Parameters
 

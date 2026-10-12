@@ -4,7 +4,7 @@
 
 > **LengthBetween**(`minimum`, `maximum`): (`target`, `propertyKey`) => `void`
 
-Defined in: [Decorator/LengthBetween.ts:19](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/Decorator/LengthBetween.ts#L19)
+Defined in: [Decorator/LengthBetween.ts:19](https://github.com/riya-amemiya/UMT/blob/7c7b3100557e9951715a9653b22d7cdb5b835f23/package/main/src/Decorator/LengthBetween.ts#L19)
 
 Property decorator factory that requires a string or array field to have a
 length within the inclusive range `[minimum, maximum]`. Values without a

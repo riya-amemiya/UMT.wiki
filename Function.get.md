@@ -4,7 +4,7 @@
 
 > **get**\<`T`\>(`object`, `path`, `defaultValue?`): `T` \| `undefined`
 
-Defined in: [Object/get.ts:16](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/Object/get.ts#L16)
+Defined in: [Object/get.ts:16](https://github.com/riya-amemiya/UMT/blob/7c7b3100557e9951715a9653b22d7cdb5b835f23/package/main/src/Object/get.ts#L16)
 
 ## Type Parameters
 

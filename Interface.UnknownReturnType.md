@@ -2,7 +2,7 @@
 
 # Interface: UnknownReturnType
 
-Defined in: [Validate/unknown/core.ts:18](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/Validate/unknown/core.ts#L18)
+Defined in: [Validate/unknown/core.ts:18](https://github.com/riya-amemiya/UMT/blob/7c7b3100557e9951715a9653b22d7cdb5b835f23/package/main/src/Validate/unknown/core.ts#L18)
 
 Return type produced by an `unknown` validator. Exposes the literal
 `"unknown"` tag through the `type` field so `ValidateType<"unknown">` can
@@ -15,7 +15,7 @@ helpers.
 
 > **message**: `string`
 
-Defined in: [Validate/unknown/core.ts:20](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/Validate/unknown/core.ts#L20)
+Defined in: [Validate/unknown/core.ts:20](https://github.com/riya-amemiya/UMT/blob/7c7b3100557e9951715a9653b22d7cdb5b835f23/package/main/src/Validate/unknown/core.ts#L20)
 
 ***
 
@@ -23,7 +23,7 @@ Defined in: [Validate/unknown/core.ts:20](https://github.com/riya-amemiya/UMT/bl
 
 > **type**: `"unknown"`
 
-Defined in: [Validate/unknown/core.ts:21](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/Validate/unknown/core.ts#L21)
+Defined in: [Validate/unknown/core.ts:21](https://github.com/riya-amemiya/UMT/blob/7c7b3100557e9951715a9653b22d7cdb5b835f23/package/main/src/Validate/unknown/core.ts#L21)
 
 ***
 
@@ -31,4 +31,4 @@ Defined in: [Validate/unknown/core.ts:21](https://github.com/riya-amemiya/UMT/bl
 
 > **validate**: `boolean`
 
-Defined in: [Validate/unknown/core.ts:19](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/Validate/unknown/core.ts#L19)
+Defined in: [Validate/unknown/core.ts:19](https://github.com/riya-amemiya/UMT/blob/7c7b3100557e9951715a9653b22d7cdb5b835f23/package/main/src/Validate/unknown/core.ts#L19)

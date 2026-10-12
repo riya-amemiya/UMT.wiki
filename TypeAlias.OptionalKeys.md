@@ -4,7 +4,7 @@
 
 > **OptionalKeys**\<`T`\> = `{ [K in keyof T]: undefined extends T[K] ? K : never }`\[keyof `T`\]
 
-Defined in: [Validate/type.ts:119](https://github.com/riya-amemiya/UMT/blob/d3180b871582b5101123c10fcfe42c62322ffdc5/package/main/src/Validate/type.ts#L119)
+Defined in: [Validate/type.ts:119](https://github.com/riya-amemiya/UMT/blob/7c7b3100557e9951715a9653b22d7cdb5b835f23/package/main/src/Validate/type.ts#L119)
 
 ## Type Parameters
 
