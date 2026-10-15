@@ -4,7 +4,7 @@
 
 > **merge**\<`T`, `U`\>(`target`, ...`sources`): `T` & [`UnionToIntersection`](../wiki/TypeAlias.UnionToIntersection)\<`U`\[`number`\]\>
 
-Defined in: [Object/merge.ts:19](https://github.com/riya-amemiya/UMT/blob/7c7b3100557e9951715a9653b22d7cdb5b835f23/package/main/src/Object/merge.ts#L19)
+Defined in: [Object/merge.ts:19](https://github.com/riya-amemiya/UMT/blob/a1b5d46465ba67217538ca2c48727b011b0ef1d1/package/main/src/Object/merge.ts#L19)
 
 Merges multiple objects into a single object (shallow merge)
 

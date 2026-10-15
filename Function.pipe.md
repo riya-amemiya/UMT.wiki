@@ -4,7 +4,7 @@
 
 > **pipe**\<`T`\>(`initialValue`): [`Pipe`](../wiki/Class.Pipe)\<`T`\>
 
-Defined in: [Tool/pipe.ts:111](https://github.com/riya-amemiya/UMT/blob/7c7b3100557e9951715a9653b22d7cdb5b835f23/package/main/src/Tool/pipe.ts#L111)
+Defined in: [Tool/pipe.ts:111](https://github.com/riya-amemiya/UMT/blob/a1b5d46465ba67217538ca2c48727b011b0ef1d1/package/main/src/Tool/pipe.ts#L111)
 
 Creates a new Pipe instance with an initial value
 
