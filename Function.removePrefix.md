@@ -4,7 +4,7 @@
 
 > **removePrefix**(`string_`, `prefix`): `string`
 
-Defined in: [String/removePrefix.ts:12](https://github.com/riya-amemiya/UMT/blob/a1b5d46465ba67217538ca2c48727b011b0ef1d1/package/main/src/String/removePrefix.ts#L12)
+Defined in: [String/removePrefix.ts:12](https://github.com/riya-amemiya/UMT/blob/d172fe68207ab5408da850e2e28691d25d1df603/package/main/src/String/removePrefix.ts#L12)
 
 Removes the given prefix from the start of a string once, if present.
 Unlike `trimStartCharacters`, which removes any of a set of characters

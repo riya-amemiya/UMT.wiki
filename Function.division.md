@@ -4,7 +4,7 @@
 
 > **division**\<`T`\>(`x`, `y`, `isFloor?`): `T` *extends* `true` ? `number` : `number`[]
 
-Defined in: [Math/division.ts:12](https://github.com/riya-amemiya/UMT/blob/a1b5d46465ba67217538ca2c48727b011b0ef1d1/package/main/src/Math/division.ts#L12)
+Defined in: [Math/division.ts:12](https://github.com/riya-amemiya/UMT/blob/d172fe68207ab5408da850e2e28691d25d1df603/package/main/src/Math/division.ts#L12)
 
 Performs division without floating point errors
 
