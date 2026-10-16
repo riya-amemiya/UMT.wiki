@@ -4,7 +4,7 @@
 
 > **throttle**\<`T`\>(`function_`, `wait`): [`ThrottledFunction`](../wiki/Interface.ThrottledFunction)\<`T`\>
 
-Defined in: [Function/throttle.ts:30](https://github.com/riya-amemiya/UMT/blob/d172fe68207ab5408da850e2e28691d25d1df603/package/main/src/Function/throttle.ts#L30)
+Defined in: [Function/throttle.ts:30](https://github.com/riya-amemiya/UMT/blob/21e80b3080a2ed4c89a3ee49b78c408644a9f74e/package/main/src/Function/throttle.ts#L30)
 
 Creates a throttled version of the provided function that only
 invokes it at most once per the specified wait period.

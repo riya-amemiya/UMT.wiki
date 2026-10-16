@@ -4,7 +4,7 @@
 
 > **flattenObject**\<`T`\>(`object`, `separator?`): `Record`\<`string`, `unknown`\>
 
-Defined in: [Object/flattenObject.ts:13](https://github.com/riya-amemiya/UMT/blob/d172fe68207ab5408da850e2e28691d25d1df603/package/main/src/Object/flattenObject.ts#L13)
+Defined in: [Object/flattenObject.ts:13](https://github.com/riya-amemiya/UMT/blob/21e80b3080a2ed4c89a3ee49b78c408644a9f74e/package/main/src/Object/flattenObject.ts#L13)
 
 Recursively flattens a nested plain object into a single-level object
 keyed by joined paths. Arrays and non-plain objects are kept as-is.

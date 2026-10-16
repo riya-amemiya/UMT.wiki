@@ -4,7 +4,7 @@
 
 > **randomInt**(`min`, `max`): `number`
 
-Defined in: [Random/randomInt.ts:9](https://github.com/riya-amemiya/UMT/blob/d172fe68207ab5408da850e2e28691d25d1df603/package/main/src/Random/randomInt.ts#L9)
+Defined in: [Random/randomInt.ts:9](https://github.com/riya-amemiya/UMT/blob/21e80b3080a2ed4c89a3ee49b78c408644a9f74e/package/main/src/Random/randomInt.ts#L9)
 
 Returns a random integer in the closed interval `[min, max]`.
 

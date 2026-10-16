@@ -4,7 +4,7 @@
 
 > **isDeepEqual**(`a`, `b`, `options?`): `boolean`
 
-Defined in: [Validate/isDeepEqual.ts:29](https://github.com/riya-amemiya/UMT/blob/d172fe68207ab5408da850e2e28691d25d1df603/package/main/src/Validate/isDeepEqual.ts#L29)
+Defined in: [Validate/isDeepEqual.ts:29](https://github.com/riya-amemiya/UMT/blob/21e80b3080a2ed4c89a3ee49b78c408644a9f74e/package/main/src/Validate/isDeepEqual.ts#L29)
 
 Performs a deep equality comparison between two values
 

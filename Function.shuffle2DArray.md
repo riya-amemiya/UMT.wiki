@@ -4,7 +4,7 @@
 
 > **shuffle2DArray**\<`T`\>(`array`): `T`[][]
 
-Defined in: [Array/shuffle2DArray.ts:9](https://github.com/riya-amemiya/UMT/blob/d172fe68207ab5408da850e2e28691d25d1df603/package/main/src/Array/shuffle2DArray.ts#L9)
+Defined in: [Array/shuffle2DArray.ts:9](https://github.com/riya-amemiya/UMT/blob/21e80b3080a2ed4c89a3ee49b78c408644a9f74e/package/main/src/Array/shuffle2DArray.ts#L9)
 
 Shuffles all elements in a 2D array while maintaining the row lengths
 
