@@ -4,7 +4,7 @@
 
 > **memoize**\<`A`, `R`, `K`\>(`function_`, `options?`): [`MemoizedFunction`](../wiki/Interface.MemoizedFunction)\<`A`, `R`, `K`\>
 
-Defined in: [Function/memoize.ts:44](https://github.com/riya-amemiya/UMT/blob/21e80b3080a2ed4c89a3ee49b78c408644a9f74e/package/main/src/Function/memoize.ts#L44)
+Defined in: [Function/memoize.ts:44](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/Function/memoize.ts#L44)
 
 Creates a memoized version of the provided function. Results are
 cached in a Map keyed by the first argument (or a custom resolver).

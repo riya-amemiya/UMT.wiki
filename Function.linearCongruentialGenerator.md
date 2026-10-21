@@ -4,7 +4,7 @@
 
 > **linearCongruentialGenerator**(`seed`, `max?`, `multiplier?`, `increment?`): `number`
 
-Defined in: [Math/linearCongruentialGenerator.ts:11](https://github.com/riya-amemiya/UMT/blob/21e80b3080a2ed4c89a3ee49b78c408644a9f74e/package/main/src/Math/linearCongruentialGenerator.ts#L11)
+Defined in: [Math/linearCongruentialGenerator.ts:11](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/Math/linearCongruentialGenerator.ts#L11)
 
 Linear Congruential Generator for random number generation
 

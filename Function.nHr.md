@@ -4,7 +4,7 @@
 
 > **nHr**(`n`, `r`): `number`
 
-Defined in: [Math/nHr.ts:13](https://github.com/riya-amemiya/UMT/blob/21e80b3080a2ed4c89a3ee49b78c408644a9f74e/package/main/src/Math/nHr.ts#L13)
+Defined in: [Math/nHr.ts:13](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/Math/nHr.ts#L13)
 
 Calculates combinations with repetition (nHr) - ways to choose r items from n items with repetition allowed
 

@@ -4,7 +4,7 @@
 
 > **camelCase**(`string_`): `string`
 
-Defined in: [String/camelCase.ts:6](https://github.com/riya-amemiya/UMT/blob/21e80b3080a2ed4c89a3ee49b78c408644a9f74e/package/main/src/String/camelCase.ts#L6)
+Defined in: [String/camelCase.ts:6](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/String/camelCase.ts#L6)
 
 Converts a string to camelCase
 

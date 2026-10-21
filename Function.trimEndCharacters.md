@@ -4,7 +4,7 @@
 
 > **trimEndCharacters**(`string_`, `chars`): `string`
 
-Defined in: [String/trimEndCharacters.ts:14](https://github.com/riya-amemiya/UMT/blob/21e80b3080a2ed4c89a3ee49b78c408644a9f74e/package/main/src/String/trimEndCharacters.ts#L14)
+Defined in: [String/trimEndCharacters.ts:14](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/String/trimEndCharacters.ts#L14)
 
 Removes specified characters from the end of a string
 
