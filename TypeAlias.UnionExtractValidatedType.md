@@ -4,7 +4,7 @@
 
 > **UnionExtractValidatedType**\<`V`\> = `V` *extends* (`value`) => `object` ? [`ValidateType`](../wiki/TypeAlias.ValidateType)\<`T`\> : `never`
 
-Defined in: [Validate/object/union.ts:16](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/Validate/object/union.ts#L16)
+Defined in: [Validate/object/union.ts:16](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/Validate/object/union.ts#L16)
 
 ## Type Parameters
 

@@ -4,7 +4,7 @@
 
 > **truncate**(`string_`, `length`, `suffix?`): `string`
 
-Defined in: [String/truncate.ts:12](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/String/truncate.ts#L12)
+Defined in: [String/truncate.ts:12](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/String/truncate.ts#L12)
 
 Truncate a string to a specified length
 

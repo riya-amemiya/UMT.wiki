@@ -4,7 +4,7 @@
 
 > **isNumber**\<`T`\>(`number`, `loose?`): number is T extends true ? string \| number : number
 
-Defined in: [Validate/isNumber.ts:10](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/Validate/isNumber.ts#L10)
+Defined in: [Validate/isNumber.ts:10](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/Validate/isNumber.ts#L10)
 
 Determines if the value represents a number
 

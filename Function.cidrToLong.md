@@ -4,7 +4,7 @@
 
 > **cidrToLong**(`cidr`): `number`
 
-Defined in: [IP/cidrToLong.ts:6](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/IP/cidrToLong.ts#L6)
+Defined in: [IP/cidrToLong.ts:6](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/IP/cidrToLong.ts#L6)
 
 Converts CIDR notation to a subnet mask number
 

@@ -4,7 +4,7 @@
 
 > **ZeroString**\<`N`, `A`\> = [`LengthOfString`](../wiki/TypeAlias.LengthOfString)\<`A`\> *extends* `N` ? `A` : `ZeroString`\<`N`, `` `${A}0` ``\>
 
-Defined in: [types/logic/zeroString.ts:3](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/types/logic/zeroString.ts#L3)
+Defined in: [types/logic/zeroString.ts:3](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/types/logic/zeroString.ts#L3)
 
 ## Type Parameters
 

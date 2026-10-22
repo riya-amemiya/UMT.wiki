@@ -2,7 +2,7 @@
 
 # Interface: FieldRule
 
-Defined in: [Decorator/FieldRule.ts:1](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/Decorator/FieldRule.ts#L1)
+Defined in: [Decorator/FieldRule.ts:1](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/Decorator/FieldRule.ts#L1)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [Decorator/FieldRule.ts:1](https://github.com/riya-amemiya/UMT/blob/
 
 > **message**: `string`
 
-Defined in: [Decorator/FieldRule.ts:3](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/Decorator/FieldRule.ts#L3)
+Defined in: [Decorator/FieldRule.ts:3](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/Decorator/FieldRule.ts#L3)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [Decorator/FieldRule.ts:3](https://github.com/riya-amemiya/UMT/blob/
 
 > **validate**: (`value`) => `boolean`
 
-Defined in: [Decorator/FieldRule.ts:2](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/Decorator/FieldRule.ts#L2)
+Defined in: [Decorator/FieldRule.ts:2](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/Decorator/FieldRule.ts#L2)
 
 #### Parameters
 

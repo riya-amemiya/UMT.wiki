@@ -4,4 +4,4 @@
 
 > **UpToNineHundredTwenty** = `910` \| `911` \| `912` \| `913` \| `914` \| `915` \| `916` \| `917` \| `918` \| `919` \| `920`
 
-Defined in: [types/int/upToNineHundredTwenty.ts:1](https://github.com/riya-amemiya/UMT/blob/99787b08684edb56b3cd520b447fe501aef41806/package/main/src/types/int/upToNineHundredTwenty.ts#L1)
+Defined in: [types/int/upToNineHundredTwenty.ts:1](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/types/int/upToNineHundredTwenty.ts#L1)
