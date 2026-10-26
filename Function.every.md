@@ -4,7 +4,7 @@
 
 > **every**\<`T`\>(...`predicates`): (...`arguments_`) => `boolean`
 
-Defined in: [Predicate/every.ts:15](https://github.com/riya-amemiya/UMT/blob/eca854b047d913cfaafd57c7bb06892a78e2a8f4/package/main/src/Predicate/every.ts#L15)
+Defined in: [Predicate/every.ts:15](https://github.com/riya-amemiya/UMT/blob/ddab613991f324f56275fecf311d8ff553874355/package/main/src/Predicate/every.ts#L15)
 
 Creates a predicate that returns true only when all given
 predicates return true, using short-circuit evaluation
@@ -19,7 +19,7 @@ predicates return true, using short-circuit evaluation
 
 ### predicates
 
-...(...`arguments_`) => `boolean`[]
+...((...`arguments_`) => `boolean`)[]
 
 The predicates to combine
 

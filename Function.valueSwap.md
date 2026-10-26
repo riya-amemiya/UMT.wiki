@@ -4,7 +4,7 @@
 
 > **valueSwap**(`x`, `y`): \[`number`, `number`\]
 
-Defined in: [Math/valueSwap.ts:9](https://github.com/riya-amemiya/UMT/blob/eca854b047d913cfaafd57c7bb06892a78e2a8f4/package/main/src/Math/valueSwap.ts#L9)
+Defined in: [Math/valueSwap.ts:9](https://github.com/riya-amemiya/UMT/blob/ddab613991f324f56275fecf311d8ff553874355/package/main/src/Math/valueSwap.ts#L9)
 
 Swaps two numbers to ensure x < y
 

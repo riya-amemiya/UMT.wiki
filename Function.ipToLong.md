@@ -4,7 +4,7 @@
 
 > **ipToLong**(`ip`): `number`
 
-Defined in: [IP/ipToLong.ts:6](https://github.com/riya-amemiya/UMT/blob/eca854b047d913cfaafd57c7bb06892a78e2a8f4/package/main/src/IP/ipToLong.ts#L6)
+Defined in: [IP/ipToLong.ts:6](https://github.com/riya-amemiya/UMT/blob/ddab613991f324f56275fecf311d8ff553874355/package/main/src/IP/ipToLong.ts#L6)
 
 Converts an IPv4 address to a 32-bit number
 

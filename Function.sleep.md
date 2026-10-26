@@ -4,7 +4,7 @@
 
 > **sleep**(`ms`): `Promise`\<`void`\>
 
-Defined in: [Async/sleep.ts:8](https://github.com/riya-amemiya/UMT/blob/eca854b047d913cfaafd57c7bb06892a78e2a8f4/package/main/src/Async/sleep.ts#L8)
+Defined in: [Async/sleep.ts:8](https://github.com/riya-amemiya/UMT/blob/ddab613991f324f56275fecf311d8ff553874355/package/main/src/Async/sleep.ts#L8)
 
 Returns a promise that resolves after the specified milliseconds
 

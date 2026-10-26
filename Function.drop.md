@@ -4,7 +4,7 @@
 
 > **drop**\<`T`\>(`array`, `n?`, `direction?`): `T`[]
 
-Defined in: [Array/drop.ts:13](https://github.com/riya-amemiya/UMT/blob/eca854b047d913cfaafd57c7bb06892a78e2a8f4/package/main/src/Array/drop.ts#L13)
+Defined in: [Array/drop.ts:13](https://github.com/riya-amemiya/UMT/blob/ddab613991f324f56275fecf311d8ff553874355/package/main/src/Array/drop.ts#L13)
 
 Returns a new array with n elements removed from the specified direction
 
@@ -30,7 +30,7 @@ The number of elements to remove
 
 ### direction?
 
-`"left"` \| `"right"` \| `"between"`
+`"left"` \| `"right"` \| `"between"` = `"left"`
 
 The direction to remove elements from
 

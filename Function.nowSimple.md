@@ -4,7 +4,7 @@
 
 > **nowSimple**(`timeDifference?`): `Date`
 
-Defined in: [Simple/Date/nowSimple.ts:11](https://github.com/riya-amemiya/UMT/blob/eca854b047d913cfaafd57c7bb06892a78e2a8f4/package/main/src/Simple/Date/nowSimple.ts#L11)
+Defined in: [Simple/Date/nowSimple.ts:11](https://github.com/riya-amemiya/UMT/blob/ddab613991f324f56275fecf311d8ff553874355/package/main/src/Simple/Date/nowSimple.ts#L11)
 
 Get current date and time
 
@@ -12,7 +12,7 @@ Get current date and time
 
 ### timeDifference?
 
-[`HoursTypeInt`](../wiki/TypeAlias.HoursTypeInt) \| [`HoursType`](../wiki/TypeAlias.HoursType)
+[`HoursTypeInt`](../wiki/TypeAlias.HoursTypeInt) \| [`HoursType`](../wiki/TypeAlias.HoursType) = `9`
 
 Time zone difference in hours (default: 9)
 
