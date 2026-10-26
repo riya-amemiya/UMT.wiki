@@ -4,6 +4,6 @@
 
 > **TimeUnit** = `"milliseconds"` \| `"seconds"` \| `"minutes"` \| `"hours"`
 
-Defined in: [types/time/timeUnit.ts:4](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/types/time/timeUnit.ts#L4)
+Defined in: [types/time/timeUnit.ts:4](https://github.com/riya-amemiya/UMT/blob/eca854b047d913cfaafd57c7bb06892a78e2a8f4/package/main/src/types/time/timeUnit.ts#L4)
 
 Type representing time units

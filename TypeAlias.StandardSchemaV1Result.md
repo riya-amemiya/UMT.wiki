@@ -4,7 +4,7 @@
 
 > **StandardSchemaV1Result**\<`Output`\> = [`StandardSchemaV1SuccessResult`](../wiki/Interface.StandardSchemaV1SuccessResult)\<`Output`\> \| [`StandardSchemaV1FailureResult`](../wiki/Interface.StandardSchemaV1FailureResult)
 
-Defined in: [Validate/standardSchema.ts:51](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/Validate/standardSchema.ts#L51)
+Defined in: [Validate/standardSchema.ts:51](https://github.com/riya-amemiya/UMT/blob/eca854b047d913cfaafd57c7bb06892a78e2a8f4/package/main/src/Validate/standardSchema.ts#L51)
 
 The result type produced by `Props.validate`.
 

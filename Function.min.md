@@ -4,7 +4,7 @@
 
 > **min**(...`number_`): `number`
 
-Defined in: [Math/min.ts:7](https://github.com/riya-amemiya/UMT/blob/6dc546f9d6342d233c103ece23d3feec302f46c0/package/main/src/Math/min.ts#L7)
+Defined in: [Math/min.ts:7](https://github.com/riya-amemiya/UMT/blob/eca854b047d913cfaafd57c7bb06892a78e2a8f4/package/main/src/Math/min.ts#L7)
 
 Returns the minimum value from the input numbers
 
