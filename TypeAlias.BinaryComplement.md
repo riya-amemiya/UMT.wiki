@@ -4,7 +4,7 @@
 
 > **BinaryComplement**\<`X`\> = [`First8Chars`](../wiki/TypeAlias.First8Chars)\<[`BinaryAdd`](../wiki/TypeAlias.BinaryAdd)\<[`BinaryComplementParser`](../wiki/TypeAlias.BinaryComplementParser)\<`X`\>, `"00000001"`\>\>
 
-Defined in: [types/logic/binaryComplement.ts:12](https://github.com/riya-amemiya/UMT/blob/ddab613991f324f56275fecf311d8ff553874355/package/main/src/types/logic/binaryComplement.ts#L12)
+Defined in: [types/logic/binaryComplement.ts:12](https://github.com/riya-amemiya/UMT/blob/35b2562959c1d55779a272300fe68a62ee48b68d/package/main/src/types/logic/binaryComplement.ts#L12)
 
 ## Type Parameters
 

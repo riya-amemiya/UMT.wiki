@@ -4,7 +4,7 @@
 
 > **solveEquation**(`coefficients`, `constants`): `number`[]
 
-Defined in: [Math/solveEquation.ts:23](https://github.com/riya-amemiya/UMT/blob/ddab613991f324f56275fecf311d8ff553874355/package/main/src/Math/solveEquation.ts#L23)
+Defined in: [Math/solveEquation.ts:23](https://github.com/riya-amemiya/UMT/blob/35b2562959c1d55779a272300fe68a62ee48b68d/package/main/src/Math/solveEquation.ts#L23)
 
 Solves a system of linear equations using Gaussian elimination
 

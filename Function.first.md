@@ -4,7 +4,7 @@
 
 > **first**\<`T`\>(`array`): [`First`](../wiki/TypeAlias.First)\<`T`\> *extends* `never` ? `T`\[`number`\] \| `undefined` : [`First`](../wiki/TypeAlias.First)\<`T`\>
 
-Defined in: [Array/first.ts:9](https://github.com/riya-amemiya/UMT/blob/ddab613991f324f56275fecf311d8ff553874355/package/main/src/Array/first.ts#L9)
+Defined in: [Array/first.ts:9](https://github.com/riya-amemiya/UMT/blob/35b2562959c1d55779a272300fe68a62ee48b68d/package/main/src/Array/first.ts#L9)
 
 Returns the first element of an array
 

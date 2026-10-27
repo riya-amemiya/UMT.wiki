@@ -4,7 +4,7 @@
 
 > **DurationUnit** = `"ms"` \| `"s"` \| `"m"` \| `"h"` \| `"d"` \| `"w"` \| `"M"` \| `"y"`
 
-Defined in: [Date/durationUnit.ts:12](https://github.com/riya-amemiya/UMT/blob/ddab613991f324f56275fecf311d8ff553874355/package/main/src/Date/durationUnit.ts#L12)
+Defined in: [Date/durationUnit.ts:12](https://github.com/riya-amemiya/UMT/blob/35b2562959c1d55779a272300fe68a62ee48b68d/package/main/src/Date/durationUnit.ts#L12)
 
 Supported duration units for date arithmetic.
 - ms: milliseconds
