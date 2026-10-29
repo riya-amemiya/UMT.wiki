@@ -4,7 +4,7 @@
 
 > **toUnix**(`date`, `unit?`): `number`
 
-Defined in: [Date/toUnix.ts:14](https://github.com/riya-amemiya/UMT/blob/cb8f66cd65eec3e907d2e1df26a79a76ed9c5e5b/package/main/src/Date/toUnix.ts#L14)
+Defined in: [Date/toUnix.ts:14](https://github.com/riya-amemiya/UMT/blob/e800ac69e81c59957e3c5bbf109d85bcb4a11544/package/main/src/Date/toUnix.ts#L14)
 
 Converts a Date to a Unix timestamp.
 Default unit is seconds, floored to an integer.

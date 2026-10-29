@@ -2,14 +2,14 @@
 
 # Function: unknown()
 
-> **unknown**(): (`value`) => [`UnknownReturnType`](../wiki/Interface.UnknownReturnType) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`unknown`, `unknown`\>
+> **unknown**(): ((`value`) => [`UnknownReturnType`](../wiki/Interface.UnknownReturnType)) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`unknown`, `unknown`\>
 
-Defined in: [Validate/unknown/core.ts:40](https://github.com/riya-amemiya/UMT/blob/cb8f66cd65eec3e907d2e1df26a79a76ed9c5e5b/package/main/src/Validate/unknown/core.ts#L40)
+Defined in: [Validate/unknown/core.ts:40](https://github.com/riya-amemiya/UMT/blob/e800ac69e81c59957e3c5bbf109d85bcb4a11544/package/main/src/Validate/unknown/core.ts#L40)
 
 Creates a validator that accepts any value but typed as unknown
 
 ## Returns
 
-(`value`) => [`UnknownReturnType`](../wiki/Interface.UnknownReturnType) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`unknown`, `unknown`\>
+((`value`) => [`UnknownReturnType`](../wiki/Interface.UnknownReturnType)) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`unknown`, `unknown`\>
 
 - Validator that always succeeds
