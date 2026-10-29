@@ -4,7 +4,7 @@
 
 > **isNotNullish**\<`T`\>(`value`): value is Exclude\<T, null \| undefined\>
 
-Defined in: [Predicate/isNotNullish.ts:11](https://github.com/riya-amemiya/UMT/blob/35b2562959c1d55779a272300fe68a62ee48b68d/package/main/src/Predicate/isNotNullish.ts#L11)
+Defined in: [Predicate/isNotNullish.ts:11](https://github.com/riya-amemiya/UMT/blob/cb8f66cd65eec3e907d2e1df26a79a76ed9c5e5b/package/main/src/Predicate/isNotNullish.ts#L11)
 
 Checks whether a value is null or undefined
 

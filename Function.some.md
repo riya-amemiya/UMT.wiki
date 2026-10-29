@@ -4,7 +4,7 @@
 
 > **some**\<`T`\>(...`predicates`): (...`arguments_`) => `boolean`
 
-Defined in: [Predicate/some.ts:16](https://github.com/riya-amemiya/UMT/blob/35b2562959c1d55779a272300fe68a62ee48b68d/package/main/src/Predicate/some.ts#L16)
+Defined in: [Predicate/some.ts:16](https://github.com/riya-amemiya/UMT/blob/cb8f66cd65eec3e907d2e1df26a79a76ed9c5e5b/package/main/src/Predicate/some.ts#L16)
 
 Creates a predicate that returns true when at least one of
 the given predicates returns true, using short-circuit evaluation

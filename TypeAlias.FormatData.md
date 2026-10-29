@@ -4,7 +4,7 @@
 
 > **FormatData** = `Record`\<`string`, `unknown`\> \| [`FormatValue`](../wiki/TypeAlias.FormatValue)[]
 
-Defined in: [types/string/formatString/formatData.ts:18](https://github.com/riya-amemiya/UMT/blob/35b2562959c1d55779a272300fe68a62ee48b68d/package/main/src/types/string/formatString/formatData.ts#L18)
+Defined in: [types/string/formatString/formatData.ts:18](https://github.com/riya-amemiya/UMT/blob/cb8f66cd65eec3e907d2e1df26a79a76ed9c5e5b/package/main/src/types/string/formatString/formatData.ts#L18)
 
 Data structure for formatString input.
 
