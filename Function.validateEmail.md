@@ -4,7 +4,7 @@
 
 > **validateEmail**(`message?`, `options?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
 
-Defined in: [Validate/string/validateEmail.ts:14](https://github.com/riya-amemiya/UMT/blob/e800ac69e81c59957e3c5bbf109d85bcb4a11544/package/main/src/Validate/string/validateEmail.ts#L14)
+Defined in: [Validate/string/validateEmail.ts:14](https://github.com/riya-amemiya/UMT/blob/f8dfe51541b18e339dfbb6838b1922a8ae5f4d3b/package/main/src/Validate/string/validateEmail.ts#L14)
 
 Creates a validator for checking if a string is a valid email address
 
