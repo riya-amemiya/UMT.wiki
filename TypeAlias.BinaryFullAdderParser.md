@@ -4,7 +4,7 @@
 
 > **BinaryFullAdderParser**\<`X`, `Y`, `A`, `C`\> = `X` *extends* `` `${infer F}${infer R}` `` ? `Y` *extends* `` `${infer F2}${infer R2}` `` ? [`BinaryHalfAdderParser`](../wiki/TypeAlias.BinaryHalfAdderParser)\<`F`, `F2`\> *extends* `` `${infer F3}${infer R3}` `` ? [`BinaryHalfAdderParser`](../wiki/TypeAlias.BinaryHalfAdderParser)\<`R3`, `C`\> *extends* `` `${infer F4}${infer R4}` `` ? `BinaryFullAdderParser`\<`R`, `R2`, `` `${A}${R4}` ``, [`Binary1bitOrParser`](../wiki/TypeAlias.Binary1bitOrParser)\<`F3`, `F4`\>\> : `never` : `never` : `never` : `` `${A}${C}` ``
 
-Defined in: [types/logic/binaryFullAdder.ts:29](https://github.com/riya-amemiya/UMT/blob/9ba4613eae0ac8cd852280bc1f8ad7e195cb21bc/package/main/src/types/logic/binaryFullAdder.ts#L29)
+Defined in: [types/logic/binaryFullAdder.ts:29](https://github.com/riya-amemiya/UMT/blob/4f3316e7dd398ae1ea064b4de72ce2678ebe339e/package/main/src/types/logic/binaryFullAdder.ts#L29)
 
 ## Type Parameters
 

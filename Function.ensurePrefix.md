@@ -4,7 +4,7 @@
 
 > **ensurePrefix**(`string_`, `prefix`): `string`
 
-Defined in: [String/ensurePrefix.ts:11](https://github.com/riya-amemiya/UMT/blob/9ba4613eae0ac8cd852280bc1f8ad7e195cb21bc/package/main/src/String/ensurePrefix.ts#L11)
+Defined in: [String/ensurePrefix.ts:11](https://github.com/riya-amemiya/UMT/blob/4f3316e7dd398ae1ea064b4de72ce2678ebe339e/package/main/src/String/ensurePrefix.ts#L11)
 
 Ensures a string starts with the given prefix, prepending it only when it
 is not already present.

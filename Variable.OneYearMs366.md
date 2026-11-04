@@ -4,6 +4,6 @@
 
 > `const` **OneYearMs366**: `31622400000`
 
-Defined in: [Consts/clock.ts:54](https://github.com/riya-amemiya/UMT/blob/9ba4613eae0ac8cd852280bc1f8ad7e195cb21bc/package/main/src/Consts/clock.ts#L54)
+Defined in: [Consts/clock.ts:54](https://github.com/riya-amemiya/UMT/blob/4f3316e7dd398ae1ea064b4de72ce2678ebe339e/package/main/src/Consts/clock.ts#L54)
 
 Number of milliseconds in one year (366 days)
