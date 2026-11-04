@@ -2,7 +2,7 @@
 
 # Interface: FunctionReturnType\<Inputs, Output\>
 
-Defined in: [Validate/function/core.ts:70](https://github.com/riya-amemiya/UMT/blob/f8dfe51541b18e339dfbb6838b1922a8ae5f4d3b/package/main/src/Validate/function/core.ts#L70)
+Defined in: [Validate/function/core.ts:70](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Validate/function/core.ts#L70)
 
 Validator return type. Carries the inferred function signature through
 the `type` field so `SchemaToInterface` can recover it.
@@ -27,7 +27,7 @@ Validator describing the return value
 
 > **message**: `string`
 
-Defined in: [Validate/function/core.ts:72](https://github.com/riya-amemiya/UMT/blob/f8dfe51541b18e339dfbb6838b1922a8ae5f4d3b/package/main/src/Validate/function/core.ts#L72)
+Defined in: [Validate/function/core.ts:72](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Validate/function/core.ts#L72)
 
 ***
 
@@ -35,7 +35,7 @@ Defined in: [Validate/function/core.ts:72](https://github.com/riya-amemiya/UMT/b
 
 > **type**: [`InferFunction`](../wiki/TypeAlias.InferFunction)\<`Inputs`, `Output`\>
 
-Defined in: [Validate/function/core.ts:73](https://github.com/riya-amemiya/UMT/blob/f8dfe51541b18e339dfbb6838b1922a8ae5f4d3b/package/main/src/Validate/function/core.ts#L73)
+Defined in: [Validate/function/core.ts:73](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Validate/function/core.ts#L73)
 
 ***
 
@@ -43,4 +43,4 @@ Defined in: [Validate/function/core.ts:73](https://github.com/riya-amemiya/UMT/b
 
 > **validate**: `boolean`
 
-Defined in: [Validate/function/core.ts:71](https://github.com/riya-amemiya/UMT/blob/f8dfe51541b18e339dfbb6838b1922a8ae5f4d3b/package/main/src/Validate/function/core.ts#L71)
+Defined in: [Validate/function/core.ts:71](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Validate/function/core.ts#L71)

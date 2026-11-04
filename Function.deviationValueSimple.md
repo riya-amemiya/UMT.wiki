@@ -6,7 +6,7 @@
 
 > **deviationValueSimple**(`value`, `averageValue`): `number`
 
-Defined in: [Simple/Math/deviationValueSimple.ts:15](https://github.com/riya-amemiya/UMT/blob/f8dfe51541b18e339dfbb6838b1922a8ae5f4d3b/package/main/src/Simple/Math/deviationValueSimple.ts#L15)
+Defined in: [Simple/Math/deviationValueSimple.ts:15](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Simple/Math/deviationValueSimple.ts#L15)
 
 Calculate deviation score (T-score)
 
@@ -44,7 +44,7 @@ deviationValueSimple(60, [40, 50, 60]); // Calculates using array values
 
 > **deviationValueSimple**(`value`, `averageValue`, `standardDeviationValue`): `number`
 
-Defined in: [Simple/Math/deviationValueSimple.ts:19](https://github.com/riya-amemiya/UMT/blob/f8dfe51541b18e339dfbb6838b1922a8ae5f4d3b/package/main/src/Simple/Math/deviationValueSimple.ts#L19)
+Defined in: [Simple/Math/deviationValueSimple.ts:19](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Simple/Math/deviationValueSimple.ts#L19)
 
 Calculate deviation score (T-score)
 
