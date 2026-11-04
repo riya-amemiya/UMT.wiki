@@ -4,7 +4,7 @@
 
 > **even**(`message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`number`\>
 
-Defined in: [Validate/number/even.ts:14](https://github.com/riya-amemiya/UMT/blob/4f3316e7dd398ae1ea064b4de72ce2678ebe339e/package/main/src/Validate/number/even.ts#L14)
+Defined in: [Validate/number/even.ts:14](https://github.com/riya-amemiya/UMT/blob/b28d35480d3ac8e3e5904292999b8db056b366de/package/main/src/Validate/number/even.ts#L14)
 
 Creates a validator for checking if a number is even
 

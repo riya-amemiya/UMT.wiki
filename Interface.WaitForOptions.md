@@ -2,7 +2,7 @@
 
 # Interface: WaitForOptions
 
-Defined in: [Async/waitFor.ts:3](https://github.com/riya-amemiya/UMT/blob/4f3316e7dd398ae1ea064b4de72ce2678ebe339e/package/main/src/Async/waitFor.ts#L3)
+Defined in: [Async/waitFor.ts:3](https://github.com/riya-amemiya/UMT/blob/b28d35480d3ac8e3e5904292999b8db056b366de/package/main/src/Async/waitFor.ts#L3)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [Async/waitFor.ts:3](https://github.com/riya-amemiya/UMT/blob/4f3316
 
 > `optional` **interval?**: `number`
 
-Defined in: [Async/waitFor.ts:5](https://github.com/riya-amemiya/UMT/blob/4f3316e7dd398ae1ea064b4de72ce2678ebe339e/package/main/src/Async/waitFor.ts#L5)
+Defined in: [Async/waitFor.ts:5](https://github.com/riya-amemiya/UMT/blob/b28d35480d3ac8e3e5904292999b8db056b366de/package/main/src/Async/waitFor.ts#L5)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [Async/waitFor.ts:5](https://github.com/riya-amemiya/UMT/blob/4f3316
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [Async/waitFor.ts:6](https://github.com/riya-amemiya/UMT/blob/4f3316e7dd398ae1ea064b4de72ce2678ebe339e/package/main/src/Async/waitFor.ts#L6)
+Defined in: [Async/waitFor.ts:6](https://github.com/riya-amemiya/UMT/blob/b28d35480d3ac8e3e5904292999b8db056b366de/package/main/src/Async/waitFor.ts#L6)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [Async/waitFor.ts:6](https://github.com/riya-amemiya/UMT/blob/4f3316
 
 > `optional` **timeout?**: `number`
 
-Defined in: [Async/waitFor.ts:4](https://github.com/riya-amemiya/UMT/blob/4f3316e7dd398ae1ea064b4de72ce2678ebe339e/package/main/src/Async/waitFor.ts#L4)
+Defined in: [Async/waitFor.ts:4](https://github.com/riya-amemiya/UMT/blob/b28d35480d3ac8e3e5904292999b8db056b366de/package/main/src/Async/waitFor.ts#L4)

@@ -4,7 +4,7 @@
 
 > **toKelvin**(`celsius`): `number`
 
-Defined in: [Math/toKelvin.ts:11](https://github.com/riya-amemiya/UMT/blob/4f3316e7dd398ae1ea064b4de72ce2678ebe339e/package/main/src/Math/toKelvin.ts#L11)
+Defined in: [Math/toKelvin.ts:11](https://github.com/riya-amemiya/UMT/blob/b28d35480d3ac8e3e5904292999b8db056b366de/package/main/src/Math/toKelvin.ts#L11)
 
 Converts temperature from Celsius to Kelvin
 
