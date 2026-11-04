@@ -4,7 +4,7 @@
 
 > **dualPivotQuickSort**\<`T`\>(`array`, `compareFunction?`, `startIndex?`, `endIndex?`, `insertionSortThreshold?`): `T`[]
 
-Defined in: [Array/dualPivotQuickSort.ts:210](https://github.com/riya-amemiya/UMT/blob/9b3c023171de992cfa7ee54716fb6d450675f6b8/package/main/src/Array/dualPivotQuickSort.ts#L210)
+Defined in: [Array/dualPivotQuickSort.ts:210](https://github.com/riya-amemiya/UMT/blob/4d15eeee5f2717bbfb5fc471316f1838af60d951/package/main/src/Array/dualPivotQuickSort.ts#L210)
 
 Sort array using dual-pivot quicksort algorithm
 More efficient than traditional quicksort for arrays with many duplicate values

@@ -4,7 +4,7 @@
 
 > **ArrayOfExtractValidatedType**\<`V`\> = `V` *extends* (`value`) => `object` ? [`ValidateType`](../wiki/TypeAlias.ValidateType)\<`T`\> : `never`
 
-Defined in: [Validate/array/arrayOf.ts:13](https://github.com/riya-amemiya/UMT/blob/9b3c023171de992cfa7ee54716fb6d450675f6b8/package/main/src/Validate/array/arrayOf.ts#L13)
+Defined in: [Validate/array/arrayOf.ts:13](https://github.com/riya-amemiya/UMT/blob/4d15eeee5f2717bbfb5fc471316f1838af60d951/package/main/src/Validate/array/arrayOf.ts#L13)
 
 ## Type Parameters
 
