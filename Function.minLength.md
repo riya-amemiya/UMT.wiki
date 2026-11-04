@@ -4,7 +4,7 @@
 
 > **minLength**(`minLength`, `message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
 
-Defined in: [Validate/string/minLength.ts:14](https://github.com/riya-amemiya/UMT/blob/4d15eeee5f2717bbfb5fc471316f1838af60d951/package/main/src/Validate/string/minLength.ts#L14)
+Defined in: [Validate/string/minLength.ts:14](https://github.com/riya-amemiya/UMT/blob/9ba4613eae0ac8cd852280bc1f8ad7e195cb21bc/package/main/src/Validate/string/minLength.ts#L14)
 
 Creates a validator for checking if a string's length is greater than or equal to a minimum value
 

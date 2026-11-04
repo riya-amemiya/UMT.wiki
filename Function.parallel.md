@@ -4,7 +4,7 @@
 
 > **parallel**\<`T`, `U`\>(`limit`, `items`, `function_`): `Promise`\<`U`[]\>
 
-Defined in: [Async/parallel.ts:10](https://github.com/riya-amemiya/UMT/blob/4d15eeee5f2717bbfb5fc471316f1838af60d951/package/main/src/Async/parallel.ts#L10)
+Defined in: [Async/parallel.ts:10](https://github.com/riya-amemiya/UMT/blob/9ba4613eae0ac8cd852280bc1f8ad7e195cb21bc/package/main/src/Async/parallel.ts#L10)
 
 Executes async functions in parallel with a concurrency limit
 

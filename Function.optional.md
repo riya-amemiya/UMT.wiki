@@ -4,7 +4,7 @@
 
 > **optional**\<`T`, `R`\>(`validator`): ((`value?`) => [`UndefinedReturn`](../wiki/Interface.UndefinedReturn) \| `R`) & `object` & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`T` \| `undefined`, `T` \| `undefined`\>
 
-Defined in: [Validate/object/optional.ts:37](https://github.com/riya-amemiya/UMT/blob/4d15eeee5f2717bbfb5fc471316f1838af60d951/package/main/src/Validate/object/optional.ts#L37)
+Defined in: [Validate/object/optional.ts:37](https://github.com/riya-amemiya/UMT/blob/9ba4613eae0ac8cd852280bc1f8ad7e195cb21bc/package/main/src/Validate/object/optional.ts#L37)
 
 Wraps a validator to accept undefined values
 

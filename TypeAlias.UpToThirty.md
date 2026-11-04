@@ -4,4 +4,4 @@
 
 > **UpToThirty** = `20` \| `21` \| `22` \| `23` \| `24` \| `25` \| `26` \| `27` \| `28` \| `29` \| `30`
 
-Defined in: [types/int/upToThirty.ts:1](https://github.com/riya-amemiya/UMT/blob/4d15eeee5f2717bbfb5fc471316f1838af60d951/package/main/src/types/int/upToThirty.ts#L1)
+Defined in: [types/int/upToThirty.ts:1](https://github.com/riya-amemiya/UMT/blob/9ba4613eae0ac8cd852280bc1f8ad7e195cb21bc/package/main/src/types/int/upToThirty.ts#L1)

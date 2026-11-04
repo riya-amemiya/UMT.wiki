@@ -4,4 +4,4 @@
 
 > **UpToNinety** = `80` \| `81` \| `82` \| `83` \| `84` \| `85` \| `86` \| `87` \| `88` \| `89` \| `90`
 
-Defined in: [types/int/upToNinety.ts:1](https://github.com/riya-amemiya/UMT/blob/4d15eeee5f2717bbfb5fc471316f1838af60d951/package/main/src/types/int/upToNinety.ts#L1)
+Defined in: [types/int/upToNinety.ts:1](https://github.com/riya-amemiya/UMT/blob/9ba4613eae0ac8cd852280bc1f8ad7e195cb21bc/package/main/src/types/int/upToNinety.ts#L1)

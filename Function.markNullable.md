@@ -4,7 +4,7 @@
 
 > **markNullable**(`target`, `propertyKey`): `void`
 
-Defined in: [Decorator/markNullable.ts:8](https://github.com/riya-amemiya/UMT/blob/4d15eeee5f2717bbfb5fc471316f1838af60d951/package/main/src/Decorator/markNullable.ts#L8)
+Defined in: [Decorator/markNullable.ts:8](https://github.com/riya-amemiya/UMT/blob/9ba4613eae0ac8cd852280bc1f8ad7e195cb21bc/package/main/src/Decorator/markNullable.ts#L8)
 
 Marks a field as accepting `null` without running its rules.
 
