@@ -4,7 +4,7 @@
 
 > **oneOf**\<`T`\>(`values`, `message?`): (`value`) => [`OneOfReturnType`](../wiki/Interface.OneOfReturnType)\<`T`\[`number`\]\>
 
-Defined in: [Validate/string/oneOf.ts:38](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Validate/string/oneOf.ts#L38)
+Defined in: [Validate/string/oneOf.ts:38](https://github.com/riya-amemiya/UMT/blob/9b3c023171de992cfa7ee54716fb6d450675f6b8/package/main/src/Validate/string/oneOf.ts#L38)
 
 Creates a top-level validator that checks if a string value is one of the
 given allowed literal values. The literal union is captured via `const T`

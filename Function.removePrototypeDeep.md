@@ -4,7 +4,7 @@
 
 > **removePrototypeDeep**\<`T`\>(`object`): `T`
 
-Defined in: [Object/removePrototypeDeep.ts:13](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Object/removePrototypeDeep.ts#L13)
+Defined in: [Object/removePrototypeDeep.ts:13](https://github.com/riya-amemiya/UMT/blob/9b3c023171de992cfa7ee54716fb6d450675f6b8/package/main/src/Object/removePrototypeDeep.ts#L13)
 
 Creates a new object with the same properties as the given object, but with
 the prototype polluting properties removed recursively.

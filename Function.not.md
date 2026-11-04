@@ -4,7 +4,7 @@
 
 > **not**\<`T`\>(`function_`): (...`arguments_`) => `boolean`
 
-Defined in: [Predicate/not.ts:11](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Predicate/not.ts#L11)
+Defined in: [Predicate/not.ts:11](https://github.com/riya-amemiya/UMT/blob/9b3c023171de992cfa7ee54716fb6d450675f6b8/package/main/src/Predicate/not.ts#L11)
 
 Creates a predicate that negates the given predicate
 

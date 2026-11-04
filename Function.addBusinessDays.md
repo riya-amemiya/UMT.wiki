@@ -4,7 +4,7 @@
 
 > **addBusinessDays**(`date`, `amount`, `holidays?`): `Date`
 
-Defined in: [Date/addBusinessDays.ts:15](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Date/addBusinessDays.ts#L15)
+Defined in: [Date/addBusinessDays.ts:15](https://github.com/riya-amemiya/UMT/blob/9b3c023171de992cfa7ee54716fb6d450675f6b8/package/main/src/Date/addBusinessDays.ts#L15)
 
 Adds business days to a date, skipping weekends and holidays.
 The starting date is not counted. A zero amount returns a clone.

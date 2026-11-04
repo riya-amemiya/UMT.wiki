@@ -4,7 +4,7 @@
 
 > **IsString**(`target`, `propertyKey`): `void`
 
-Defined in: [Decorator/IsString.ts:18](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Decorator/IsString.ts#L18)
+Defined in: [Decorator/IsString.ts:18](https://github.com/riya-amemiya/UMT/blob/9b3c023171de992cfa7ee54716fb6d450675f6b8/package/main/src/Decorator/IsString.ts#L18)
 
 Property decorator that requires the decorated field to hold a string.
 The rule is consumed by [validateInstance](../wiki/Function.validateInstance) and [Validatable](../wiki/Function.Validatable).

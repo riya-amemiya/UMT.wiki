@@ -4,7 +4,7 @@
 
 > **regexMatch**(`pattern`, `message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
 
-Defined in: [Validate/string/regexMatch.ts:14](https://github.com/riya-amemiya/UMT/blob/03e8174cda917a11c0b60e86426f3b6f68f71f23/package/main/src/Validate/string/regexMatch.ts#L14)
+Defined in: [Validate/string/regexMatch.ts:14](https://github.com/riya-amemiya/UMT/blob/9b3c023171de992cfa7ee54716fb6d450675f6b8/package/main/src/Validate/string/regexMatch.ts#L14)
 
 Creates a validator for checking if a string matches a regular expression pattern
 
