@@ -4,7 +4,7 @@
 
 > **capitalize**(`string_`): `string`
 
-Defined in: [String/capitalize.ts:12](https://github.com/riya-amemiya/UMT/blob/765f4bd7831470d816c3988a7d8c267ad1c3fde6/package/main/src/String/capitalize.ts#L12)
+Defined in: [String/capitalize.ts:12](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/String/capitalize.ts#L12)
 
 Capitalizes the first grapheme of a string. Surrogate-pair safe.
 Does not lowercase the rest of the string.

@@ -4,7 +4,7 @@
 
 > **Binary1bitXorParser**\<`X`, `Y`\> = `X` *extends* `"1"` ? `Y` *extends* `"1"` ? `"0"` : `"1"` : `Y` *extends* `"1"` ? `"1"` : `"0"`
 
-Defined in: [types/logic/binary1bitXor.ts:7](https://github.com/riya-amemiya/UMT/blob/765f4bd7831470d816c3988a7d8c267ad1c3fde6/package/main/src/types/logic/binary1bitXor.ts#L7)
+Defined in: [types/logic/binary1bitXor.ts:7](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/types/logic/binary1bitXor.ts#L7)
 
 ## Type Parameters
 

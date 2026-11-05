@@ -4,7 +4,7 @@
 
 > **PartialShape**\<`T`\> = `{ [K in keyof T]: OptionalValidator<Parameters<T[K]>[0], ReturnType<T[K]> extends { message: string; type: unknown; validate: boolean } ? ReturnType<T[K]> : never> }`
 
-Defined in: [Validate/object/partial.ts:17](https://github.com/riya-amemiya/UMT/blob/765f4bd7831470d816c3988a7d8c267ad1c3fde6/package/main/src/Validate/object/partial.ts#L17)
+Defined in: [Validate/object/partial.ts:17](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/Validate/object/partial.ts#L17)
 
 ## Type Parameters
 

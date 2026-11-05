@@ -4,4 +4,4 @@
 
 > **UpToTwoHundred** = `190` \| `191` \| `192` \| `193` \| `194` \| `195` \| `196` \| `197` \| `198` \| `199` \| `200`
 
-Defined in: [types/int/upToTwoHundred.ts:1](https://github.com/riya-amemiya/UMT/blob/765f4bd7831470d816c3988a7d8c267ad1c3fde6/package/main/src/types/int/upToTwoHundred.ts#L1)
+Defined in: [types/int/upToTwoHundred.ts:1](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/types/int/upToTwoHundred.ts#L1)

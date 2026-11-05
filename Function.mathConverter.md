@@ -4,7 +4,7 @@
 
 > **mathConverter**(`equation`): `string`
 
-Defined in: [Math/mathConverter.ts:13](https://github.com/riya-amemiya/UMT/blob/765f4bd7831470d816c3988a7d8c267ad1c3fde6/package/main/src/Math/mathConverter.ts#L13)
+Defined in: [Math/mathConverter.ts:13](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/Math/mathConverter.ts#L13)
 
 Expands square of n into a sum of simpler multiplications
 
