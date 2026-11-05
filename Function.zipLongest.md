@@ -4,7 +4,7 @@
 
 > **zipLongest**\<`T`\>(...`arrays`): [`ZipArrayType`](../wiki/TypeAlias.ZipArrayType)\<`T`\>
 
-Defined in: [Array/zipLongest.ts:14](https://github.com/riya-amemiya/UMT/blob/b28d35480d3ac8e3e5904292999b8db056b366de/package/main/src/Array/zipLongest.ts#L14)
+Defined in: [Array/zipLongest.ts:14](https://github.com/riya-amemiya/UMT/blob/765f4bd7831470d816c3988a7d8c267ad1c3fde6/package/main/src/Array/zipLongest.ts#L14)
 
 Combines arrays of different lengths by padding shorter arrays with undefined values
 to match the length of the longest array

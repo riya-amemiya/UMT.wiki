@@ -4,7 +4,7 @@
 
 > **IF**\<`C`, `X`, `Y`\> = `C` *extends* `true` ? `X` : `Y`
 
-Defined in: [types/logic/if.ts:2](https://github.com/riya-amemiya/UMT/blob/b28d35480d3ac8e3e5904292999b8db056b366de/package/main/src/types/logic/if.ts#L2)
+Defined in: [types/logic/if.ts:2](https://github.com/riya-amemiya/UMT/blob/765f4bd7831470d816c3988a7d8c267ad1c3fde6/package/main/src/types/logic/if.ts#L2)
 
 ## Type Parameters
 

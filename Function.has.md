@@ -4,7 +4,7 @@
 
 > **has**\<`T`\>(`object`, `path`): `boolean`
 
-Defined in: [Object/has.ts:22](https://github.com/riya-amemiya/UMT/blob/b28d35480d3ac8e3e5904292999b8db056b366de/package/main/src/Object/has.ts#L22)
+Defined in: [Object/has.ts:22](https://github.com/riya-amemiya/UMT/blob/765f4bd7831470d816c3988a7d8c267ad1c3fde6/package/main/src/Object/has.ts#L22)
 
 Determines if an object has a specified path
 
@@ -12,7 +12,7 @@ Determines if an object has a specified path
 
 ### T
 
-`T` *extends* `object`
+`T` *extends* `Record`\<`string`, `unknown`\>
 
 ## Parameters
 
