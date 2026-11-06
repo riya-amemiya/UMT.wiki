@@ -4,4 +4,4 @@
 
 > **UpToHundredSeventy** = `160` \| `161` \| `162` \| `163` \| `164` \| `165` \| `166` \| `167` \| `168` \| `169` \| `170`
 
-Defined in: [types/int/upToHundredSeventy.ts:1](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/types/int/upToHundredSeventy.ts#L1)
+Defined in: [types/int/upToHundredSeventy.ts:1](https://github.com/riya-amemiya/UMT/blob/5afc6511c19902b6a956f2e3cc35b6ed39e5edd4/package/main/src/types/int/upToHundredSeventy.ts#L1)

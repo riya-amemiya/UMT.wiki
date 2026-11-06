@@ -4,7 +4,7 @@
 
 > **ipToBinaryString**(`ip`): `string`
 
-Defined in: [IP/ipToBinaryString.ts:8](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/IP/ipToBinaryString.ts#L8)
+Defined in: [IP/ipToBinaryString.ts:8](https://github.com/riya-amemiya/UMT/blob/5afc6511c19902b6a956f2e3cc35b6ed39e5edd4/package/main/src/IP/ipToBinaryString.ts#L8)
 
 Converts an IPv4 address to its binary string representation
 

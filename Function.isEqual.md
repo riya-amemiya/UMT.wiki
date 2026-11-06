@@ -4,7 +4,7 @@
 
 > **isEqual**(`a`, `b`): `boolean`
 
-Defined in: [Validate/isEqual.ts:23](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/Validate/isEqual.ts#L23)
+Defined in: [Validate/isEqual.ts:23](https://github.com/riya-amemiya/UMT/blob/5afc6511c19902b6a956f2e3cc35b6ed39e5edd4/package/main/src/Validate/isEqual.ts#L23)
 
 Evaluates true strict equality
 

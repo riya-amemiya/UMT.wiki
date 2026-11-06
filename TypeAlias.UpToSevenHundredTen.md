@@ -4,4 +4,4 @@
 
 > **UpToSevenHundredTen** = `700` \| `701` \| `702` \| `703` \| `704` \| `705` \| `706` \| `707` \| `708` \| `709` \| `710`
 
-Defined in: [types/int/upToSevenHundredTen.ts:1](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/types/int/upToSevenHundredTen.ts#L1)
+Defined in: [types/int/upToSevenHundredTen.ts:1](https://github.com/riya-amemiya/UMT/blob/5afc6511c19902b6a956f2e3cc35b6ed39e5edd4/package/main/src/types/int/upToSevenHundredTen.ts#L1)

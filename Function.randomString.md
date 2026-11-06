@@ -4,7 +4,7 @@
 
 > **randomString**(`size?`, `char?`): `string`
 
-Defined in: [String/randomString.ts:7](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/String/randomString.ts#L7)
+Defined in: [String/randomString.ts:7](https://github.com/riya-amemiya/UMT/blob/5afc6511c19902b6a956f2e3cc35b6ed39e5edd4/package/main/src/String/randomString.ts#L7)
 
 Generates a random string.
 

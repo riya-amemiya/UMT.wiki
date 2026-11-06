@@ -4,4 +4,4 @@
 
 > **UpToFiveHundredTwenty** = `510` \| `511` \| `512` \| `513` \| `514` \| `515` \| `516` \| `517` \| `518` \| `519` \| `520`
 
-Defined in: [types/int/upToFiveHundredTwenty.ts:1](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/types/int/upToFiveHundredTwenty.ts#L1)
+Defined in: [types/int/upToFiveHundredTwenty.ts:1](https://github.com/riya-amemiya/UMT/blob/5afc6511c19902b6a956f2e3cc35b6ed39e5edd4/package/main/src/types/int/upToFiveHundredTwenty.ts#L1)

@@ -4,7 +4,7 @@
 
 > **\_ValidateType**\<`T`\> = `T` *extends* `"string"` ? `string` : `T` *extends* `"number"` ? `number` : `T` *extends* `"boolean"` ? `boolean` : `T`
 
-Defined in: [Validate/type.ts:72](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/Validate/type.ts#L72)
+Defined in: [Validate/type.ts:72](https://github.com/riya-amemiya/UMT/blob/5afc6511c19902b6a956f2e3cc35b6ed39e5edd4/package/main/src/Validate/type.ts#L72)
 
 ## Type Parameters
 

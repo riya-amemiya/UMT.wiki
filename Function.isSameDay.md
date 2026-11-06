@@ -4,7 +4,7 @@
 
 > **isSameDay**(`left`, `right`): `boolean`
 
-Defined in: [Date/isSameDay.ts:10](https://github.com/riya-amemiya/UMT/blob/406aa70b51fb9777039098549811fba77d302aed/package/main/src/Date/isSameDay.ts#L10)
+Defined in: [Date/isSameDay.ts:10](https://github.com/riya-amemiya/UMT/blob/5afc6511c19902b6a956f2e3cc35b6ed39e5edd4/package/main/src/Date/isSameDay.ts#L10)
 
 Returns true when two dates represent the same calendar day in local time.
 
