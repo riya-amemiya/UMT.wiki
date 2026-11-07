@@ -4,7 +4,7 @@
 
 > **safeExecuteAsync**\<`V`, `E`\>(`callback`): `Promise`\<[`Result`](../wiki/TypeAlias.Result)\<`V`, `E`\>\>
 
-Defined in: [Error/safeExecuteAsync.ts:18](https://github.com/riya-amemiya/UMT/blob/5afc6511c19902b6a956f2e3cc35b6ed39e5edd4/package/main/src/Error/safeExecuteAsync.ts#L18)
+Defined in: [Error/safeExecuteAsync.ts:18](https://github.com/riya-amemiya/UMT/blob/82ddca37cdb414a012c30f28c7b94672a7262ffc/package/main/src/Error/safeExecuteAsync.ts#L18)
 
 Safely executes an async callback and returns a Result type
 Catches any errors and wraps them in a Result type

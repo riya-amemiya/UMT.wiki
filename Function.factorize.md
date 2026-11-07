@@ -4,7 +4,7 @@
 
 > **factorize**(`n`): `number`[]
 
-Defined in: [Math/factorize.ts:7](https://github.com/riya-amemiya/UMT/blob/5afc6511c19902b6a956f2e3cc35b6ed39e5edd4/package/main/src/Math/factorize.ts#L7)
+Defined in: [Math/factorize.ts:7](https://github.com/riya-amemiya/UMT/blob/82ddca37cdb414a012c30f28c7b94672a7262ffc/package/main/src/Math/factorize.ts#L7)
 
 Prime factorization of a number
 
