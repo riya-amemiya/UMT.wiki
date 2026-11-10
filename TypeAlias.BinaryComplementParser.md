@@ -4,7 +4,7 @@
 
 > **BinaryComplementParser**\<`X`\> = `X` *extends* `` `${infer L}${infer R}` `` ? `L` *extends* `"0"` ? `` `1${BinaryComplementParser<R>}` `` : `` `0${BinaryComplementParser<R>}` `` : `""`
 
-Defined in: [types/logic/binaryComplement.ts:4](https://github.com/riya-amemiya/UMT/blob/82ddca37cdb414a012c30f28c7b94672a7262ffc/package/main/src/types/logic/binaryComplement.ts#L4)
+Defined in: [types/logic/binaryComplement.ts:4](https://github.com/riya-amemiya/UMT/blob/3de0ccafd073619618fe6c856f898d4663886442/package/main/src/types/logic/binaryComplement.ts#L4)
 
 ## Type Parameters
 

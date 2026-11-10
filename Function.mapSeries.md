@@ -4,7 +4,7 @@
 
 > **mapSeries**\<`T`, `U`\>(`items`, `function_`): `Promise`\<`U`[]\>
 
-Defined in: [Async/mapSeries.ts:10](https://github.com/riya-amemiya/UMT/blob/82ddca37cdb414a012c30f28c7b94672a7262ffc/package/main/src/Async/mapSeries.ts#L10)
+Defined in: [Async/mapSeries.ts:10](https://github.com/riya-amemiya/UMT/blob/3de0ccafd073619618fe6c856f898d4663886442/package/main/src/Async/mapSeries.ts#L10)
 
 Maps over items sequentially, awaiting each async function before the next
 

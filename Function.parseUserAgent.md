@@ -4,7 +4,7 @@
 
 > **parseUserAgent**(`userAgent`): [`SimplifiedUserAgentInfo`](../wiki/Interface.SimplifiedUserAgentInfo)
 
-Defined in: [UA/parseUserAgent.ts:23](https://github.com/riya-amemiya/UMT/blob/82ddca37cdb414a012c30f28c7b94672a7262ffc/package/main/src/UA/parseUserAgent.ts#L23)
+Defined in: [UA/parseUserAgent.ts:23](https://github.com/riya-amemiya/UMT/blob/3de0ccafd073619618fe6c856f898d4663886442/package/main/src/UA/parseUserAgent.ts#L23)
 
 Parse a User-Agent string to extract browser, device, and OS information
 
