@@ -4,7 +4,7 @@
 
 > **xoshiro256**(`state`, `min?`, `max?`): `number`
 
-Defined in: [Math/xoshiro256.ts:13](https://github.com/riya-amemiya/UMT/blob/7dd0f27b46e9c5676e531de5087fef6336f78002/package/main/src/Math/xoshiro256.ts#L13)
+Defined in: [Math/xoshiro256.ts:13](https://github.com/riya-amemiya/UMT/blob/bc2847a5aad08ba9722941817a02c5ade6f4ca9a/package/main/src/Math/xoshiro256.ts#L13)
 
 Generates random numbers using the Xoshiro256** algorithm
 

@@ -4,7 +4,7 @@
 
 > **HttpClientErrorStatus** = [`GetEnumValues`](../wiki/TypeAlias.GetEnumValues)\<*typeof* [`HttpClientErrorStatus`](../wiki/Variable.HttpClientErrorStatus)\>
 
-Defined in: [Consts/httpStatus/httpClientErrorStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/7dd0f27b46e9c5676e531de5087fef6336f78002/package/main/src/Consts/httpStatus/httpClientErrorStatus.ts#L7)
+Defined in: [Consts/httpStatus/httpClientErrorStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/bc2847a5aad08ba9722941817a02c5ade6f4ca9a/package/main/src/Consts/httpStatus/httpClientErrorStatus.ts#L7)
 
 HTTP 4xx Client Error Status Codes
 Indicates that the client seems to have made an error in the request
