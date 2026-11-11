@@ -4,7 +4,7 @@
 
 > **dateRange**(`startDate`, `endDate`): `Date`[]
 
-Defined in: [Date/dateRange.ts:13](https://github.com/riya-amemiya/UMT/blob/3de0ccafd073619618fe6c856f898d4663886442/package/main/src/Date/dateRange.ts#L13)
+Defined in: [Date/dateRange.ts:13](https://github.com/riya-amemiya/UMT/blob/7dd0f27b46e9c5676e531de5087fef6336f78002/package/main/src/Date/dateRange.ts#L13)
 
 Generate an array containing all dates between the specified start and end dates.
 

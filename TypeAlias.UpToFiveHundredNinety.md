@@ -4,4 +4,4 @@
 
 > **UpToFiveHundredNinety** = `580` \| `581` \| `582` \| `583` \| `584` \| `585` \| `586` \| `587` \| `588` \| `589` \| `590`
 
-Defined in: [types/int/upToFiveHundredNinety.ts:1](https://github.com/riya-amemiya/UMT/blob/3de0ccafd073619618fe6c856f898d4663886442/package/main/src/types/int/upToFiveHundredNinety.ts#L1)
+Defined in: [types/int/upToFiveHundredNinety.ts:1](https://github.com/riya-amemiya/UMT/blob/7dd0f27b46e9c5676e531de5087fef6336f78002/package/main/src/types/int/upToFiveHundredNinety.ts#L1)
