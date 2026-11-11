@@ -4,7 +4,7 @@
 
 > **isPlainObject**(`value`): `value is Record<string, unknown>`
 
-Defined in: [Object/isPlainObject.ts:16](https://github.com/riya-amemiya/UMT/blob/bc2847a5aad08ba9722941817a02c5ade6f4ca9a/package/main/src/Object/isPlainObject.ts#L16)
+Defined in: [Object/isPlainObject.ts:16](https://github.com/riya-amemiya/UMT/blob/7d8e5411dad49f806c3a3775ad8a230c335838b1/package/main/src/Object/isPlainObject.ts#L16)
 
 Checks if a value is a plain object (created by Object constructor
 or with a null prototype).

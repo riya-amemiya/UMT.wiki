@@ -4,7 +4,7 @@
 
 > **Divide**\<`A`, `B`\> = `A` *extends* `0` ? `never` : `B` *extends* `0` ? `never` : `` `${A}` `` *extends* `` `-${infer N extends number}` `` ? `` `${B}` `` *extends* `` `-${infer M extends number}` `` ? [`DivideHelper`](../wiki/TypeAlias.DivideHelper)\<`N`, `M`\> : `` `-${DivideHelper<N, B>}` `` *extends* `` `${infer R extends number}` `` ? `R` : `never` : `` `${B}` `` *extends* `` `-${infer M extends number}` `` ? `` `-${DivideHelper<A, M>}` `` *extends* `` `${infer R extends number}` `` ? `R` : `never` : [`DivideHelper`](../wiki/TypeAlias.DivideHelper)\<`A`, `B`\>
 
-Defined in: [types/math/divide.ts:7](https://github.com/riya-amemiya/UMT/blob/bc2847a5aad08ba9722941817a02c5ade6f4ca9a/package/main/src/types/math/divide.ts#L7)
+Defined in: [types/math/divide.ts:7](https://github.com/riya-amemiya/UMT/blob/7d8e5411dad49f806c3a3775ad8a230c335838b1/package/main/src/types/math/divide.ts#L7)
 
 ## Type Parameters
 

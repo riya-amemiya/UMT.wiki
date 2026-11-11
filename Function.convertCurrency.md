@@ -4,7 +4,7 @@
 
 > **convertCurrency**\<`T`\>(`inputString`, `conversionRates?`): `string`
 
-Defined in: [Math/calculator/convertCurrency.ts:14](https://github.com/riya-amemiya/UMT/blob/bc2847a5aad08ba9722941817a02c5ade6f4ca9a/package/main/src/Math/calculator/convertCurrency.ts#L14)
+Defined in: [Math/calculator/convertCurrency.ts:14](https://github.com/riya-amemiya/UMT/blob/7d8e5411dad49f806c3a3775ad8a230c335838b1/package/main/src/Math/calculator/convertCurrency.ts#L14)
 
 Converts currency amounts in a string using currency symbols.
 

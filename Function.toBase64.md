@@ -4,7 +4,7 @@
 
 > **toBase64**(`char`): `string`
 
-Defined in: [String/toBase64.ts:6](https://github.com/riya-amemiya/UMT/blob/bc2847a5aad08ba9722941817a02c5ade6f4ca9a/package/main/src/String/toBase64.ts#L6)
+Defined in: [String/toBase64.ts:6](https://github.com/riya-amemiya/UMT/blob/7d8e5411dad49f806c3a3775ad8a230c335838b1/package/main/src/String/toBase64.ts#L6)
 
 Convert string to Base64
 
