@@ -4,7 +4,7 @@
 
 > **literal**\<`T`\>(`expected`, `message?`): ((`value`) => `LiteralResult`\<`T`\>) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`T`, `T`\>
 
-Defined in: [Validate/literal/core.ts:36](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Validate/literal/core.ts#L36)
+Defined in: [Validate/literal/core.ts:36](https://github.com/riya-amemiya/UMT/blob/1b431e1b20ae8ed229233aa2d32f7fd5f67413fe/package/main/src/Validate/literal/core.ts#L36)
 
 Creates a validator that accepts exactly one primitive value. The value is
 compared with strict equality (`===`), so `literal(NaN)` never matches and

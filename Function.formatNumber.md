@@ -4,7 +4,7 @@
 
 > **formatNumber**(`value`, `options?`): `string`
 
-Defined in: [Number/formatNumber.ts:53](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Number/formatNumber.ts#L53)
+Defined in: [Number/formatNumber.ts:53](https://github.com/riya-amemiya/UMT/blob/1b431e1b20ae8ed229233aa2d32f7fd5f67413fe/package/main/src/Number/formatNumber.ts#L53)
 
 Formats a number using Intl.NumberFormat.
 

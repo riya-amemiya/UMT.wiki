@@ -4,7 +4,7 @@
 
 > **getDay**\<`T`\>(`day`, `lang?`): [`ArrayToUnion`](../wiki/TypeAlias.ArrayToUnion)\<[`DayList`](../wiki/Interface.DayList)\[`T`\]\>
 
-Defined in: [Date/getDay.ts:29](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Date/getDay.ts#L29)
+Defined in: [Date/getDay.ts:29](https://github.com/riya-amemiya/UMT/blob/1b431e1b20ae8ed229233aa2d32f7fd5f67413fe/package/main/src/Date/getDay.ts#L29)
 
 Convert a number to a day of the week in the specified language
 

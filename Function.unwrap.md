@@ -4,7 +4,7 @@
 
 > **unwrap**\<`T`\>(`value`, `message`): `T`
 
-Defined in: [Tool/unwrap.ts:9](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Tool/unwrap.ts#L9)
+Defined in: [Tool/unwrap.ts:9](https://github.com/riya-amemiya/UMT/blob/1b431e1b20ae8ed229233aa2d32f7fd5f67413fe/package/main/src/Tool/unwrap.ts#L9)
 
 Unwraps a value that may be undefined or null, throwing an error if the value is absent
 

@@ -4,7 +4,7 @@
 
 > **formatDuration**(`milliseconds`): `string`
 
-Defined in: [Time/formatDuration.ts:28](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Time/formatDuration.ts#L28)
+Defined in: [Time/formatDuration.ts:28](https://github.com/riya-amemiya/UMT/blob/1b431e1b20ae8ed229233aa2d32f7fd5f67413fe/package/main/src/Time/formatDuration.ts#L28)
 
 Formats a millisecond duration as a compact human-readable string.
 Units are days (d), hours (h), minutes (m), seconds (s) and milliseconds (ms),

@@ -4,7 +4,7 @@
 
 > **businessDaysBetween**(`start`, `end`, `holidays?`): `number`
 
-Defined in: [Date/businessDaysBetween.ts:25](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Date/businessDaysBetween.ts#L25)
+Defined in: [Date/businessDaysBetween.ts:25](https://github.com/riya-amemiya/UMT/blob/1b431e1b20ae8ed229233aa2d32f7fd5f67413fe/package/main/src/Date/businessDaysBetween.ts#L25)
 
 Counts business days from `start` to `end`, using the same definition as
 `isBusinessDay` (weekdays that are not listed holidays).

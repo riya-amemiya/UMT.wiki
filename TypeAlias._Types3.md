@@ -4,7 +4,7 @@
 
 > **\_Types3**\<`T`\> = `T` *extends* `bigint` ? `"bigint"` : `T`
 
-Defined in: [Validate/type.ts:17](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Validate/type.ts#L17)
+Defined in: [Validate/type.ts:17](https://github.com/riya-amemiya/UMT/blob/1b431e1b20ae8ed229233aa2d32f7fd5f67413fe/package/main/src/Validate/type.ts#L17)
 
 ## Type Parameters
 
