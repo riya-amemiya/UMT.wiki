@@ -4,7 +4,7 @@
 
 > **sanitizeString**(`string_`): `string`
 
-Defined in: [String/sanitizeString.ts:8](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/String/sanitizeString.ts#L8)
+Defined in: [String/sanitizeString.ts:8](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/String/sanitizeString.ts#L8)
 
 Sanitizes a string by removing non-printable characters.
 This is useful for cleaning up output from external commands before displaying it in the terminal.

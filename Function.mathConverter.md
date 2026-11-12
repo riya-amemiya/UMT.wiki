@@ -4,7 +4,7 @@
 
 > **mathConverter**(`equation`): `string`
 
-Defined in: [Math/mathConverter.ts:13](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/Math/mathConverter.ts#L13)
+Defined in: [Math/mathConverter.ts:15](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Math/mathConverter.ts#L15)
 
 Expands square of n into a sum of simpler multiplications
 
@@ -32,4 +32,6 @@ mathConverter("1250*1250"); // "1500*1000+400*100+200*100+50*50"
 
 This function converts expressions like n^2 or n*n into a sum of simpler multiplications
 using the distributive property. For example, 1250² is converted to
-(1000 + 200 + 50)² = 1500*1000 + 400*100 + 200*100 + 50*50
+(1000 + 200 + 50)² = 1500*1000 + 400*100 + 200*100 + 50*50.
+An expansion that reproduces its own input, such as "5*5+0*0" for "5*5",
+is returned after the first repetition instead of being expanded forever.

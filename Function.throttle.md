@@ -4,7 +4,7 @@
 
 > **throttle**\<`T`\>(`function_`, `wait`): [`ThrottledFunction`](../wiki/Interface.ThrottledFunction)\<`T`\>
 
-Defined in: [Function/throttle.ts:30](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/Function/throttle.ts#L30)
+Defined in: [Function/throttle.ts:43](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Function/throttle.ts#L43)
 
 Creates a throttled version of the provided function that only
 invokes it at most once per the specified wait period.
@@ -33,13 +33,17 @@ The minimum time between invocations in milliseconds.
 
 [`ThrottledFunction`](../wiki/Interface.ThrottledFunction)\<`T`\>
 
-The throttled function with a cancel method.
+The throttled function with cancel, flush and pending methods.
 
 ## Example
 
 ```typescript
 const throttled = throttle(() => console.log("called"), 300);
+throttled(); // logs "called"
 throttled();
+throttled.pending(); // true
+throttled.flush(); // logs "called" immediately
+throttled.pending(); // false
 throttled();
 throttled.cancel();
 ```

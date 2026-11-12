@@ -4,7 +4,7 @@
 
 > **nCr**(`n`, `r`): `number`
 
-Defined in: [Math/nCr.ts:14](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/Math/nCr.ts#L14)
+Defined in: [Math/nCr.ts:14](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Math/nCr.ts#L14)
 
 Calculates combinations (nCr) - number of ways to choose r items from n items
 
@@ -26,15 +26,21 @@ Number of items to choose
 
 `number`
 
-Number of combinations, or NaN for invalid arguments
+Number of combinations, Infinity when the result exceeds Number.MAX_VALUE, or NaN for invalid arguments
 
-## Example
+## Examples
 
 ```ts
 nCr(5, 2); // 10
 ```
 
+```ts
+nCr(1000, 500); // 2.7028824094543666e+299
+```
+
 ## Description
 
 Calculates the number of ways to choose r items from a set of n items,
-where the order doesn't matter. Uses the formula nCr = nPr / r!
+where the order doesn't matter. Uses the multiplicative formula
+nCr = (n - k + 1) / 1 * (n - k + 2) / 2 * ... * n / k with k = min(r, n - r),
+so the result stays finite whenever it fits in a double.

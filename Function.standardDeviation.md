@@ -2,9 +2,9 @@
 
 # Function: standardDeviation()
 
-> **standardDeviation**(`values`): `number`
+> **standardDeviation**(`values`, `sample?`): `number`
 
-Defined in: [Math/standardDeviation.ts:19](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/Math/standardDeviation.ts#L19)
+Defined in: [Math/standardDeviation.ts:16](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Math/standardDeviation.ts#L16)
 
 Calculates the standard deviation of a set of values
 
@@ -16,16 +16,26 @@ Calculates the standard deviation of a set of values
 
 Array of numeric values
 
+### sample?
+
+`boolean` = `false`
+
+If true, uses the sample variance (n - 1) instead of the population variance (n)
+
 ## Returns
 
 `number`
 
-The standard deviation
+The standard deviation, 0 for an empty array, or NaN for a sample of a single value
 
 ## Examples
 
 ```ts
 standardDeviation([1, 2, 3]); // 0.816496580927726
+```
+
+```ts
+standardDeviation([1, 2, 3], true); // 1
 ```
 
 ```ts

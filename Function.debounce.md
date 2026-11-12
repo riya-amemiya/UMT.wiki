@@ -4,7 +4,7 @@
 
 > **debounce**\<`T`\>(`function_`, `wait`, `options?`): [`DebouncedFunction`](../wiki/Interface.DebouncedFunction)\<`T`\>
 
-Defined in: [Function/debounce.ts:48](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/Function/debounce.ts#L48)
+Defined in: [Function/debounce.ts:61](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Function/debounce.ts#L61)
 
 Creates a debounced version of the provided function that delays
 invoking it until after the specified wait time has elapsed since
@@ -40,13 +40,17 @@ Configuration for leading/trailing invocation.
 
 [`DebouncedFunction`](../wiki/Interface.DebouncedFunction)\<`T`\>
 
-The debounced function with a cancel method.
+The debounced function with cancel, flush and pending methods.
 
 ## Example
 
 ```typescript
 const debounced = debounce(() => console.log("called"), 300);
 debounced();
+debounced();
+debounced.pending(); // true
+debounced.flush(); // logs "called" immediately
+debounced.pending(); // false
 debounced();
 debounced.cancel();
 ```

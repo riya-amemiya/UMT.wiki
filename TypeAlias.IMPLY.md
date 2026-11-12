@@ -4,7 +4,7 @@
 
 > **IMPLY**\<`X`, `Y`\> = [`NOT`](../wiki/TypeAlias.NOT)\<`X`\> *extends* `true` ? `true` : [`isBoolean`](../wiki/TypeAlias.isBoolean)\<`Y`\>
 
-Defined in: [types/logic/imply.ts:4](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/types/logic/imply.ts#L4)
+Defined in: [types/logic/imply.ts:4](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/types/logic/imply.ts#L4)
 
 ## Type Parameters
 

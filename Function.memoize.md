@@ -4,7 +4,7 @@
 
 > **memoize**\<`A`, `R`, `K`\>(`function_`, `options?`): [`MemoizedFunction`](../wiki/Interface.MemoizedFunction)\<`A`, `R`, `K`\>
 
-Defined in: [Function/memoize.ts:44](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/Function/memoize.ts#L44)
+Defined in: [Function/memoize.ts:54](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Function/memoize.ts#L54)
 
 Creates a memoized version of the provided function. Results are
 cached in a Map keyed by the first argument (or a custom resolver).
@@ -50,4 +50,8 @@ const memoized = memoize((n: number) => n * 2);
 memoized(5); // 10 (computed)
 memoized(5); // 10 (cached)
 memoized.cache.size; // 1
+
+const timed = memoize((n: number) => n * 2, { ttl: 1000 });
+timed(5); // 10 (computed)
+timed(5); // 10 (cached until 1000 ms have passed)
 ```

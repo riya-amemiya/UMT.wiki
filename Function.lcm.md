@@ -2,9 +2,9 @@
 
 # Function: lcm()
 
-> **lcm**(`x`, `y`): `number`
+> **lcm**(`x`, `y`, ...`z`): `number`
 
-Defined in: [Math/lcm.ts:12](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/Math/lcm.ts#L12)
+Defined in: [Math/lcm.ts:23](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Math/lcm.ts#L23)
 
 Least Common Multiple (LCM)
 
@@ -22,14 +22,24 @@ First number
 
 Second number
 
+### z
+
+...`number`[]
+
+Additional numbers (optional)
+
 ## Returns
 
 `number`
 
-number The LCM of x and y
+number The LCM of all input numbers, or 0 if any of them is 0
 
-## Example
+## Examples
 
 ```ts
 lcm(2, 3); // 6
+```
+
+```ts
+lcm(2, 3, 4); // 12
 ```

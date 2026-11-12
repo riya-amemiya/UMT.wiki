@@ -2,9 +2,9 @@
 
 # Interface: DebouncedFunction()\<T\>
 
-Defined in: [Function/debounce.ts:18](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/Function/debounce.ts#L18)
+Defined in: [Function/debounce.ts:18](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Function/debounce.ts#L18)
 
-A debounced function with a cancel method.
+A debounced function with cancel, flush and pending methods.
 
 ## Type Parameters
 
@@ -14,9 +14,9 @@ A debounced function with a cancel method.
 
 > **DebouncedFunction**(...`arguments_`): `void`
 
-Defined in: [Function/debounce.ts:21](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/Function/debounce.ts#L21)
+Defined in: [Function/debounce.ts:21](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Function/debounce.ts#L21)
 
-A debounced function with a cancel method.
+A debounced function with cancel, flush and pending methods.
 
 ## Parameters
 
@@ -34,10 +34,39 @@ A debounced function with a cancel method.
 
 > **cancel**: () => `void`
 
-Defined in: [Function/debounce.ts:25](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/Function/debounce.ts#L25)
+Defined in: [Function/debounce.ts:25](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Function/debounce.ts#L25)
 
 Cancels any pending debounced invocation.
 
 #### Returns
 
 `void`
+
+***
+
+### flush
+
+> **flush**: () => `void`
+
+Defined in: [Function/debounce.ts:30](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Function/debounce.ts#L30)
+
+Immediately runs the pending trailing invocation, if any, and clears the
+timer. Does nothing when no timer is pending.
+
+#### Returns
+
+`void`
+
+***
+
+### pending
+
+> **pending**: () => `boolean`
+
+Defined in: [Function/debounce.ts:34](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Function/debounce.ts#L34)
+
+Returns whether a debounce timer is currently pending.
+
+#### Returns
+
+`boolean`

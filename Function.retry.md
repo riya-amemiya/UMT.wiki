@@ -4,10 +4,11 @@
 
 > **retry**\<`T`\>(`function_`, `options?`): `Promise`\<`T`\>
 
-Defined in: [Async/retry.ts:43](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/Async/retry.ts#L43)
+Defined in: [Async/retry.ts:47](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/Async/retry.ts#L47)
 
 Retries an async function until it succeeds or the retry budget is exhausted.
-Supports fixed, linear, or exponential backoff, optional jitter, and
+Supports fixed, linear, or exponential backoff, optional jitter, an optional
+`maxDelay` upper bound applied to each computed delay after jitter, and
 AbortSignal cancellation.
 
 ## Type Parameters
@@ -38,8 +39,12 @@ Retry configuration
 
 Result of the first successful invocation
 
-## Example
+## Examples
 
 ```ts
 await retry(() => fetch("/api"), { retries: 5, backoff: "exponential", jitter: true });
+```
+
+```ts
+await retry(() => fetch("/api"), { delay: 500, backoff: "exponential", maxDelay: 5000 });
 ```

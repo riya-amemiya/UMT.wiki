@@ -2,10 +2,11 @@
 
 # Class: PriorityQueue\<T\>
 
-Defined in: [DataStructure/priorityQueue.ts:53](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L53)
+Defined in: [DataStructure/priorityQueue.ts:54](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L54)
 
 A priority queue implementation using a binary heap.
-Higher priority values are dequeued first.
+Higher priority values are dequeued first by default. An optional
+comparator replaces the ordering, which allows min-heaps and tie-breaking.
 
 ## Features
 - **enqueue(value, priority)**: Add element with priority
@@ -63,9 +64,9 @@ The type of elements stored in the queue
 
 ### Constructor
 
-> **new PriorityQueue**\<`T`\>(`initialElements?`): `PriorityQueue`\<`T`\>
+> **new PriorityQueue**\<`T`\>(`initialElements?`, `comparator?`): `PriorityQueue`\<`T`\>
 
-Defined in: [DataStructure/priorityQueue.ts:70](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L70)
+Defined in: [DataStructure/priorityQueue.ts:88](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L88)
 
 Creates a new PriorityQueue instance.
 
@@ -77,11 +78,19 @@ Creates a new PriorityQueue instance.
 
 Optional array of initial elements with priorities
 
+##### comparator?
+
+(`a`, `b`) => `number`
+
+Optional ordering function. A negative return value
+means `a` is dequeued before `b`. When omitted, higher priority values are
+dequeued first.
+
 #### Returns
 
 `PriorityQueue`\<`T`\>
 
-#### Example
+#### Examples
 
 ```typescript
 const queue = new PriorityQueue<string>();
@@ -92,6 +101,16 @@ const queue = new PriorityQueue([
 ]);
 ```
 
+```typescript
+// Min-heap: lower priority values are dequeued first
+const queue = new PriorityQueue<string>(undefined, (a, b) =>
+  a.priority - b.priority
+);
+queue.enqueue("high", 10);
+queue.enqueue("low", 1);
+console.log(queue.dequeue()); // "low"
+```
+
 ## Accessors
 
 ### isEmpty
@@ -100,7 +119,7 @@ const queue = new PriorityQueue([
 
 > **get** **isEmpty**(): `boolean`
 
-Defined in: [DataStructure/priorityQueue.ts:207](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L207)
+Defined in: [DataStructure/priorityQueue.ts:242](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L242)
 
 Checks if the queue is empty.
 
@@ -127,7 +146,7 @@ True if the queue is empty, false otherwise
 
 > **get** **size**(): `number`
 
-Defined in: [DataStructure/priorityQueue.ts:192](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L192)
+Defined in: [DataStructure/priorityQueue.ts:227](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L227)
 
 Returns the number of elements in the queue.
 
@@ -151,7 +170,7 @@ The number of elements in the queue
 
 > **clear**(): `void`
 
-Defined in: [DataStructure/priorityQueue.ts:329](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L329)
+Defined in: [DataStructure/priorityQueue.ts:366](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L366)
 
 Removes all elements from the queue.
 
@@ -177,7 +196,7 @@ console.log(queue.isEmpty); // true
 
 > **dequeue**(): `T` \| `undefined`
 
-Defined in: [DataStructure/priorityQueue.ts:269](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L269)
+Defined in: [DataStructure/priorityQueue.ts:306](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L306)
 
 Removes and returns the element with the highest priority.
 
@@ -204,7 +223,7 @@ console.log(queue.dequeue()); // undefined
 
 > **enqueue**(`value`, `priority`): `void`
 
-Defined in: [DataStructure/priorityQueue.ts:225](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L225)
+Defined in: [DataStructure/priorityQueue.ts:260](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L260)
 
 Adds an element to the queue with a specified priority.
 Higher priority values are dequeued first.
@@ -243,10 +262,12 @@ console.log(queue.dequeue()); // "high"
 
 > **enqueueBack**(`value`): `void`
 
-Defined in: [DataStructure/priorityQueue.ts:249](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L249)
+Defined in: [DataStructure/priorityQueue.ts:286](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L286)
 
 Adds an element to the end of the queue with lowest priority.
 This element will be dequeued last (FIFO for equal lowest priority).
+It is assigned a priority one below the current minimum, so with a custom
+comparator its position follows how the comparator orders that priority.
 
 #### Parameters
 
@@ -280,7 +301,7 @@ console.log(queue.dequeue()); // "back2"
 
 > **peek**(): `T` \| `undefined`
 
-Defined in: [DataStructure/priorityQueue.ts:297](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L297)
+Defined in: [DataStructure/priorityQueue.ts:334](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L334)
 
 Returns the element with the highest priority without removing it.
 
@@ -306,7 +327,7 @@ console.log(queue.size); // 2 (element not removed)
 
 > **peekPriority**(): `number` \| `undefined`
 
-Defined in: [DataStructure/priorityQueue.ts:312](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L312)
+Defined in: [DataStructure/priorityQueue.ts:349](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L349)
 
 Returns the priority of the element with the highest priority.
 
@@ -331,7 +352,7 @@ console.log(queue.peekPriority()); // 10
 
 > **toArray**(): `T`[]
 
-Defined in: [DataStructure/priorityQueue.ts:347](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L347)
+Defined in: [DataStructure/priorityQueue.ts:384](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L384)
 
 Returns an array of all elements in the queue (without removing them).
 The order is not guaranteed to be sorted by priority.
@@ -358,7 +379,7 @@ console.log(queue.toArray()); // ["high", "medium", "low"] (order may vary)
 
 > **toArrayWithPriorities**(): `object`[]
 
-Defined in: [DataStructure/priorityQueue.ts:364](https://github.com/riya-amemiya/UMT/blob/8e280225c278e4362e398371881a4664d4bdac06/package/main/src/DataStructure/priorityQueue.ts#L364)
+Defined in: [DataStructure/priorityQueue.ts:401](https://github.com/riya-amemiya/UMT/blob/3b3c0e908da2c121cf2d3c2ee52f05133085b1c8/package/main/src/DataStructure/priorityQueue.ts#L401)
 
 Returns an array of all elements with their priorities.
 The order is not guaranteed to be sorted by priority.
