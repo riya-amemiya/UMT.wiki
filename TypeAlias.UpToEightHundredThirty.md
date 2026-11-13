@@ -4,4 +4,4 @@
 
 > **UpToEightHundredThirty** = `820` \| `821` \| `822` \| `823` \| `824` \| `825` \| `826` \| `827` \| `828` \| `829` \| `830`
 
-Defined in: [types/int/upToEightHundredThirty.ts:1](https://github.com/riya-amemiya/UMT/blob/1b431e1b20ae8ed229233aa2d32f7fd5f67413fe/package/main/src/types/int/upToEightHundredThirty.ts#L1)
+Defined in: [types/int/upToEightHundredThirty.ts:1](https://github.com/riya-amemiya/UMT/blob/17098e0ec7a062b060135007e50ff5f21898f100/package/main/src/types/int/upToEightHundredThirty.ts#L1)
