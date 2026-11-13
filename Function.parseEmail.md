@@ -4,7 +4,7 @@
 
 > **parseEmail**(`__namedParameters`): `object`
 
-Defined in: [Validate/parseEmail.ts:25](https://github.com/riya-amemiya/UMT/blob/17098e0ec7a062b060135007e50ff5f21898f100/package/main/src/Validate/parseEmail.ts#L25)
+Defined in: [Validate/parseEmail.ts:25](https://github.com/riya-amemiya/UMT/blob/5a488e8a789a2158af86bc5d93cbf0d91798653f/package/main/src/Validate/parseEmail.ts#L25)
 
 ## Parameters
 

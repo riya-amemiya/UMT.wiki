@@ -4,7 +4,7 @@
 
 > `const` **HttpInformationalStatus**: `object`
 
-Defined in: [Consts/httpStatus/httpInformationalStatus.ts:8](https://github.com/riya-amemiya/UMT/blob/17098e0ec7a062b060135007e50ff5f21898f100/package/main/src/Consts/httpStatus/httpInformationalStatus.ts#L8)
+Defined in: [Consts/httpStatus/httpInformationalStatus.ts:8](https://github.com/riya-amemiya/UMT/blob/5a488e8a789a2158af86bc5d93cbf0d91798653f/package/main/src/Consts/httpStatus/httpInformationalStatus.ts#L8)
 
 HTTP 1xx Informational Status Codes
 Indicates a provisional response, consisting only of the Status-Line and optional headers,

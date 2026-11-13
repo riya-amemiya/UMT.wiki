@@ -4,4 +4,4 @@
 
 > **UpToHundredNinety** = `180` \| `181` \| `182` \| `183` \| `184` \| `185` \| `186` \| `187` \| `188` \| `189` \| `190`
 
-Defined in: [types/int/upToHundredNinety.ts:1](https://github.com/riya-amemiya/UMT/blob/17098e0ec7a062b060135007e50ff5f21898f100/package/main/src/types/int/upToHundredNinety.ts#L1)
+Defined in: [types/int/upToHundredNinety.ts:1](https://github.com/riya-amemiya/UMT/blob/5a488e8a789a2158af86bc5d93cbf0d91798653f/package/main/src/types/int/upToHundredNinety.ts#L1)

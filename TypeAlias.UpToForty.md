@@ -4,4 +4,4 @@
 
 > **UpToForty** = `30` \| `31` \| `32` \| `33` \| `34` \| `35` \| `36` \| `37` \| `38` \| `39` \| `40`
 
-Defined in: [types/int/upToForty.ts:1](https://github.com/riya-amemiya/UMT/blob/17098e0ec7a062b060135007e50ff5f21898f100/package/main/src/types/int/upToForty.ts#L1)
+Defined in: [types/int/upToForty.ts:1](https://github.com/riya-amemiya/UMT/blob/5a488e8a789a2158af86bc5d93cbf0d91798653f/package/main/src/types/int/upToForty.ts#L1)
