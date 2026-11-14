@@ -4,7 +4,7 @@
 
 > **stringifyQuery**(`parameters`): `string`
 
-Defined in: [URL/stringifyQuery.ts:20](https://github.com/riya-amemiya/UMT/blob/5a488e8a789a2158af86bc5d93cbf0d91798653f/package/main/src/URL/stringifyQuery.ts#L20)
+Defined in: [URL/stringifyQuery.ts:20](https://github.com/riya-amemiya/UMT/blob/894d54b9491f96056d956f3afef2c454fd407e06/package/main/src/URL/stringifyQuery.ts#L20)
 
 Serializes a key-value record into a query string.
 

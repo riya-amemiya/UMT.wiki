@@ -4,7 +4,7 @@
 
 > **maxValue**(`maxValue`, `message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`number`\>
 
-Defined in: [Validate/number/maxValue.ts:14](https://github.com/riya-amemiya/UMT/blob/5a488e8a789a2158af86bc5d93cbf0d91798653f/package/main/src/Validate/number/maxValue.ts#L14)
+Defined in: [Validate/number/maxValue.ts:14](https://github.com/riya-amemiya/UMT/blob/894d54b9491f96056d956f3afef2c454fd407e06/package/main/src/Validate/number/maxValue.ts#L14)
 
 Creates a validator for checking if a number is less than or equal to a maximum value
 
