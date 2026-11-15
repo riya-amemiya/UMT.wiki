@@ -4,7 +4,7 @@
 
 > **InferObject**\<`T`\> = `{ [key in keyof PickPartial<ObjectShapeProperties<T>, OptionalKeys<ObjectShapeProperties<T>>>]: PickPartial<ObjectShapeProperties<T>, OptionalKeys<ObjectShapeProperties<T>>>[key] }`
 
-Defined in: [Validate/object/core.ts:43](https://github.com/riya-amemiya/UMT/blob/976c1f6ca6c9a290714391d898e5e9de39f2781c/package/main/src/Validate/object/core.ts#L43)
+Defined in: [Validate/object/core.ts:43](https://github.com/riya-amemiya/UMT/blob/19e2c98d4e5763466a84e00df0074cfb76a66c2a/package/main/src/Validate/object/core.ts#L43)
 
 Inferred object type produced by `object()`. Splits the property map into
 required and optional halves via `PickPartial` + `OptionalKeys` so optional
