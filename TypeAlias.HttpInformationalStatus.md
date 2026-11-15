@@ -4,7 +4,7 @@
 
 > **HttpInformationalStatus** = [`GetEnumValues`](../wiki/TypeAlias.GetEnumValues)\<*typeof* [`HttpInformationalStatus`](../wiki/Variable.HttpInformationalStatus)\>
 
-Defined in: [Consts/httpStatus/httpInformationalStatus.ts:8](https://github.com/riya-amemiya/UMT/blob/894d54b9491f96056d956f3afef2c454fd407e06/package/main/src/Consts/httpStatus/httpInformationalStatus.ts#L8)
+Defined in: [Consts/httpStatus/httpInformationalStatus.ts:8](https://github.com/riya-amemiya/UMT/blob/7416cbd9a934ce99137c1bb5ad3bba71377e15d2/package/main/src/Consts/httpStatus/httpInformationalStatus.ts#L8)
 
 HTTP 1xx Informational Status Codes
 Indicates a provisional response, consisting only of the Status-Line and optional headers,

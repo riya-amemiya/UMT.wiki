@@ -4,7 +4,7 @@
 
 > **quantile**(`values`, `q`): `number`
 
-Defined in: [Math/quantile.ts:13](https://github.com/riya-amemiya/UMT/blob/894d54b9491f96056d956f3afef2c454fd407e06/package/main/src/Math/quantile.ts#L13)
+Defined in: [Math/quantile.ts:13](https://github.com/riya-amemiya/UMT/blob/7416cbd9a934ce99137c1bb5ad3bba71377e15d2/package/main/src/Math/quantile.ts#L13)
 
 Calculates the q-th quantile of values in an array using linear interpolation
 

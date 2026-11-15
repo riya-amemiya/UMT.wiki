@@ -2,7 +2,7 @@
 
 # Interface: FormatNumberOptions
 
-Defined in: [Number/formatNumber.ts:4](https://github.com/riya-amemiya/UMT/blob/894d54b9491f96056d956f3afef2c454fd407e06/package/main/src/Number/formatNumber.ts#L4)
+Defined in: [Number/formatNumber.ts:4](https://github.com/riya-amemiya/UMT/blob/7416cbd9a934ce99137c1bb5ad3bba71377e15d2/package/main/src/Number/formatNumber.ts#L4)
 
 Options for formatting a number.
 
@@ -12,7 +12,7 @@ Options for formatting a number.
 
 > `optional` **currency?**: `string`
 
-Defined in: [Number/formatNumber.ts:24](https://github.com/riya-amemiya/UMT/blob/894d54b9491f96056d956f3afef2c454fd407e06/package/main/src/Number/formatNumber.ts#L24)
+Defined in: [Number/formatNumber.ts:24](https://github.com/riya-amemiya/UMT/blob/7416cbd9a934ce99137c1bb5ad3bba71377e15d2/package/main/src/Number/formatNumber.ts#L24)
 
 The currency code (required when style is "currency")
 
@@ -22,7 +22,7 @@ The currency code (required when style is "currency")
 
 > `optional` **locale?**: `string`
 
-Defined in: [Number/formatNumber.ts:8](https://github.com/riya-amemiya/UMT/blob/894d54b9491f96056d956f3afef2c454fd407e06/package/main/src/Number/formatNumber.ts#L8)
+Defined in: [Number/formatNumber.ts:8](https://github.com/riya-amemiya/UMT/blob/7416cbd9a934ce99137c1bb5ad3bba71377e15d2/package/main/src/Number/formatNumber.ts#L8)
 
 The locale to use for formatting (e.g., "en-US", "ja-JP")
 
@@ -32,7 +32,7 @@ The locale to use for formatting (e.g., "en-US", "ja-JP")
 
 > `optional` **maximumFractionDigits?**: `number`
 
-Defined in: [Number/formatNumber.ts:16](https://github.com/riya-amemiya/UMT/blob/894d54b9491f96056d956f3afef2c454fd407e06/package/main/src/Number/formatNumber.ts#L16)
+Defined in: [Number/formatNumber.ts:16](https://github.com/riya-amemiya/UMT/blob/7416cbd9a934ce99137c1bb5ad3bba71377e15d2/package/main/src/Number/formatNumber.ts#L16)
 
 Maximum number of fraction digits
 
@@ -42,7 +42,7 @@ Maximum number of fraction digits
 
 > `optional` **minimumFractionDigits?**: `number`
 
-Defined in: [Number/formatNumber.ts:12](https://github.com/riya-amemiya/UMT/blob/894d54b9491f96056d956f3afef2c454fd407e06/package/main/src/Number/formatNumber.ts#L12)
+Defined in: [Number/formatNumber.ts:12](https://github.com/riya-amemiya/UMT/blob/7416cbd9a934ce99137c1bb5ad3bba71377e15d2/package/main/src/Number/formatNumber.ts#L12)
 
 Minimum number of fraction digits
 
@@ -52,6 +52,6 @@ Minimum number of fraction digits
 
 > `optional` **style?**: `"decimal"` \| `"currency"` \| `"percent"`
 
-Defined in: [Number/formatNumber.ts:20](https://github.com/riya-amemiya/UMT/blob/894d54b9491f96056d956f3afef2c454fd407e06/package/main/src/Number/formatNumber.ts#L20)
+Defined in: [Number/formatNumber.ts:20](https://github.com/riya-amemiya/UMT/blob/7416cbd9a934ce99137c1bb5ad3bba71377e15d2/package/main/src/Number/formatNumber.ts#L20)
 
 The formatting style

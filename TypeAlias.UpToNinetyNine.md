@@ -4,4 +4,4 @@
 
 > **UpToNinetyNine** = `90` \| `91` \| `92` \| `93` \| `94` \| `95` \| `96` \| `97` \| `98` \| `99`
 
-Defined in: [types/int/upToNinetyNine.ts:1](https://github.com/riya-amemiya/UMT/blob/894d54b9491f96056d956f3afef2c454fd407e06/package/main/src/types/int/upToNinetyNine.ts#L1)
+Defined in: [types/int/upToNinetyNine.ts:1](https://github.com/riya-amemiya/UMT/blob/7416cbd9a934ce99137c1bb5ad3bba71377e15d2/package/main/src/types/int/upToNinetyNine.ts#L1)
