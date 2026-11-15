@@ -4,7 +4,7 @@
 
 > **lazyZip**\<`T`\>(...`iterables`): `Generator`\<`T`, `void`, `undefined`\>
 
-Defined in: [Iterator/lazyZip.ts:10](https://github.com/riya-amemiya/UMT/blob/19e2c98d4e5763466a84e00df0074cfb76a66c2a/package/main/src/Iterator/lazyZip.ts#L10)
+Defined in: [Iterator/lazyZip.ts:10](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/Iterator/lazyZip.ts#L10)
 
 Lazily combines values from several iterables at corresponding positions
 Stops as soon as any iterable is exhausted and then closes every source iterator.

@@ -4,7 +4,7 @@
 
 > **double**(`message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`number`\>
 
-Defined in: [Validate/number/double.ts:14](https://github.com/riya-amemiya/UMT/blob/19e2c98d4e5763466a84e00df0074cfb76a66c2a/package/main/src/Validate/number/double.ts#L14)
+Defined in: [Validate/number/double.ts:14](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/Validate/number/double.ts#L14)
 
 Creates a validator for checking if a number is a floating point value
 

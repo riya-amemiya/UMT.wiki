@@ -4,7 +4,7 @@
 
 > **BinaryOr**\<`X`, `Y`\> = [`BinaryOrParser`](../wiki/TypeAlias.BinaryOrParser)\<`X`, `Y`\>
 
-Defined in: [types/logic/binaryOr.ts:2](https://github.com/riya-amemiya/UMT/blob/19e2c98d4e5763466a84e00df0074cfb76a66c2a/package/main/src/types/logic/binaryOr.ts#L2)
+Defined in: [types/logic/binaryOr.ts:2](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/types/logic/binaryOr.ts#L2)
 
 ## Type Parameters
 

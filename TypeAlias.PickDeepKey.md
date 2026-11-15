@@ -4,7 +4,7 @@
 
 > **PickDeepKey**\<`T`\> = keyof `T` *extends* infer K ? `K` *extends* keyof `T` ? `T`\[`K`\] *extends* `object` ? `K` *extends* `string` ? `PickDeepKey`\<`T`\[`K`\]\> *extends* `string` ? `K` \| `` `${K}.${PickDeepKey<T[K]>}` `` : `K` : `never` : `K` : `never` : `never`
 
-Defined in: [types/object/pickDeepKey.ts:1](https://github.com/riya-amemiya/UMT/blob/19e2c98d4e5763466a84e00df0074cfb76a66c2a/package/main/src/types/object/pickDeepKey.ts#L1)
+Defined in: [types/object/pickDeepKey.ts:1](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/types/object/pickDeepKey.ts#L1)
 
 ## Type Parameters
 

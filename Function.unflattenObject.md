@@ -4,7 +4,7 @@
 
 > **unflattenObject**(`flat`, `separator?`): `Record`\<`string`, `unknown`\>
 
-Defined in: [Object/unflattenObject.ts:17](https://github.com/riya-amemiya/UMT/blob/19e2c98d4e5763466a84e00df0074cfb76a66c2a/package/main/src/Object/unflattenObject.ts#L17)
+Defined in: [Object/unflattenObject.ts:17](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/Object/unflattenObject.ts#L17)
 
 Reconstructs a nested object from a flat path-keyed object.
 

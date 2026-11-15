@@ -4,6 +4,6 @@
 
 > `const` **OneSecondMs**: `1000` = `1000`
 
-Defined in: [Consts/clock.ts:4](https://github.com/riya-amemiya/UMT/blob/19e2c98d4e5763466a84e00df0074cfb76a66c2a/package/main/src/Consts/clock.ts#L4)
+Defined in: [Consts/clock.ts:4](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/Consts/clock.ts#L4)
 
 Number of milliseconds in one second

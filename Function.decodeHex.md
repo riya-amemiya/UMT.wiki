@@ -4,7 +4,7 @@
 
 > **decodeHex**(`input`): `Uint8Array`
 
-Defined in: [Crypto/decodeHex.ts:24](https://github.com/riya-amemiya/UMT/blob/19e2c98d4e5763466a84e00df0074cfb76a66c2a/package/main/src/Crypto/decodeHex.ts#L24)
+Defined in: [Crypto/decodeHex.ts:24](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/Crypto/decodeHex.ts#L24)
 
 Decodes a hexadecimal string to Uint8Array
 
