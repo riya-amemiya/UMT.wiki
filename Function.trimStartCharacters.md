@@ -4,7 +4,7 @@
 
 > **trimStartCharacters**(`string_`, `chars`): `string`
 
-Defined in: [String/trimStartCharacters.ts:14](https://github.com/riya-amemiya/UMT/blob/7416cbd9a934ce99137c1bb5ad3bba71377e15d2/package/main/src/String/trimStartCharacters.ts#L14)
+Defined in: [String/trimStartCharacters.ts:14](https://github.com/riya-amemiya/UMT/blob/976c1f6ca6c9a290714391d898e5e9de39f2781c/package/main/src/String/trimStartCharacters.ts#L14)
 
 Removes specified characters from the start of a string
 
