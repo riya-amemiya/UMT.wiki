@@ -4,7 +4,7 @@
 
 > **decodeBase32**(`input`): `Uint8Array`
 
-Defined in: [Crypto/decodeBase32.ts:23](https://github.com/riya-amemiya/UMT/blob/d3594f4b9ac0ae4412578532c0a7ca60b78184d7/package/main/src/Crypto/decodeBase32.ts#L23)
+Defined in: [Crypto/decodeBase32.ts:23](https://github.com/riya-amemiya/UMT/blob/e78a77e666ff7db4c0a1a0ab5f9d5b192050f484/package/main/src/Crypto/decodeBase32.ts#L23)
 
 Decodes a Base32 string to Uint8Array
 

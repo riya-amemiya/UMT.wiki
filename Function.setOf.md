@@ -4,7 +4,7 @@
 
 > **setOf**\<`IV`, `T`\>(`itemValidator?`, `message?`): ((`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`Set`\<`T`\>\>) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`Set`\<`T`\>, `Set`\<`T`\>\>
 
-Defined in: [Validate/set/core.ts:33](https://github.com/riya-amemiya/UMT/blob/d3594f4b9ac0ae4412578532c0a7ca60b78184d7/package/main/src/Validate/set/core.ts#L33)
+Defined in: [Validate/set/core.ts:33](https://github.com/riya-amemiya/UMT/blob/e78a77e666ff7db4c0a1a0ab5f9d5b192050f484/package/main/src/Validate/set/core.ts#L33)
 
 Creates a Set validator. When a per-element validator is supplied, every
 element of the set must satisfy it; iteration short-circuits at the first

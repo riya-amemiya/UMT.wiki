@@ -2,7 +2,7 @@
 
 # Interface: MemoizedFunction()\<A, R, K\>
 
-Defined in: [Function/memoize.ts:23](https://github.com/riya-amemiya/UMT/blob/d3594f4b9ac0ae4412578532c0a7ca60b78184d7/package/main/src/Function/memoize.ts#L23)
+Defined in: [Function/memoize.ts:23](https://github.com/riya-amemiya/UMT/blob/e78a77e666ff7db4c0a1a0ab5f9d5b192050f484/package/main/src/Function/memoize.ts#L23)
 
 A memoized function with an exposed cache.
 
@@ -22,7 +22,7 @@ A memoized function with an exposed cache.
 
 > **MemoizedFunction**(...`arguments_`): `R`
 
-Defined in: [Function/memoize.ts:24](https://github.com/riya-amemiya/UMT/blob/d3594f4b9ac0ae4412578532c0a7ca60b78184d7/package/main/src/Function/memoize.ts#L24)
+Defined in: [Function/memoize.ts:24](https://github.com/riya-amemiya/UMT/blob/e78a77e666ff7db4c0a1a0ab5f9d5b192050f484/package/main/src/Function/memoize.ts#L24)
 
 A memoized function with an exposed cache.
 
@@ -42,6 +42,6 @@ A memoized function with an exposed cache.
 
 > **cache**: `Map`\<`K`, `R`\>
 
-Defined in: [Function/memoize.ts:28](https://github.com/riya-amemiya/UMT/blob/d3594f4b9ac0ae4412578532c0a7ca60b78184d7/package/main/src/Function/memoize.ts#L28)
+Defined in: [Function/memoize.ts:28](https://github.com/riya-amemiya/UMT/blob/e78a77e666ff7db4c0a1a0ab5f9d5b192050f484/package/main/src/Function/memoize.ts#L28)
 
 The underlying cache Map.
