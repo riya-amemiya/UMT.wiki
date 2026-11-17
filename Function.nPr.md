@@ -4,7 +4,7 @@
 
 > **nPr**(`n`, `r`): `number`
 
-Defined in: [Math/nPr.ts:11](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/Math/nPr.ts#L11)
+Defined in: [Math/nPr.ts:11](https://github.com/riya-amemiya/UMT/blob/d3594f4b9ac0ae4412578532c0a7ca60b78184d7/package/main/src/Math/nPr.ts#L11)
 
 Calculates permutations (nPr) - number of ways to arrange r items from n items
 

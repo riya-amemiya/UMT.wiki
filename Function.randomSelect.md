@@ -4,7 +4,7 @@
 
 > **randomSelect**\<`T`\>(`array`, `count`, `allowDuplicates?`): `T`[]
 
-Defined in: [Array/randomSelect.ts:11](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/Array/randomSelect.ts#L11)
+Defined in: [Array/randomSelect.ts:11](https://github.com/riya-amemiya/UMT/blob/d3594f4b9ac0ae4412578532c0a7ca60b78184d7/package/main/src/Array/randomSelect.ts#L11)
 
 Randomly selects a specified number of elements from an array
 

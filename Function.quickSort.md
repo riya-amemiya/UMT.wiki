@@ -4,7 +4,7 @@
 
 > **quickSort**\<`T`\>(`array`, `compareFunction?`, `startIndex?`, `endIndex?`, `insertionSortThreshold?`): `T`[]
 
-Defined in: [Array/quickSort.ts:140](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/Array/quickSort.ts#L140)
+Defined in: [Array/quickSort.ts:140](https://github.com/riya-amemiya/UMT/blob/d3594f4b9ac0ae4412578532c0a7ca60b78184d7/package/main/src/Array/quickSort.ts#L140)
 
 Sorts an array using a hybrid algorithm combining QuickSort and InsertionSort
 

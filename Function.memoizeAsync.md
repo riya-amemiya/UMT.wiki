@@ -4,7 +4,7 @@
 
 > **memoizeAsync**\<`A`, `R`, `K`\>(`function_`, `options?`): ((...`arguments_`) => `Promise`\<`R`\>) & `object`
 
-Defined in: [Async/memoizeAsync.ts:23](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/Async/memoizeAsync.ts#L23)
+Defined in: [Async/memoizeAsync.ts:23](https://github.com/riya-amemiya/UMT/blob/d3594f4b9ac0ae4412578532c0a7ca60b78184d7/package/main/src/Async/memoizeAsync.ts#L23)
 
 Creates a memoized version of an async function. Concurrent calls that share
 a key reuse a single in-flight promise, and resolved values are cached in a

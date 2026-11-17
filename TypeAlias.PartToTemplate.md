@@ -4,7 +4,7 @@
 
 > **PartToTemplate**\<`P`\> = `P` *extends* `string` ? `P` : [`TagToTemplate`](../wiki/TypeAlias.TagToTemplate)\<[`ExtractValidatorTag`](../wiki/TypeAlias.ExtractValidatorTag)\<`P`\>\>
 
-Defined in: [Validate/templateLiteral/core.ts:42](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/Validate/templateLiteral/core.ts#L42)
+Defined in: [Validate/templateLiteral/core.ts:42](https://github.com/riya-amemiya/UMT/blob/d3594f4b9ac0ae4412578532c0a7ca60b78184d7/package/main/src/Validate/templateLiteral/core.ts#L42)
 
 ## Type Parameters
 

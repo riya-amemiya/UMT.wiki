@@ -4,4 +4,4 @@
 
 > **UpToFourHundredFifty** = `440` \| `441` \| `442` \| `443` \| `444` \| `445` \| `446` \| `447` \| `448` \| `449` \| `450`
 
-Defined in: [types/int/upToFourHundredFifty.ts:1](https://github.com/riya-amemiya/UMT/blob/7a5a6fd8719c995518f934fb55a9934e109cebb1/package/main/src/types/int/upToFourHundredFifty.ts#L1)
+Defined in: [types/int/upToFourHundredFifty.ts:1](https://github.com/riya-amemiya/UMT/blob/d3594f4b9ac0ae4412578532c0a7ca60b78184d7/package/main/src/types/int/upToFourHundredFifty.ts#L1)
