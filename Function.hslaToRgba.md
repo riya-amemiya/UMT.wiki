@@ -4,7 +4,7 @@
 
 > **hslaToRgba**(`h`, `s`, `l`, `a?`): `object`
 
-Defined in: [Color/hslaToRgba.ts:17](https://github.com/riya-amemiya/UMT/blob/436cbc6122a6427bc8e1b76bc9821349f225a3b7/package/main/src/Color/hslaToRgba.ts#L17)
+Defined in: [Color/hslaToRgba.ts:17](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/Color/hslaToRgba.ts#L17)
 
 Convert HSLA color values to RGBA color space
 

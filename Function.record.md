@@ -4,7 +4,7 @@
 
 > **record**\<`KV`, `VV`\>(`keyValidator`, `valueValidator`, `message?`): ((`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`RecordInfer`\<`KV`, `VV`\>\>) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`RecordInfer`\<`KV`, `VV`\>, `RecordInfer`\<`KV`, `VV`\>\>
 
-Defined in: [Validate/object/record.ts:44](https://github.com/riya-amemiya/UMT/blob/436cbc6122a6427bc8e1b76bc9821349f225a3b7/package/main/src/Validate/object/record.ts#L44)
+Defined in: [Validate/object/record.ts:44](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/Validate/object/record.ts#L44)
 
 Creates a record validator for dictionary objects with dynamic keys. Every own
 enumerable key (as returned by `Object.keys`) is validated with

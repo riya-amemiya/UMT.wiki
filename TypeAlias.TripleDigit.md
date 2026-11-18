@@ -4,4 +4,4 @@
 
 > **TripleDigit** = `` `${TripleDigitInt}` ``
 
-Defined in: [types/int/tripleDigit.ts:3](https://github.com/riya-amemiya/UMT/blob/436cbc6122a6427bc8e1b76bc9821349f225a3b7/package/main/src/types/int/tripleDigit.ts#L3)
+Defined in: [types/int/tripleDigit.ts:3](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/types/int/tripleDigit.ts#L3)

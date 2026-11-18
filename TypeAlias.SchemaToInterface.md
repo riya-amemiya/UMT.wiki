@@ -4,7 +4,7 @@
 
 > **SchemaToInterface**\<`T`\> = [`ValidateType`](../wiki/TypeAlias.ValidateType)\<`ReturnType`\<`T`\>\[`"type"`\]\>
 
-Defined in: [Validate/type.ts:114](https://github.com/riya-amemiya/UMT/blob/436cbc6122a6427bc8e1b76bc9821349f225a3b7/package/main/src/Validate/type.ts#L114)
+Defined in: [Validate/type.ts:114](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/Validate/type.ts#L114)
 
 ## Type Parameters
 
