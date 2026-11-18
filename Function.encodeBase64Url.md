@@ -4,7 +4,7 @@
 
 > **encodeBase64Url**(`char`): `string`
 
-Defined in: [String/encodeBase64Url.ts:10](https://github.com/riya-amemiya/UMT/blob/e78a77e666ff7db4c0a1a0ab5f9d5b192050f484/package/main/src/String/encodeBase64Url.ts#L10)
+Defined in: [String/encodeBase64Url.ts:10](https://github.com/riya-amemiya/UMT/blob/436cbc6122a6427bc8e1b76bc9821349f225a3b7/package/main/src/String/encodeBase64Url.ts#L10)
 
 Convert string to URL-safe Base64 (RFC 4648 section 5) without padding
 

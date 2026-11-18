@@ -2,7 +2,7 @@
 
 # Interface: TTLCacheOptions
 
-Defined in: [DataStructure/ttlCache.ts:4](https://github.com/riya-amemiya/UMT/blob/e78a77e666ff7db4c0a1a0ab5f9d5b192050f484/package/main/src/DataStructure/ttlCache.ts#L4)
+Defined in: [DataStructure/ttlCache.ts:4](https://github.com/riya-amemiya/UMT/blob/436cbc6122a6427bc8e1b76bc9821349f225a3b7/package/main/src/DataStructure/ttlCache.ts#L4)
 
 Configuration options for TTLCache.
 
@@ -12,7 +12,7 @@ Configuration options for TTLCache.
 
 > **defaultTTL**: `number`
 
-Defined in: [DataStructure/ttlCache.ts:8](https://github.com/riya-amemiya/UMT/blob/e78a77e666ff7db4c0a1a0ab5f9d5b192050f484/package/main/src/DataStructure/ttlCache.ts#L8)
+Defined in: [DataStructure/ttlCache.ts:8](https://github.com/riya-amemiya/UMT/blob/436cbc6122a6427bc8e1b76bc9821349f225a3b7/package/main/src/DataStructure/ttlCache.ts#L8)
 
 Default time-to-live in milliseconds for cache entries
 
@@ -22,6 +22,6 @@ Default time-to-live in milliseconds for cache entries
 
 > `optional` **maxSize?**: `number`
 
-Defined in: [DataStructure/ttlCache.ts:12](https://github.com/riya-amemiya/UMT/blob/e78a77e666ff7db4c0a1a0ab5f9d5b192050f484/package/main/src/DataStructure/ttlCache.ts#L12)
+Defined in: [DataStructure/ttlCache.ts:12](https://github.com/riya-amemiya/UMT/blob/436cbc6122a6427bc8e1b76bc9821349f225a3b7/package/main/src/DataStructure/ttlCache.ts#L12)
 
 Optional maximum number of entries

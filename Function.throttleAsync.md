@@ -4,7 +4,7 @@
 
 > **throttleAsync**\<`A`, `R`\>(`function_`, `wait`): [`ThrottledAsyncFunction`](../wiki/Interface.ThrottledAsyncFunction)\<`A`, `R`\>
 
-Defined in: [Async/throttleAsync.ts:19](https://github.com/riya-amemiya/UMT/blob/e78a77e666ff7db4c0a1a0ab5f9d5b192050f484/package/main/src/Async/throttleAsync.ts#L19)
+Defined in: [Async/throttleAsync.ts:19](https://github.com/riya-amemiya/UMT/blob/436cbc6122a6427bc8e1b76bc9821349f225a3b7/package/main/src/Async/throttleAsync.ts#L19)
 
 Creates a throttled async function. Coalesces concurrent calls within the
 `wait` window so only one underlying invocation runs; all callers in the

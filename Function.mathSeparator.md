@@ -4,7 +4,7 @@
 
 > **mathSeparator**(`input`): \[`number`, `number`\]
 
-Defined in: [Math/mathSeparator.ts:14](https://github.com/riya-amemiya/UMT/blob/e78a77e666ff7db4c0a1a0ab5f9d5b192050f484/package/main/src/Math/mathSeparator.ts#L14)
+Defined in: [Math/mathSeparator.ts:14](https://github.com/riya-amemiya/UMT/blob/436cbc6122a6427bc8e1b76bc9821349f225a3b7/package/main/src/Math/mathSeparator.ts#L14)
 
 Separates a number at its highest place value
 
