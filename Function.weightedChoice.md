@@ -4,7 +4,7 @@
 
 > **weightedChoice**\<`T`\>(`items`): `T`
 
-Defined in: [Random/weightedChoice.ts:16](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/Random/weightedChoice.ts#L16)
+Defined in: [Random/weightedChoice.ts:16](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Random/weightedChoice.ts#L16)
 
 Returns a random element using cumulative weights and binary search.
 Items with non-positive weights are skipped from the pool.

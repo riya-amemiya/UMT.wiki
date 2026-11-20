@@ -4,7 +4,7 @@
 
 > **escapeHtml**(`string_`): `string`
 
-Defined in: [String/escapeHtml.ts:26](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/String/escapeHtml.ts#L26)
+Defined in: [String/escapeHtml.ts:26](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/String/escapeHtml.ts#L26)
 
 Escapes HTML special characters in a string
 

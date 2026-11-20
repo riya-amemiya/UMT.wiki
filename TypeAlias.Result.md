@@ -4,7 +4,7 @@
 
 > **Result**\<`V`, `E`\> = [`SuccessType`](../wiki/Interface.SuccessType)\<`V`\> \| [`ErrorType`](../wiki/Interface.ErrorType)\<`E`\>
 
-Defined in: [Error/safeExecute.ts:24](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/Error/safeExecute.ts#L24)
+Defined in: [Error/safeExecute.ts:24](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Error/safeExecute.ts#L24)
 
 Union type representing either a successful result or an error result
 

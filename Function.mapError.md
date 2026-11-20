@@ -4,7 +4,7 @@
 
 > **mapError**\<`V`, `E`, `F`\>(`result`, `function_`): [`Result`](../wiki/TypeAlias.Result)\<`V`, `F`\>
 
-Defined in: [Error/mapError.ts:22](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/Error/mapError.ts#L22)
+Defined in: [Error/mapError.ts:22](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Error/mapError.ts#L22)
 
 Transforms the error inside a failed Result using the provided
 mapping function. If the Result is a success, it is returned unchanged.

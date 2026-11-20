@@ -4,7 +4,7 @@
 
 > **daysInMonth**(`date`): `number`
 
-Defined in: [Date/daysInMonth.ts:12](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/Date/daysInMonth.ts#L12)
+Defined in: [Date/daysInMonth.ts:12](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Date/daysInMonth.ts#L12)
 
 Returns the number of days in the local-time month of the given date.
 Leap years follow the Gregorian calendar (February has 29 days).

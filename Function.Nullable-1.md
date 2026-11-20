@@ -4,7 +4,7 @@
 
 > **Nullable**(`target`, `propertyKey`): `void`
 
-Defined in: [Decorator/Nullable.ts:19](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/Decorator/Nullable.ts#L19)
+Defined in: [Decorator/Nullable.ts:19](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Decorator/Nullable.ts#L19)
 
 Property decorator that allows the decorated field to be `null`. When the
 value is `null`, the other rules on the same field are skipped.

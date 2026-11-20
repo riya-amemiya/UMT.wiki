@@ -4,7 +4,7 @@
 
 > **isEmpty**(`object`): `boolean`
 
-Defined in: [Object/isEmpty.ts:6](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/Object/isEmpty.ts#L6)
+Defined in: [Object/isEmpty.ts:6](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Object/isEmpty.ts#L6)
 
 Checks if an object is empty (has no own properties)
 

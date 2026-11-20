@@ -4,7 +4,7 @@
 
 > **factorial**(`x`): `number`
 
-Defined in: [Math/factorial.ts:7](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/Math/factorial.ts#L7)
+Defined in: [Math/factorial.ts:7](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Math/factorial.ts#L7)
 
 Calculate factorial of a number
 

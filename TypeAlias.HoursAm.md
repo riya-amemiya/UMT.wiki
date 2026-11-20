@@ -4,4 +4,4 @@
 
 > **HoursAm** = `` `0${Int}` `` \| \`$\{10 \| 11 \| 12\}\`
 
-Defined in: [types/clock/hoursAm.ts:3](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/types/clock/hoursAm.ts#L3)
+Defined in: [types/clock/hoursAm.ts:3](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/types/clock/hoursAm.ts#L3)

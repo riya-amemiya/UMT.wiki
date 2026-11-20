@@ -4,7 +4,7 @@
 
 > **integer**(`message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`number`\>
 
-Defined in: [Validate/number/integer.ts:13](https://github.com/riya-amemiya/UMT/blob/8d7532038f8233f6a8dadfbd6d608404c2d720ee/package/main/src/Validate/number/integer.ts#L13)
+Defined in: [Validate/number/integer.ts:13](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Validate/number/integer.ts#L13)
 
 Creates a validator for checking if a number is an integer
 
