@@ -2,7 +2,7 @@
 
 # Interface: StandardSchemaV1\<Input, Output\>
 
-Defined in: [Validate/standardSchema.ts:20](https://github.com/riya-amemiya/UMT/blob/51f2f1be91e99b03d1ae85d613756a5847e7fafb/package/main/src/Validate/standardSchema.ts#L20)
+Defined in: [Validate/standardSchema.ts:20](https://github.com/riya-amemiya/UMT/blob/2f7f4c78cdf561c1124df03c1131918afbcc1466/package/main/src/Validate/standardSchema.ts#L20)
 
 The Standard Schema V1 interface.
 
@@ -22,4 +22,4 @@ The Standard Schema V1 interface.
 
 > `readonly` **~standard**: [`StandardSchemaV1Properties`](../wiki/Interface.StandardSchemaV1Properties)\<`Input`, `Output`\>
 
-Defined in: [Validate/standardSchema.ts:21](https://github.com/riya-amemiya/UMT/blob/51f2f1be91e99b03d1ae85d613756a5847e7fafb/package/main/src/Validate/standardSchema.ts#L21)
+Defined in: [Validate/standardSchema.ts:21](https://github.com/riya-amemiya/UMT/blob/2f7f4c78cdf561c1124df03c1131918afbcc1466/package/main/src/Validate/standardSchema.ts#L21)

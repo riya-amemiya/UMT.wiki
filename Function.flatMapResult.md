@@ -4,7 +4,7 @@
 
 > **flatMapResult**\<`V`, `E`, `U`, `F`\>(`result`, `function_`): [`Result`](../wiki/TypeAlias.Result)\<`U`, `E` \| `F`\>
 
-Defined in: [Error/flatMapResult.ts:24](https://github.com/riya-amemiya/UMT/blob/51f2f1be91e99b03d1ae85d613756a5847e7fafb/package/main/src/Error/flatMapResult.ts#L24)
+Defined in: [Error/flatMapResult.ts:24](https://github.com/riya-amemiya/UMT/blob/2f7f4c78cdf561c1124df03c1131918afbcc1466/package/main/src/Error/flatMapResult.ts#L24)
 
 Transforms the value inside a successful Result using a function
 that itself returns a Result. If the original Result is an error,

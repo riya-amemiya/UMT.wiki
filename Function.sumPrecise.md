@@ -4,7 +4,7 @@
 
 > **sumPrecise**(`numbers`): `number`
 
-Defined in: [Math/sumPrecise.ts:14](https://github.com/riya-amemiya/UMT/blob/51f2f1be91e99b03d1ae85d613756a5847e7fafb/package/main/src/Math/sumPrecise.ts#L14)
+Defined in: [Math/sumPrecise.ts:14](https://github.com/riya-amemiya/UMT/blob/2f7f4c78cdf561c1124df03c1131918afbcc1466/package/main/src/Math/sumPrecise.ts#L14)
 
 Computes the sum of an array of numbers using the Neumaier
 summation algorithm for improved floating-point precision.

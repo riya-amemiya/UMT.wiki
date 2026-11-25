@@ -4,7 +4,7 @@
 
 > **isInRange**(`remoteIp`, `networkIp`, `cidr`): `boolean`
 
-Defined in: [IP/isInRange.ts:11](https://github.com/riya-amemiya/UMT/blob/51f2f1be91e99b03d1ae85d613756a5847e7fafb/package/main/src/IP/isInRange.ts#L11)
+Defined in: [IP/isInRange.ts:11](https://github.com/riya-amemiya/UMT/blob/2f7f4c78cdf561c1124df03c1131918afbcc1466/package/main/src/IP/isInRange.ts#L11)
 
 Checks if an IP address is within a specified network range
 
