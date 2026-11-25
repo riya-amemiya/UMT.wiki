@@ -4,4 +4,4 @@
 
 > **UpToThreeHundredForty** = `330` \| `331` \| `332` \| `333` \| `334` \| `335` \| `336` \| `337` \| `338` \| `339` \| `340`
 
-Defined in: [types/int/upToThreeHundredForty.ts:1](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/types/int/upToThreeHundredForty.ts#L1)
+Defined in: [types/int/upToThreeHundredForty.ts:1](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/types/int/upToThreeHundredForty.ts#L1)

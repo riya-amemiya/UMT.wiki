@@ -4,7 +4,7 @@
 
 > **mapKeys**\<`T`\>(`object`, `function_`): `Record`\<`string`, `T`\[keyof `T`\]\>
 
-Defined in: [Object/mapKeys.ts:25](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Object/mapKeys.ts#L25)
+Defined in: [Object/mapKeys.ts:25](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/Object/mapKeys.ts#L25)
 
 Creates an object with the same values as the given object, but
 with keys transformed by the provided function.

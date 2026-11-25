@@ -4,4 +4,4 @@
 
 > **UpToSeventy** = `60` \| `61` \| `62` \| `63` \| `64` \| `65` \| `66` \| `67` \| `68` \| `69` \| `70`
 
-Defined in: [types/int/upToSeventy.ts:1](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/types/int/upToSeventy.ts#L1)
+Defined in: [types/int/upToSeventy.ts:1](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/types/int/upToSeventy.ts#L1)

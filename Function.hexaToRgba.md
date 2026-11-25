@@ -4,7 +4,7 @@
 
 > **hexaToRgba**(`hex`): `object`
 
-Defined in: [Color/hexaToRgba.ts:8](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Color/hexaToRgba.ts#L8)
+Defined in: [Color/hexaToRgba.ts:8](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/Color/hexaToRgba.ts#L8)
 
 Convert hexadecimal color code to RGBA color values
 

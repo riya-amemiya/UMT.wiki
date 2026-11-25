@@ -4,7 +4,7 @@
 
 > **parseJson**\<`T`\>(`json`): `T`
 
-Defined in: [Tool/parseJson.ts:16](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Tool/parseJson.ts#L16)
+Defined in: [Tool/parseJson.ts:16](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/Tool/parseJson.ts#L16)
 
 Parses a JSON string into a typed JavaScript value
 

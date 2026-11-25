@@ -4,7 +4,7 @@
 
 > **ObjectShapeProperties**\<`T`\> = `{ [key in keyof T]: ValidateType<ReturnType<T[key]>["type"]> }`
 
-Defined in: [Validate/object/core.ts:34](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Validate/object/core.ts#L34)
+Defined in: [Validate/object/core.ts:34](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/Validate/object/core.ts#L34)
 
 Resolved property map produced by applying `ValidateType` to every shape
 entry. Each property maps a `ValidateType` tag (such as `"string"`,

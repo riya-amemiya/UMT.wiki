@@ -4,7 +4,7 @@
 
 > **lazyChunk**\<`T`\>(`iterable`, `size`): `Generator`\<`T`[], `void`, `undefined`\>
 
-Defined in: [Iterator/lazyChunk.ts:11](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Iterator/lazyChunk.ts#L11)
+Defined in: [Iterator/lazyChunk.ts:11](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/Iterator/lazyChunk.ts#L11)
 
 Lazily groups values from an iterable into arrays of the given size
 The last chunk holds the remaining values and may be shorter than size.

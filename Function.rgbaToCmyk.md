@@ -4,7 +4,7 @@
 
 > **rgbaToCmyk**(`rgba`): `object`
 
-Defined in: [Color/rgbaToCmyk.ts:11](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Color/rgbaToCmyk.ts#L11)
+Defined in: [Color/rgbaToCmyk.ts:11](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/Color/rgbaToCmyk.ts#L11)
 
 Convert RGBA color to CMYK color model
 

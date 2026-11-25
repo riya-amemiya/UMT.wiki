@@ -4,7 +4,7 @@
 
 > **tuple**\<`Vs`\>(`validators`, `message?`): ((`values`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`TupleInfer`\<`Vs`\>\>) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`TupleInfer`\<`Vs`\>, `TupleInfer`\<`Vs`\>\>
 
-Defined in: [Validate/array/tuple.ts:36](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/Validate/array/tuple.ts#L36)
+Defined in: [Validate/array/tuple.ts:36](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/Validate/array/tuple.ts#L36)
 
 Creates a tuple validator for fixed-length arrays whose elements are validated
 position by position with their own validator

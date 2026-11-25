@@ -4,4 +4,4 @@
 
 > **UpToEighty** = `70` \| `71` \| `72` \| `73` \| `74` \| `75` \| `76` \| `77` \| `78` \| `79` \| `80`
 
-Defined in: [types/int/upToEighty.ts:1](https://github.com/riya-amemiya/UMT/blob/25d9329dd97e2cedd62215cddeb98f25806c1313/package/main/src/types/int/upToEighty.ts#L1)
+Defined in: [types/int/upToEighty.ts:1](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/types/int/upToEighty.ts#L1)
