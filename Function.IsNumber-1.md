@@ -4,7 +4,7 @@
 
 > **IsNumber**(`target`, `propertyKey`): `void`
 
-Defined in: [Decorator/IsNumber.ts:19](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/Decorator/IsNumber.ts#L19)
+Defined in: [Decorator/IsNumber.ts:19](https://github.com/riya-amemiya/UMT/blob/51f2f1be91e99b03d1ae85d613756a5847e7fafb/package/main/src/Decorator/IsNumber.ts#L19)
 
 Property decorator that requires the decorated field to hold a number.
 String representations of numbers are rejected; only genuine numbers pass.

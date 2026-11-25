@@ -2,7 +2,7 @@
 
 # Interface: StandardSchemaV1FailureResult
 
-Defined in: [Validate/standardSchema.ts:66](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/Validate/standardSchema.ts#L66)
+Defined in: [Validate/standardSchema.ts:66](https://github.com/riya-amemiya/UMT/blob/51f2f1be91e99b03d1ae85d613756a5847e7fafb/package/main/src/Validate/standardSchema.ts#L66)
 
 The result interface when validation fails.
 
@@ -12,4 +12,4 @@ The result interface when validation fails.
 
 > `readonly` **issues**: readonly [`StandardSchemaV1Issue`](../wiki/Interface.StandardSchemaV1Issue)[]
 
-Defined in: [Validate/standardSchema.ts:67](https://github.com/riya-amemiya/UMT/blob/8a1470d567fdc1ee5defe93cb083b52fdce907df/package/main/src/Validate/standardSchema.ts#L67)
+Defined in: [Validate/standardSchema.ts:67](https://github.com/riya-amemiya/UMT/blob/51f2f1be91e99b03d1ae85d613756a5847e7fafb/package/main/src/Validate/standardSchema.ts#L67)
