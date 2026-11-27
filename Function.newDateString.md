@@ -4,7 +4,7 @@
 
 > **newDateString**\<`T`\>(`date`, `hours?`, `minutes?`, `seconds?`, `milliseconds?`, `timeDifference?`): `Date`
 
-Defined in: [Date/new.ts:58](https://github.com/riya-amemiya/UMT/blob/2f7f4c78cdf561c1124df03c1131918afbcc1466/package/main/src/Date/new.ts#L58)
+Defined in: [Date/new.ts:58](https://github.com/riya-amemiya/UMT/blob/549887e7f86a3ca4e78f2f8332e9abcfa790f369/package/main/src/Date/new.ts#L58)
 
 Create a new Date object from a string date and time components
 

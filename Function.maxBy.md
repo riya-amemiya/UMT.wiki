@@ -4,7 +4,7 @@
 
 > **maxBy**\<`T`, `K`\>(`array`, `selector`): `T` \| `undefined`
 
-Defined in: [Array/maxBy.ts:10](https://github.com/riya-amemiya/UMT/blob/2f7f4c78cdf561c1124df03c1131918afbcc1466/package/main/src/Array/maxBy.ts#L10)
+Defined in: [Array/maxBy.ts:10](https://github.com/riya-amemiya/UMT/blob/549887e7f86a3ca4e78f2f8332e9abcfa790f369/package/main/src/Array/maxBy.ts#L10)
 
 Returns the element whose selected value is the largest
 Values are compared with `>`, so the first element wins ties and a key that
