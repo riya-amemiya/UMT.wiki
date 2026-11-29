@@ -4,7 +4,7 @@
 
 > **groupByToMap**\<`T`, `K`\>(`array`, `iteratee`): `Map`\<`K`, `T`[]\>
 
-Defined in: [Map/groupByToMap.ts:12](https://github.com/riya-amemiya/UMT/blob/549887e7f86a3ca4e78f2f8332e9abcfa790f369/package/main/src/Map/groupByToMap.ts#L12)
+Defined in: [Map/groupByToMap.ts:12](https://github.com/riya-amemiya/UMT/blob/4a98ccdef4484c71c0a6b49789e55da42f6146e5/package/main/src/Map/groupByToMap.ts#L12)
 
 Groups elements of an array into a Map based on a given iteratee function.
 Unlike groupBy which returns Record<K, T[]>, this preserves insertion order

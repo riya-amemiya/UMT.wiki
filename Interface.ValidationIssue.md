@@ -2,7 +2,7 @@
 
 # Interface: ValidationIssue
 
-Defined in: [Decorator/ValidationIssue.ts:1](https://github.com/riya-amemiya/UMT/blob/549887e7f86a3ca4e78f2f8332e9abcfa790f369/package/main/src/Decorator/ValidationIssue.ts#L1)
+Defined in: [Decorator/ValidationIssue.ts:1](https://github.com/riya-amemiya/UMT/blob/4a98ccdef4484c71c0a6b49789e55da42f6146e5/package/main/src/Decorator/ValidationIssue.ts#L1)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [Decorator/ValidationIssue.ts:1](https://github.com/riya-amemiya/UMT
 
 > **message**: `string`
 
-Defined in: [Decorator/ValidationIssue.ts:3](https://github.com/riya-amemiya/UMT/blob/549887e7f86a3ca4e78f2f8332e9abcfa790f369/package/main/src/Decorator/ValidationIssue.ts#L3)
+Defined in: [Decorator/ValidationIssue.ts:3](https://github.com/riya-amemiya/UMT/blob/4a98ccdef4484c71c0a6b49789e55da42f6146e5/package/main/src/Decorator/ValidationIssue.ts#L3)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [Decorator/ValidationIssue.ts:3](https://github.com/riya-amemiya/UMT
 
 > **path**: `string`
 
-Defined in: [Decorator/ValidationIssue.ts:2](https://github.com/riya-amemiya/UMT/blob/549887e7f86a3ca4e78f2f8332e9abcfa790f369/package/main/src/Decorator/ValidationIssue.ts#L2)
+Defined in: [Decorator/ValidationIssue.ts:2](https://github.com/riya-amemiya/UMT/blob/4a98ccdef4484c71c0a6b49789e55da42f6146e5/package/main/src/Decorator/ValidationIssue.ts#L2)
