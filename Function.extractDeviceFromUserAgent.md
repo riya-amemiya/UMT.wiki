@@ -4,7 +4,7 @@
 
 > **extractDeviceFromUserAgent**(`ua`): [`SimplifiedUserAgentInfoDevice`](../wiki/TypeAlias.SimplifiedUserAgentInfoDevice)
 
-Defined in: [UA/extractDeviceFromUserAgent.ts:15](https://github.com/riya-amemiya/UMT/blob/4a98ccdef4484c71c0a6b49789e55da42f6146e5/package/main/src/UA/extractDeviceFromUserAgent.ts#L15)
+Defined in: [UA/extractDeviceFromUserAgent.ts:15](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/UA/extractDeviceFromUserAgent.ts#L15)
 
 Extracts device type information from a User-Agent string
 

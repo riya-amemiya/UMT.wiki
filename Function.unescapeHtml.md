@@ -4,7 +4,7 @@
 
 > **unescapeHtml**(`string_`): `string`
 
-Defined in: [String/unescapeHtml.ts:52](https://github.com/riya-amemiya/UMT/blob/4a98ccdef4484c71c0a6b49789e55da42f6146e5/package/main/src/String/unescapeHtml.ts#L52)
+Defined in: [String/unescapeHtml.ts:52](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/String/unescapeHtml.ts#L52)
 
 Unescapes HTML entities in a string
 

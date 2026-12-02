@@ -4,7 +4,7 @@
 
 > **cmykToRgba**(`c`, `m`, `y`, `k`, `a?`): `object`
 
-Defined in: [Color/cmykToRgba.ts:17](https://github.com/riya-amemiya/UMT/blob/4a98ccdef4484c71c0a6b49789e55da42f6146e5/package/main/src/Color/cmykToRgba.ts#L17)
+Defined in: [Color/cmykToRgba.ts:17](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/Color/cmykToRgba.ts#L17)
 
 Convert CMYK color values to RGBA color space
 

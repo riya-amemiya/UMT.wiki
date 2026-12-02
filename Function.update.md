@@ -4,7 +4,7 @@
 
 > **update**\<`T`\>(`object`, `path`, `updater`): `T`
 
-Defined in: [Object/update.ts:29](https://github.com/riya-amemiya/UMT/blob/4a98ccdef4484c71c0a6b49789e55da42f6146e5/package/main/src/Object/update.ts#L29)
+Defined in: [Object/update.ts:29](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/Object/update.ts#L29)
 
 Sets a value at a deeply nested path from its current value, mutating the
 object. Reads the current value like `get` and writes the result like `set`.

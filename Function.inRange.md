@@ -4,7 +4,7 @@
 
 > **inRange**(`value`, `start`, `end?`): `boolean`
 
-Defined in: [Math/inRange.ts:19](https://github.com/riya-amemiya/UMT/blob/4a98ccdef4484c71c0a6b49789e55da42f6146e5/package/main/src/Math/inRange.ts#L19)
+Defined in: [Math/inRange.ts:19](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/Math/inRange.ts#L19)
 
 Checks if a number is within a given range.
 If only two arguments are provided, the range is [0, start).

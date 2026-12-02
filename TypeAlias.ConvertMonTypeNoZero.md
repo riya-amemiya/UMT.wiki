@@ -4,7 +4,7 @@
 
 > **ConvertMonTypeNoZero**\<`T`\> = `T` *extends* `` `${0}${infer U}` `` ? `U` : `T`
 
-Defined in: [types/date/convertMonTypeNoZero.ts:1](https://github.com/riya-amemiya/UMT/blob/4a98ccdef4484c71c0a6b49789e55da42f6146e5/package/main/src/types/date/convertMonTypeNoZero.ts#L1)
+Defined in: [types/date/convertMonTypeNoZero.ts:1](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/types/date/convertMonTypeNoZero.ts#L1)
 
 ## Type Parameters
 

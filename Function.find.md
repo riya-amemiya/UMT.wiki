@@ -4,7 +4,7 @@
 
 > **find**\<`T`\>(`predicate`): (`array`) => `T` \| `undefined`
 
-Defined in: [Pipe/find.ts:10](https://github.com/riya-amemiya/UMT/blob/4a98ccdef4484c71c0a6b49789e55da42f6146e5/package/main/src/Pipe/find.ts#L10)
+Defined in: [Pipe/find.ts:10](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/Pipe/find.ts#L10)
 
 Creates a pipe operator that returns the first array element matching a predicate
 
