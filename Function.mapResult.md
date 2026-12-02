@@ -4,7 +4,7 @@
 
 > **mapResult**\<`V`, `E`, `U`\>(`result`, `function_`): [`Result`](../wiki/TypeAlias.Result)\<`U`, `E`\>
 
-Defined in: [Error/mapResult.ts:22](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/Error/mapResult.ts#L22)
+Defined in: [Error/mapResult.ts:22](https://github.com/riya-amemiya/UMT/blob/8041f41a19cccb2f138fc5f81a61693b69979181/package/main/src/Error/mapResult.ts#L22)
 
 Transforms the value inside a successful Result using the provided
 mapping function. If the Result is an error, it is returned unchanged.

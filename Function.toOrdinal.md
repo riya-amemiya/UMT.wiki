@@ -4,7 +4,7 @@
 
 > **toOrdinal**(`value`): `string`
 
-Defined in: [Number/toOrdinal.ts:20](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/Number/toOrdinal.ts#L20)
+Defined in: [Number/toOrdinal.ts:20](https://github.com/riya-amemiya/UMT/blob/8041f41a19cccb2f138fc5f81a61693b69979181/package/main/src/Number/toOrdinal.ts#L20)
 
 Converts a number to its English ordinal string representation.
 

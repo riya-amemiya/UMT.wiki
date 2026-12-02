@@ -4,7 +4,7 @@
 
 > **max**(...`number_`): `number`
 
-Defined in: [Math/max.ts:7](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/Math/max.ts#L7)
+Defined in: [Math/max.ts:7](https://github.com/riya-amemiya/UMT/blob/8041f41a19cccb2f138fc5f81a61693b69979181/package/main/src/Math/max.ts#L7)
 
 Returns the maximum value from the input numbers
 

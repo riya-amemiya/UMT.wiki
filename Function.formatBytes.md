@@ -4,7 +4,7 @@
 
 > **formatBytes**(`bytes`, `decimals?`): `string`
 
-Defined in: [Number/formatBytes.ts:24](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/Number/formatBytes.ts#L24)
+Defined in: [Number/formatBytes.ts:24](https://github.com/riya-amemiya/UMT/blob/8041f41a19cccb2f138fc5f81a61693b69979181/package/main/src/Number/formatBytes.ts#L24)
 
 Formats a byte count as a human-readable string using base 1024.
 The unit is the largest of B, KB, MB, GB, TB and PB that does not exceed the

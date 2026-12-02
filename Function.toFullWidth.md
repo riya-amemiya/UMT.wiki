@@ -4,7 +4,7 @@
 
 > **toFullWidth**(`string_`): `string`
 
-Defined in: [String/toFullWidth.ts:20](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/String/toFullWidth.ts#L20)
+Defined in: [String/toFullWidth.ts:20](https://github.com/riya-amemiya/UMT/blob/8041f41a19cccb2f138fc5f81a61693b69979181/package/main/src/String/toFullWidth.ts#L20)
 
 Convert half-width alphanumeric characters to full-width characters.
 Inverse of `toHalfWidth`; only digits, uppercase and lowercase ASCII

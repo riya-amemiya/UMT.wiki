@@ -4,7 +4,7 @@
 
 > **isArray**\<`T`\>(`array`): `array is T[]`
 
-Defined in: [Validate/isArray.ts:8](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/Validate/isArray.ts#L8)
+Defined in: [Validate/isArray.ts:8](https://github.com/riya-amemiya/UMT/blob/8041f41a19cccb2f138fc5f81a61693b69979181/package/main/src/Validate/isArray.ts#L8)
 
 Determines if the value is an array
 

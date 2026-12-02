@@ -4,4 +4,4 @@
 
 > **DoubleDigit** = `` `${DoubleDigitInt}` ``
 
-Defined in: [types/int/doubleDigit.ts:3](https://github.com/riya-amemiya/UMT/blob/5a13243fb1713e28b3a9965733eedb272e2d5a5e/package/main/src/types/int/doubleDigit.ts#L3)
+Defined in: [types/int/doubleDigit.ts:3](https://github.com/riya-amemiya/UMT/blob/8041f41a19cccb2f138fc5f81a61693b69979181/package/main/src/types/int/doubleDigit.ts#L3)
