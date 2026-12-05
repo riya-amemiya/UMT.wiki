@@ -4,7 +4,7 @@
 
 > `const` **HttpSuccessStatus**: `object`
 
-Defined in: [Consts/httpStatus/httpSuccessStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/8041f41a19cccb2f138fc5f81a61693b69979181/package/main/src/Consts/httpStatus/httpSuccessStatus.ts#L7)
+Defined in: [Consts/httpStatus/httpSuccessStatus.ts:7](https://github.com/riya-amemiya/UMT/blob/473422d59edfc52d652802a77db91637586873fe/package/main/src/Consts/httpStatus/httpSuccessStatus.ts#L7)
 
 HTTP 2xx Success Status Codes
 Indicates that the client's request was successfully received, understood, and accepted

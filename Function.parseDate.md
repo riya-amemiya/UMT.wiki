@@ -4,7 +4,7 @@
 
 > **parseDate**(`string`, `formatString`): `Date`
 
-Defined in: [Date/parseDate.ts:166](https://github.com/riya-amemiya/UMT/blob/8041f41a19cccb2f138fc5f81a61693b69979181/package/main/src/Date/parseDate.ts#L166)
+Defined in: [Date/parseDate.ts:166](https://github.com/riya-amemiya/UMT/blob/473422d59edfc52d652802a77db91637586873fe/package/main/src/Date/parseDate.ts#L166)
 
 Parses a string into a Date according to a format pattern.
 Uses the same tokens as `format`: YYYY, YY, MM, M, DD, D, d, HH, H, hh, h,

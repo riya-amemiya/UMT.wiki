@@ -4,7 +4,7 @@
 
 > **weekOfYear**(`date`): `number`
 
-Defined in: [Date/weekOfYear.ts:13](https://github.com/riya-amemiya/UMT/blob/8041f41a19cccb2f138fc5f81a61693b69979181/package/main/src/Date/weekOfYear.ts#L13)
+Defined in: [Date/weekOfYear.ts:13](https://github.com/riya-amemiya/UMT/blob/473422d59edfc52d652802a77db91637586873fe/package/main/src/Date/weekOfYear.ts#L13)
 
 Returns the Sunday-start week number of the date's local year.
 Week 1 is the Sunday-start week that contains January 1.

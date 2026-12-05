@@ -4,7 +4,7 @@
 
 > **OmitDeep**\<`T`, `K`\> = `K` *extends* readonly \[infer Head, `...(infer Tail extends readonly PropertyKey[])`\] ? `OmitDeep`\<`Head` *extends* `string` ? `OmitDeepPath`\<`T`, `Head`\> : `Omit`\<`T`, `Head`\>, `Tail`\> : `T`
 
-Defined in: [types/object/omitDeep.ts:23](https://github.com/riya-amemiya/UMT/blob/8041f41a19cccb2f138fc5f81a61693b69979181/package/main/src/types/object/omitDeep.ts#L23)
+Defined in: [types/object/omitDeep.ts:23](https://github.com/riya-amemiya/UMT/blob/473422d59edfc52d652802a77db91637586873fe/package/main/src/types/object/omitDeep.ts#L23)
 
 Removes multiple dot-notation paths from an object type, applying each path
 in order.
