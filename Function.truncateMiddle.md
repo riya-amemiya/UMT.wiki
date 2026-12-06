@@ -4,7 +4,7 @@
 
 > **truncateMiddle**(`string_`, `length`, `separator?`): `string`
 
-Defined in: [String/truncateMiddle.ts:15](https://github.com/riya-amemiya/UMT/blob/473422d59edfc52d652802a77db91637586873fe/package/main/src/String/truncateMiddle.ts#L15)
+Defined in: [String/truncateMiddle.ts:15](https://github.com/riya-amemiya/UMT/blob/9099e73f1cbc5814e4c796613bb343c5380fddc2/package/main/src/String/truncateMiddle.ts#L15)
 
 Truncate a string in the middle, keeping its head and tail.
 The result length (in UTF-16 code units, like truncate) is at most length.

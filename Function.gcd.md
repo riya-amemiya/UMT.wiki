@@ -4,7 +4,7 @@
 
 > **gcd**(`x`, `y`, ...`z`): `number`
 
-Defined in: [Math/gcd.ts:11](https://github.com/riya-amemiya/UMT/blob/473422d59edfc52d652802a77db91637586873fe/package/main/src/Math/gcd.ts#L11)
+Defined in: [Math/gcd.ts:11](https://github.com/riya-amemiya/UMT/blob/9099e73f1cbc5814e4c796613bb343c5380fddc2/package/main/src/Math/gcd.ts#L11)
 
 Greatest Common Divisor (GCD)
 

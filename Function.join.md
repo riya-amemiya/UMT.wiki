@@ -4,7 +4,7 @@
 
 > **join**(`separator?`): (`array`) => `string`
 
-Defined in: [Pipe/join.ts:10](https://github.com/riya-amemiya/UMT/blob/473422d59edfc52d652802a77db91637586873fe/package/main/src/Pipe/join.ts#L10)
+Defined in: [Pipe/join.ts:10](https://github.com/riya-amemiya/UMT/blob/9099e73f1cbc5814e4c796613bb343c5380fddc2/package/main/src/Pipe/join.ts#L10)
 
 Creates a pipe operator that joins array elements into a string
 

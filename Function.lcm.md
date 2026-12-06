@@ -4,7 +4,7 @@
 
 > **lcm**(`x`, `y`, ...`z`): `number`
 
-Defined in: [Math/lcm.ts:23](https://github.com/riya-amemiya/UMT/blob/473422d59edfc52d652802a77db91637586873fe/package/main/src/Math/lcm.ts#L23)
+Defined in: [Math/lcm.ts:23](https://github.com/riya-amemiya/UMT/blob/9099e73f1cbc5814e4c796613bb343c5380fddc2/package/main/src/Math/lcm.ts#L23)
 
 Least Common Multiple (LCM)
 
