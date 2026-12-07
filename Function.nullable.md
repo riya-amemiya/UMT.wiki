@@ -4,7 +4,7 @@
 
 > **nullable**\<`T`, `R`\>(`validator`): ((`value`) => [`NullReturn`](../wiki/Interface.NullReturn) \| `R`) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`T` \| `null`, `T` \| `null`\>
 
-Defined in: [Validate/object/nullable.ts:19](https://github.com/riya-amemiya/UMT/blob/67f4408b8ee095bb98f79c1c44db73b1c823c196/package/main/src/Validate/object/nullable.ts#L19)
+Defined in: [Validate/object/nullable.ts:19](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Validate/object/nullable.ts#L19)
 
 Wraps a validator to accept null values
 

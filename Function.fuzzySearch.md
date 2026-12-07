@@ -4,7 +4,7 @@
 
 > **fuzzySearch**(`query`, `items`, `threshold?`): `object`[]
 
-Defined in: [String/fuzzySearch.ts:13](https://github.com/riya-amemiya/UMT/blob/67f4408b8ee095bb98f79c1c44db73b1c823c196/package/main/src/String/fuzzySearch.ts#L13)
+Defined in: [String/fuzzySearch.ts:13](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/String/fuzzySearch.ts#L13)
 
 Perform fuzzy string matching on an array of strings
 

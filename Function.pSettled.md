@@ -4,7 +4,7 @@
 
 > **pSettled**\<`T`\>(`tasks`, `limit?`): `Promise`\<[`SettledResult`](../wiki/TypeAlias.SettledResult)\<`T`\>[]\>
 
-Defined in: [Async/pSettled.ts:16](https://github.com/riya-amemiya/UMT/blob/67f4408b8ee095bb98f79c1c44db73b1c823c196/package/main/src/Async/pSettled.ts#L16)
+Defined in: [Async/pSettled.ts:16](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Async/pSettled.ts#L16)
 
 Awaits all promises and returns their settled results, with an optional
 concurrency limit applied during execution.

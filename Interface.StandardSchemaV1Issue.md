@@ -2,7 +2,7 @@
 
 # Interface: StandardSchemaV1Issue
 
-Defined in: [Validate/standardSchema.ts:73](https://github.com/riya-amemiya/UMT/blob/67f4408b8ee095bb98f79c1c44db73b1c823c196/package/main/src/Validate/standardSchema.ts#L73)
+Defined in: [Validate/standardSchema.ts:73](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Validate/standardSchema.ts#L73)
 
 The issue interface returned on failure.
 
@@ -12,7 +12,7 @@ The issue interface returned on failure.
 
 > `readonly` **message**: `string`
 
-Defined in: [Validate/standardSchema.ts:74](https://github.com/riya-amemiya/UMT/blob/67f4408b8ee095bb98f79c1c44db73b1c823c196/package/main/src/Validate/standardSchema.ts#L74)
+Defined in: [Validate/standardSchema.ts:74](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Validate/standardSchema.ts#L74)
 
 ***
 
@@ -20,4 +20,4 @@ Defined in: [Validate/standardSchema.ts:74](https://github.com/riya-amemiya/UMT/
 
 > `readonly` `optional` **path?**: readonly (`PropertyKey` \| [`StandardSchemaV1PathSegment`](../wiki/Interface.StandardSchemaV1PathSegment))[]
 
-Defined in: [Validate/standardSchema.ts:75](https://github.com/riya-amemiya/UMT/blob/67f4408b8ee095bb98f79c1c44db73b1c823c196/package/main/src/Validate/standardSchema.ts#L75)
+Defined in: [Validate/standardSchema.ts:75](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Validate/standardSchema.ts#L75)

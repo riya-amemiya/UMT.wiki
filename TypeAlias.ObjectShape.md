@@ -4,6 +4,6 @@
 
 > **ObjectShape** = `Record`\<`string`, (`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`unknown`\>\>
 
-Defined in: [Validate/object/core.ts:23](https://github.com/riya-amemiya/UMT/blob/67f4408b8ee095bb98f79c1c44db73b1c823c196/package/main/src/Validate/object/core.ts#L23)
+Defined in: [Validate/object/core.ts:23](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Validate/object/core.ts#L23)
 
 Shape map describing per-property validators consumed by `object()`
