@@ -4,4 +4,4 @@
 
 > **UpToTwoHundredEighty** = `270` \| `271` \| `272` \| `273` \| `274` \| `275` \| `276` \| `277` \| `278` \| `279` \| `280` \| `281`
 
-Defined in: [types/int/upToTwoHundredEighty.ts:1](https://github.com/riya-amemiya/UMT/blob/9099e73f1cbc5814e4c796613bb343c5380fddc2/package/main/src/types/int/upToTwoHundredEighty.ts#L1)
+Defined in: [types/int/upToTwoHundredEighty.ts:1](https://github.com/riya-amemiya/UMT/blob/67f4408b8ee095bb98f79c1c44db73b1c823c196/package/main/src/types/int/upToTwoHundredEighty.ts#L1)

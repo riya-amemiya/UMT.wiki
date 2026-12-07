@@ -4,4 +4,4 @@
 
 > **UpToHundredTen** = `100` \| `101` \| `102` \| `103` \| `104` \| `105` \| `106` \| `107` \| `108` \| `109` \| `110`
 
-Defined in: [types/int/upToHundredTen.ts:1](https://github.com/riya-amemiya/UMT/blob/9099e73f1cbc5814e4c796613bb343c5380fddc2/package/main/src/types/int/upToHundredTen.ts#L1)
+Defined in: [types/int/upToHundredTen.ts:1](https://github.com/riya-amemiya/UMT/blob/67f4408b8ee095bb98f79c1c44db73b1c823c196/package/main/src/types/int/upToHundredTen.ts#L1)
