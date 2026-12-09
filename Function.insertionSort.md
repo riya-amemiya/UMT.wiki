@@ -4,7 +4,7 @@
 
 > **insertionSort**\<`T`\>(`array`, `compareFunction?`, `start?`, `end?`): `T`[]
 
-Defined in: [Array/insertionSort.ts:27](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/Array/insertionSort.ts#L27)
+Defined in: [Array/insertionSort.ts:27](https://github.com/riya-amemiya/UMT/blob/73fecef22d2d2625026cc19f857764610ffc138a/package/main/src/Array/insertionSort.ts#L27)
 
 Sort an array using insertion sort algorithm
 

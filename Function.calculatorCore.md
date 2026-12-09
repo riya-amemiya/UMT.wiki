@@ -4,7 +4,7 @@
 
 > **calculatorCore**\<`T`\>(`expression`, `currencyExchange?`): `string`
 
-Defined in: [Math/calculator/core.ts:10](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/Math/calculator/core.ts#L10)
+Defined in: [Math/calculator/core.ts:10](https://github.com/riya-amemiya/UMT/blob/73fecef22d2d2625026cc19f857764610ffc138a/package/main/src/Math/calculator/core.ts#L10)
 
 ## Type Parameters
 

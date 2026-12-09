@@ -4,7 +4,7 @@
 
 > **random**(`max`, `min?`): `number`
 
-Defined in: [Math/random.ts:9](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/Math/random.ts#L9)
+Defined in: [Math/random.ts:9](https://github.com/riya-amemiya/UMT/blob/73fecef22d2d2625026cc19f857764610ffc138a/package/main/src/Math/random.ts#L9)
 
 Generates a random integer between min and max (inclusive)
 

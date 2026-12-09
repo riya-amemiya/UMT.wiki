@@ -4,7 +4,7 @@
 
 > **BinaryToHex**\<`X`\> = [`BinaryToHexParser`](../wiki/TypeAlias.BinaryToHexParser)\<`X`\>
 
-Defined in: [types/logic/binaryToHex.ts:20](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/types/logic/binaryToHex.ts#L20)
+Defined in: [types/logic/binaryToHex.ts:20](https://github.com/riya-amemiya/UMT/blob/73fecef22d2d2625026cc19f857764610ffc138a/package/main/src/types/logic/binaryToHex.ts#L20)
 
 ## Type Parameters
 
