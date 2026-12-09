@@ -4,7 +4,7 @@
 
 > **sum**(`x`): `number`
 
-Defined in: [Array/sum.ts:9](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Array/sum.ts#L9)
+Defined in: [Array/sum.ts:9](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/Array/sum.ts#L9)
 
 Returns the sum of an array of numbers
 

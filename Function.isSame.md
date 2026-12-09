@@ -4,7 +4,7 @@
 
 > **isSame**(`left`, `right`, `unit?`): `boolean`
 
-Defined in: [Date/isSame.ts:18](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Date/isSame.ts#L18)
+Defined in: [Date/isSame.ts:18](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/Date/isSame.ts#L18)
 
 Returns true when two dates are the same at the given unit granularity.
 Without a unit, compares exact timestamps (millisecond precision).

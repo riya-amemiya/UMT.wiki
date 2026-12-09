@@ -2,7 +2,7 @@
 
 # Interface: Deferred\<T\>
 
-Defined in: [Async/defer.ts:4](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Async/defer.ts#L4)
+Defined in: [Async/defer.ts:4](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/Async/defer.ts#L4)
 
 A deferred promise with externally accessible resolve and reject
 
@@ -18,7 +18,7 @@ A deferred promise with externally accessible resolve and reject
 
 > **promise**: `Promise`\<`T`\>
 
-Defined in: [Async/defer.ts:5](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Async/defer.ts#L5)
+Defined in: [Async/defer.ts:5](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/Async/defer.ts#L5)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [Async/defer.ts:5](https://github.com/riya-amemiya/UMT/blob/0eac3d1b
 
 > **reject**: (`reason?`) => `void`
 
-Defined in: [Async/defer.ts:7](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Async/defer.ts#L7)
+Defined in: [Async/defer.ts:7](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/Async/defer.ts#L7)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [Async/defer.ts:7](https://github.com/riya-amemiya/UMT/blob/0eac3d1b
 
 > **resolve**: (`value`) => `void`
 
-Defined in: [Async/defer.ts:6](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Async/defer.ts#L6)
+Defined in: [Async/defer.ts:6](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/Async/defer.ts#L6)
 
 #### Parameters
 

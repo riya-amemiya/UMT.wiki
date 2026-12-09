@@ -4,7 +4,7 @@
 
 > **getIpClass**(`ip`): `string`
 
-Defined in: [IP/getIpClass.ts:6](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/IP/getIpClass.ts#L6)
+Defined in: [IP/getIpClass.ts:6](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/IP/getIpClass.ts#L6)
 
 Gets the IP address class (A, B, C, D, or E)
 

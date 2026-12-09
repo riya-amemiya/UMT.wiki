@@ -4,7 +4,7 @@
 
 > **transform**\<`T`, `U`\>(`function_`): (`input`) => `T` *extends* readonly `unknown`[] ? `U`[] : `U`
 
-Defined in: [Pipe/transform.ts:10](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/Pipe/transform.ts#L10)
+Defined in: [Pipe/transform.ts:10](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/Pipe/transform.ts#L10)
 
 Creates a pipe operator that applies a function to each element of an array,
 or to the value itself when the input is not an array

@@ -4,4 +4,4 @@
 
 > **UpToNineHundredFifty** = `940` \| `941` \| `942` \| `943` \| `944` \| `945` \| `946` \| `947` \| `948` \| `949` \| `950`
 
-Defined in: [types/int/upToNineHundredFifty.ts:1](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/types/int/upToNineHundredFifty.ts#L1)
+Defined in: [types/int/upToNineHundredFifty.ts:1](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/types/int/upToNineHundredFifty.ts#L1)

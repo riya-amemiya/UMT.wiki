@@ -2,7 +2,7 @@
 
 # Class: Deque\<T\>
 
-Defined in: [DataStructure/deque.ts:40](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/DataStructure/deque.ts#L40)
+Defined in: [DataStructure/deque.ts:40](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/DataStructure/deque.ts#L40)
 
 A double-ended queue backed by a growable circular buffer.
 Elements can be added and removed at both ends.
@@ -65,7 +65,7 @@ The type of elements stored in the deque
 
 > **get** **isEmpty**(): `boolean`
 
-Defined in: [DataStructure/deque.ts:84](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/DataStructure/deque.ts#L84)
+Defined in: [DataStructure/deque.ts:84](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/DataStructure/deque.ts#L84)
 
 Checks if the deque is empty.
 
@@ -92,7 +92,7 @@ True if the deque is empty, false otherwise
 
 > **get** **size**(): `number`
 
-Defined in: [DataStructure/deque.ts:69](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/DataStructure/deque.ts#L69)
+Defined in: [DataStructure/deque.ts:69](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/DataStructure/deque.ts#L69)
 
 Returns the number of elements in the deque.
 
@@ -116,7 +116,7 @@ The number of elements in the deque
 
 > **\[iterator\]**(): `IterableIterator`\<`T`\>
 
-Defined in: [DataStructure/deque.ts:236](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/DataStructure/deque.ts#L236)
+Defined in: [DataStructure/deque.ts:236](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/DataStructure/deque.ts#L236)
 
 Iterates over the elements from front to back.
 
@@ -141,7 +141,7 @@ console.log([...deque]); // [1, 2]
 
 > **clear**(): `void`
 
-Defined in: [DataStructure/deque.ts:219](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/DataStructure/deque.ts#L219)
+Defined in: [DataStructure/deque.ts:219](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/DataStructure/deque.ts#L219)
 
 Removes all elements from the deque.
 
@@ -164,7 +164,7 @@ console.log(deque.size); // 0
 
 > **peekBack**(): `T` \| `undefined`
 
-Defined in: [DataStructure/deque.ts:203](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/DataStructure/deque.ts#L203)
+Defined in: [DataStructure/deque.ts:203](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/DataStructure/deque.ts#L203)
 
 Returns the back element without removing it.
 
@@ -190,7 +190,7 @@ console.log(deque.size); // 2
 
 > **peekFront**(): `T` \| `undefined`
 
-Defined in: [DataStructure/deque.ts:187](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/DataStructure/deque.ts#L187)
+Defined in: [DataStructure/deque.ts:187](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/DataStructure/deque.ts#L187)
 
 Returns the front element without removing it.
 
@@ -216,7 +216,7 @@ console.log(deque.size); // 2
 
 > **popBack**(): `T` \| `undefined`
 
-Defined in: [DataStructure/deque.ts:164](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/DataStructure/deque.ts#L164)
+Defined in: [DataStructure/deque.ts:164](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/DataStructure/deque.ts#L164)
 
 Removes and returns the back element.
 
@@ -243,7 +243,7 @@ console.log(deque.popBack()); // undefined
 
 > **popFront**(): `T` \| `undefined`
 
-Defined in: [DataStructure/deque.ts:140](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/DataStructure/deque.ts#L140)
+Defined in: [DataStructure/deque.ts:140](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/DataStructure/deque.ts#L140)
 
 Removes and returns the front element.
 
@@ -270,7 +270,7 @@ console.log(deque.popFront()); // undefined
 
 > **pushBack**(`value`): `void`
 
-Defined in: [DataStructure/deque.ts:119](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/DataStructure/deque.ts#L119)
+Defined in: [DataStructure/deque.ts:119](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/DataStructure/deque.ts#L119)
 
 Adds an element to the back of the deque.
 
@@ -301,7 +301,7 @@ console.log(deque.peekBack()); // 2
 
 > **pushFront**(`value`): `void`
 
-Defined in: [DataStructure/deque.ts:99](https://github.com/riya-amemiya/UMT/blob/0eac3d1b40a96b7894a5cf294645cfc734c8a2e8/package/main/src/DataStructure/deque.ts#L99)
+Defined in: [DataStructure/deque.ts:99](https://github.com/riya-amemiya/UMT/blob/1c4ef6bc3b51337cb5e090e135ddbca31e7ce8ee/package/main/src/DataStructure/deque.ts#L99)
 
 Adds an element to the front of the deque.
 
