@@ -4,7 +4,7 @@
 
 > **toPercentage**(`value`, `total`, `decimals?`): `number`
 
-Defined in: [Number/toPercentage.ts:20](https://github.com/riya-amemiya/UMT/blob/73fecef22d2d2625026cc19f857764610ffc138a/package/main/src/Number/toPercentage.ts#L20)
+Defined in: [Number/toPercentage.ts:20](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Number/toPercentage.ts#L20)
 
 Calculates the percentage of a value relative to a total.
 

@@ -4,7 +4,7 @@
 
 > **Multiply**\<`A`, `B`\> = [`MultiHelper`](../wiki/TypeAlias.MultiHelper)\<`A`, `B`\>
 
-Defined in: [types/math/multiply.ts:5](https://github.com/riya-amemiya/UMT/blob/73fecef22d2d2625026cc19f857764610ffc138a/package/main/src/types/math/multiply.ts#L5)
+Defined in: [types/math/multiply.ts:5](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/types/math/multiply.ts#L5)
 
 ## Type Parameters
 

@@ -4,7 +4,7 @@
 
 > **url**(`message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
 
-Defined in: [Validate/string/url.ts:14](https://github.com/riya-amemiya/UMT/blob/73fecef22d2d2625026cc19f857764610ffc138a/package/main/src/Validate/string/url.ts#L14)
+Defined in: [Validate/string/url.ts:14](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Validate/string/url.ts#L14)
 
 Creates a validator for checking if a string is an absolute URL (RFC 3986 scheme followed by a colon)
 

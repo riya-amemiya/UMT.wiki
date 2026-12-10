@@ -4,7 +4,7 @@
 
 > **isPrime**(`n`): `boolean`
 
-Defined in: [Math/isPrime.ts:10](https://github.com/riya-amemiya/UMT/blob/73fecef22d2d2625026cc19f857764610ffc138a/package/main/src/Math/isPrime.ts#L10)
+Defined in: [Math/isPrime.ts:10](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Math/isPrime.ts#L10)
 
 Determines whether a number is prime using 6k +/- 1 trial division
 
