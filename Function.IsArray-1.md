@@ -4,7 +4,7 @@
 
 > **IsArray**(`target`, `propertyKey`): `void`
 
-Defined in: [Decorator/IsArray.ts:18](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Decorator/IsArray.ts#L18)
+Defined in: [Decorator/IsArray.ts:18](https://github.com/riya-amemiya/UMT/blob/bbc06fb73080101b3035f21666a90fb1c67561a2/package/main/src/Decorator/IsArray.ts#L18)
 
 Property decorator that requires the decorated field to hold an array.
 The rule is consumed by [validateInstance](../wiki/Function.validateInstance) and [Validatable](../wiki/Function.Validatable).

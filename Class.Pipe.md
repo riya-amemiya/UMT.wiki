@@ -2,7 +2,7 @@
 
 # Class: Pipe\<T\>
 
-Defined in: [Tool/pipe.ts:8](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Tool/pipe.ts#L8)
+Defined in: [Tool/pipe.ts:8](https://github.com/riya-amemiya/UMT/blob/bbc06fb73080101b3035f21666a90fb1c67561a2/package/main/src/Tool/pipe.ts#L8)
 
 A class to handle pipeline processing
 Allows chaining transformations in a fluent interface
@@ -21,7 +21,7 @@ Type of the current value
 
 > **new Pipe**\<`T`\>(`value`): `Pipe`\<`T`\>
 
-Defined in: [Tool/pipe.ts:12](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Tool/pipe.ts#L12)
+Defined in: [Tool/pipe.ts:12](https://github.com/riya-amemiya/UMT/blob/bbc06fb73080101b3035f21666a90fb1c67561a2/package/main/src/Tool/pipe.ts#L12)
 
 #### Parameters
 
@@ -41,7 +41,7 @@ Current value in the pipe
 
 > **end**(): `T`
 
-Defined in: [Tool/pipe.ts:99](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Tool/pipe.ts#L99)
+Defined in: [Tool/pipe.ts:99](https://github.com/riya-amemiya/UMT/blob/bbc06fb73080101b3035f21666a90fb1c67561a2/package/main/src/Tool/pipe.ts#L99)
 
 Terminates the pipeline and returns the final value
 
@@ -57,7 +57,7 @@ Final result of the pipeline processing
 
 > **filterResult**\<`U`, `E`\>(`predicate`): `Pipe`\<[`Result`](../wiki/TypeAlias.Result)\<`U`, `E`\>\>
 
-Defined in: [Tool/pipe.ts:82](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Tool/pipe.ts#L82)
+Defined in: [Tool/pipe.ts:82](https://github.com/riya-amemiya/UMT/blob/bbc06fb73080101b3035f21666a90fb1c67561a2/package/main/src/Tool/pipe.ts#L82)
 
 Filters the value based on a predicate function
 Returns a Result type containing either the filtered value or an error
@@ -92,7 +92,7 @@ New Pipe instance with Result containing filtered value or error
 
 > **filterStrict**\<`U`\>(`predicate`): `Pipe`\<`U`\>
 
-Defined in: [Tool/pipe.ts:55](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Tool/pipe.ts#L55)
+Defined in: [Tool/pipe.ts:55](https://github.com/riya-amemiya/UMT/blob/bbc06fb73080101b3035f21666a90fb1c67561a2/package/main/src/Tool/pipe.ts#L55)
 
 Strictly filters the value based on a predicate function
 Throws an error if the predicate returns false
@@ -127,7 +127,7 @@ Error if the predicate returns false
 
 > **filterWithDefault**\<`U`\>(`predicate`, `defaultValue`): `Pipe`\<`U`\>
 
-Defined in: [Tool/pipe.ts:69](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Tool/pipe.ts#L69)
+Defined in: [Tool/pipe.ts:69](https://github.com/riya-amemiya/UMT/blob/bbc06fb73080101b3035f21666a90fb1c67561a2/package/main/src/Tool/pipe.ts#L69)
 
 Filters the value based on a predicate function
 Returns a default value if the predicate returns false
@@ -164,7 +164,7 @@ New Pipe instance with filtered value or default value
 
 > **map**\<`U`\>(`function_`): `Pipe`\<`U`\>
 
-Defined in: [Tool/pipe.ts:19](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Tool/pipe.ts#L19)
+Defined in: [Tool/pipe.ts:19](https://github.com/riya-amemiya/UMT/blob/bbc06fb73080101b3035f21666a90fb1c67561a2/package/main/src/Tool/pipe.ts#L19)
 
 Applies a transformation function and returns a new Pipe instance
 
@@ -192,7 +192,7 @@ New Pipe instance with transformed value
 
 > **tap**(`function_`): `Pipe`\<`T`\>
 
-Defined in: [Tool/pipe.ts:43](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Tool/pipe.ts#L43)
+Defined in: [Tool/pipe.ts:43](https://github.com/riya-amemiya/UMT/blob/bbc06fb73080101b3035f21666a90fb1c67561a2/package/main/src/Tool/pipe.ts#L43)
 
 Executes a side effect without changing the value
 
@@ -214,7 +214,7 @@ Same Pipe instance
 
 > **when**\<`U`\>(`predicate`, `function_`): `Pipe`\<`T` \| `U`\>
 
-Defined in: [Tool/pipe.ts:29](https://github.com/riya-amemiya/UMT/blob/8e2be4c7d047042084cfd2d2032116dc859136e7/package/main/src/Tool/pipe.ts#L29)
+Defined in: [Tool/pipe.ts:29](https://github.com/riya-amemiya/UMT/blob/bbc06fb73080101b3035f21666a90fb1c67561a2/package/main/src/Tool/pipe.ts#L29)
 
 Applies a transformation function only if the condition is met
 
