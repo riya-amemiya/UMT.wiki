@@ -2,7 +2,7 @@
 
 # Interface: ErrorType\<E\>
 
-Defined in: [Error/safeExecute.ts:14](https://github.com/riya-amemiya/UMT/blob/30023751c7538379d09bfc14f161490c7213abe8/package/main/src/Error/safeExecute.ts#L14)
+Defined in: [Error/safeExecute.ts:14](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Error/safeExecute.ts#L14)
 
 Represents an error result containing an error object
 
@@ -20,7 +20,7 @@ The type of the error
 
 > **error**: `E`
 
-Defined in: [Error/safeExecute.ts:16](https://github.com/riya-amemiya/UMT/blob/30023751c7538379d09bfc14f161490c7213abe8/package/main/src/Error/safeExecute.ts#L16)
+Defined in: [Error/safeExecute.ts:16](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Error/safeExecute.ts#L16)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [Error/safeExecute.ts:16](https://github.com/riya-amemiya/UMT/blob/3
 
 > **type**: `"error"`
 
-Defined in: [Error/safeExecute.ts:15](https://github.com/riya-amemiya/UMT/blob/30023751c7538379d09bfc14f161490c7213abe8/package/main/src/Error/safeExecute.ts#L15)
+Defined in: [Error/safeExecute.ts:15](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Error/safeExecute.ts#L15)
