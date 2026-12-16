@@ -4,7 +4,7 @@
 
 > **zipToMap**\<`K`, `V`\>(`keys`, `values`): `Map`\<`K`, `V`\>
 
-Defined in: [Map/zipToMap.ts:12](https://github.com/riya-amemiya/UMT/blob/bbc06fb73080101b3035f21666a90fb1c67561a2/package/main/src/Map/zipToMap.ts#L12)
+Defined in: [Map/zipToMap.ts:12](https://github.com/riya-amemiya/UMT/blob/30023751c7538379d09bfc14f161490c7213abe8/package/main/src/Map/zipToMap.ts#L12)
 
 Creates a Map from two arrays, using the first as keys and the second as values.
 Pairs are formed at corresponding positions; iteration stops at the shorter
