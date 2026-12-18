@@ -2,7 +2,7 @@
 
 # Interface: ThrottledFunction()\<T\>
 
-Defined in: [Function/throttle.ts:4](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Function/throttle.ts#L4)
+Defined in: [Function/throttle.ts:4](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/Function/throttle.ts#L4)
 
 A throttled function with cancel, flush and pending methods.
 
@@ -14,7 +14,7 @@ A throttled function with cancel, flush and pending methods.
 
 > **ThrottledFunction**(...`arguments_`): `void`
 
-Defined in: [Function/throttle.ts:7](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Function/throttle.ts#L7)
+Defined in: [Function/throttle.ts:7](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/Function/throttle.ts#L7)
 
 A throttled function with cancel, flush and pending methods.
 
@@ -34,7 +34,7 @@ A throttled function with cancel, flush and pending methods.
 
 > **cancel**: () => `void`
 
-Defined in: [Function/throttle.ts:11](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Function/throttle.ts#L11)
+Defined in: [Function/throttle.ts:11](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/Function/throttle.ts#L11)
 
 Cancels any pending throttled invocation.
 
@@ -48,7 +48,7 @@ Cancels any pending throttled invocation.
 
 > **flush**: () => `void`
 
-Defined in: [Function/throttle.ts:16](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Function/throttle.ts#L16)
+Defined in: [Function/throttle.ts:16](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/Function/throttle.ts#L16)
 
 Immediately runs the pending trailing invocation, if any, and clears the
 timer. Does nothing when no trailing invocation is pending.
@@ -63,7 +63,7 @@ timer. Does nothing when no trailing invocation is pending.
 
 > **pending**: () => `boolean`
 
-Defined in: [Function/throttle.ts:20](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Function/throttle.ts#L20)
+Defined in: [Function/throttle.ts:20](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/Function/throttle.ts#L20)
 
 Returns whether a trailing throttled invocation is currently pending.
 

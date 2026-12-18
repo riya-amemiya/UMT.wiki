@@ -4,7 +4,7 @@
 
 > **sentenceCase**(`string_`): `string`
 
-Defined in: [String/sentenceCase.ts:15](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/String/sentenceCase.ts#L15)
+Defined in: [String/sentenceCase.ts:15](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/String/sentenceCase.ts#L15)
 
 Converts a string to Sentence case: the first word capitalized,
 every other word lower case, all separated by single spaces.

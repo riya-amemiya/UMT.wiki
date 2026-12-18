@@ -2,7 +2,7 @@
 
 # Interface: FunctionSchema
 
-Defined in: [Validate/function/core.ts:46](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Validate/function/core.ts#L46)
+Defined in: [Validate/function/core.ts:46](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/Validate/function/core.ts#L46)
 
 Function schema definition. `input` describes positional parameters and
 `output` describes the return type. Both are optional; when omitted the
@@ -14,7 +14,7 @@ validator only enforces that the value is callable.
 
 > `optional` **input?**: readonly [`FunctionAnyValidator`](../wiki/TypeAlias.FunctionAnyValidator)[]
 
-Defined in: [Validate/function/core.ts:47](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Validate/function/core.ts#L47)
+Defined in: [Validate/function/core.ts:47](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/Validate/function/core.ts#L47)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [Validate/function/core.ts:47](https://github.com/riya-amemiya/UMT/b
 
 > `optional` **output?**: [`FunctionAnyValidator`](../wiki/TypeAlias.FunctionAnyValidator)
 
-Defined in: [Validate/function/core.ts:48](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Validate/function/core.ts#L48)
+Defined in: [Validate/function/core.ts:48](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/Validate/function/core.ts#L48)

@@ -4,7 +4,7 @@
 
 > **trim**(): (`value`) => `string`
 
-Defined in: [Pipe/trim.ts:9](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/Pipe/trim.ts#L9)
+Defined in: [Pipe/trim.ts:9](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/Pipe/trim.ts#L9)
 
 Creates a pipe operator that removes leading and trailing whitespace from a string
 

@@ -4,7 +4,7 @@
 
 > **Binary1bitNand**\<`X`, `Y`\> = [`Binary1bitNandParser`](../wiki/TypeAlias.Binary1bitNandParser)\<`X`, `Y`\>
 
-Defined in: [types/logic/binary1bitNand.ts:2](https://github.com/riya-amemiya/UMT/blob/10470cc0be8fb7d1f286ac98295eb6c8bfa08229/package/main/src/types/logic/binary1bitNand.ts#L2)
+Defined in: [types/logic/binary1bitNand.ts:2](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/types/logic/binary1bitNand.ts#L2)
 
 ## Type Parameters
 
