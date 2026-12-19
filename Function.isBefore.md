@@ -4,7 +4,7 @@
 
 > **isBefore**(`date`, `compare`, `unit?`): `boolean`
 
-Defined in: [Date/isBefore.ts:18](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/Date/isBefore.ts#L18)
+Defined in: [Date/isBefore.ts:18](https://github.com/riya-amemiya/UMT/blob/2d1a031cbc5910ebb40c752a6e9598de1a1e070f/package/main/src/Date/isBefore.ts#L18)
 
 Returns true when `date` is strictly before `compare` at the given unit granularity.
 Without a unit, compares exact timestamps (millisecond precision).

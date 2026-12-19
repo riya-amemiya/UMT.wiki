@@ -4,4 +4,4 @@
 
 > **UpToTwoHundredSeventy** = `260` \| `261` \| `262` \| `263` \| `264` \| `265` \| `266` \| `267` \| `268` \| `269` \| `270` \| `271`
 
-Defined in: [types/int/upToTwoHundredSeventy.ts:1](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/types/int/upToTwoHundredSeventy.ts#L1)
+Defined in: [types/int/upToTwoHundredSeventy.ts:1](https://github.com/riya-amemiya/UMT/blob/2d1a031cbc5910ebb40c752a6e9598de1a1e070f/package/main/src/types/int/upToTwoHundredSeventy.ts#L1)

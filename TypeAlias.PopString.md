@@ -4,7 +4,7 @@
 
 > **PopString**\<`S`\> = `S` *extends* `` `${infer F}${infer R}` `` ? `R` *extends* `""` ? `""` : `` `${F}${PopString<R>}` `` : `never`
 
-Defined in: [types/logic/popString.ts:2](https://github.com/riya-amemiya/UMT/blob/c627a45427da8ad16be376734568dd60b1c502ca/package/main/src/types/logic/popString.ts#L2)
+Defined in: [types/logic/popString.ts:2](https://github.com/riya-amemiya/UMT/blob/2d1a031cbc5910ebb40c752a6e9598de1a1e070f/package/main/src/types/logic/popString.ts#L2)
 
 ## Type Parameters
 
