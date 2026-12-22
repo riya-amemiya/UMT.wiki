@@ -4,7 +4,7 @@
 
 > **randomUUID**(): `string`
 
-Defined in: [Random/randomUuid.ts:24](https://github.com/riya-amemiya/UMT/blob/7bdb24984498750dbf71ae5d5b8be21cd4bd9035/package/main/src/Random/randomUuid.ts#L24)
+Defined in: [Random/randomUuid.ts:24](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/Random/randomUuid.ts#L24)
 
 Generates a UUID v4 string. Uses `crypto.randomUUID` when available,
 otherwise falls back to `crypto.getRandomValues`.

@@ -4,7 +4,7 @@
 
 > **parseQueryString**(`query`): `Record`\<`string`, `string`\>
 
-Defined in: [URL/parseQueryString.ts:30](https://github.com/riya-amemiya/UMT/blob/7bdb24984498750dbf71ae5d5b8be21cd4bd9035/package/main/src/URL/parseQueryString.ts#L30)
+Defined in: [URL/parseQueryString.ts:37](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/URL/parseQueryString.ts#L37)
 
 Parses a query string into a key-value record.
 
@@ -43,4 +43,7 @@ parseQueryString("foo=bar&baz=qux");
 
 parseQueryString("https://example.com?a=1&b=2");
 // { a: "1", b: "2" }
+
+parseQueryString("mailto:a@example.com?subject=Hi");
+// { subject: "Hi" }
 ```

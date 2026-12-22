@@ -4,7 +4,7 @@
 
 > **matchResult**\<`V`, `E`, `S`, `F`\>(`result`, `handlers`): `S` \| `F`
 
-Defined in: [Error/matchResult.ts:23](https://github.com/riya-amemiya/UMT/blob/7bdb24984498750dbf71ae5d5b8be21cd4bd9035/package/main/src/Error/matchResult.ts#L23)
+Defined in: [Error/matchResult.ts:23](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/Error/matchResult.ts#L23)
 
 Pattern-matches on a Result, applying the appropriate handler
 depending on whether the Result is a success or an error.

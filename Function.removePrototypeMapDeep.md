@@ -4,7 +4,7 @@
 
 > **removePrototypeMapDeep**\<`T`\>(`objects`): `T`[]
 
-Defined in: [Object/removePrototypeMapDeep.ts:11](https://github.com/riya-amemiya/UMT/blob/7bdb24984498750dbf71ae5d5b8be21cd4bd9035/package/main/src/Object/removePrototypeMapDeep.ts#L11)
+Defined in: [Object/removePrototypeMapDeep.ts:11](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/Object/removePrototypeMapDeep.ts#L11)
 
 Creates a new array of objects with prototype polluting properties removed
 recursively from each item.

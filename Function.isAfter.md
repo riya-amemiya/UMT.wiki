@@ -4,7 +4,7 @@
 
 > **isAfter**(`date`, `compare`, `unit?`): `boolean`
 
-Defined in: [Date/isAfter.ts:18](https://github.com/riya-amemiya/UMT/blob/7bdb24984498750dbf71ae5d5b8be21cd4bd9035/package/main/src/Date/isAfter.ts#L18)
+Defined in: [Date/isAfter.ts:18](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/Date/isAfter.ts#L18)
 
 Returns true when `date` is strictly after `compare` at the given unit granularity.
 Without a unit, compares exact timestamps (millisecond precision).

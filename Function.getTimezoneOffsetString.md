@@ -4,7 +4,7 @@
 
 > **getTimezoneOffsetString**(`instance`): `string`
 
-Defined in: [Date/getTimezoneOffsetString.ts:8](https://github.com/riya-amemiya/UMT/blob/7bdb24984498750dbf71ae5d5b8be21cd4bd9035/package/main/src/Date/getTimezoneOffsetString.ts#L8)
+Defined in: [Date/getTimezoneOffsetString.ts:8](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/Date/getTimezoneOffsetString.ts#L8)
 
 Get timezone offset string in format "+HH:mm" or "-HH:mm"
 

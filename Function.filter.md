@@ -4,7 +4,7 @@
 
 > **filter**\<`T`\>(`predicate`): (`array`) => `T`[]
 
-Defined in: [Pipe/filter.ts:9](https://github.com/riya-amemiya/UMT/blob/7bdb24984498750dbf71ae5d5b8be21cd4bd9035/package/main/src/Pipe/filter.ts#L9)
+Defined in: [Pipe/filter.ts:9](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/Pipe/filter.ts#L9)
 
 Creates a pipe operator that keeps the array elements matching a predicate
 

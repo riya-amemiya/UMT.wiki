@@ -4,7 +4,7 @@
 
 > **parseCidr**(`cidr`): `object`
 
-Defined in: [IP/parseCidr.ts:13](https://github.com/riya-amemiya/UMT/blob/7bdb24984498750dbf71ae5d5b8be21cd4bd9035/package/main/src/IP/parseCidr.ts#L13)
+Defined in: [IP/parseCidr.ts:13](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/IP/parseCidr.ts#L13)
 
 Parses CIDR notation into its network address and prefix length
 

@@ -4,7 +4,7 @@
 
 > **NOR**\<`X`, `Y`\> = [`NOT`](../wiki/TypeAlias.NOT)\<[`OR`](../wiki/TypeAlias.OR)\<`X`, `Y`\>\>
 
-Defined in: [types/logic/nor.ts:4](https://github.com/riya-amemiya/UMT/blob/7bdb24984498750dbf71ae5d5b8be21cd4bd9035/package/main/src/types/logic/nor.ts#L4)
+Defined in: [types/logic/nor.ts:4](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/types/logic/nor.ts#L4)
 
 ## Type Parameters
 

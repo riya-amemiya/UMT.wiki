@@ -4,7 +4,7 @@
 
 > **takeWhile**\<`T`\>(`array`, `predicate`): `T`[]
 
-Defined in: [Array/takeWhile.ts:9](https://github.com/riya-amemiya/UMT/blob/7bdb24984498750dbf71ae5d5b8be21cd4bd9035/package/main/src/Array/takeWhile.ts#L9)
+Defined in: [Array/takeWhile.ts:9](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/Array/takeWhile.ts#L9)
 
 Returns the leading elements of an array while the predicate returns true
 
