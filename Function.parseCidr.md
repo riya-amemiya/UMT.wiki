@@ -4,7 +4,7 @@
 
 > **parseCidr**(`cidr`): `object`
 
-Defined in: [IP/parseCidr.ts:12](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/IP/parseCidr.ts#L12)
+Defined in: [IP/parseCidr.ts:13](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/IP/parseCidr.ts#L13)
 
 Parses CIDR notation into its network address and prefix length
 
@@ -29,6 +29,10 @@ Network address with the host bits cleared and the prefix length (0-32)
 ### prefixLength
 
 > **prefixLength**: `number`
+
+## Throws
+
+If the string has no "/". The address and the prefix length are not validated.
 
 ## Examples
 

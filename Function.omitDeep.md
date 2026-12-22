@@ -4,7 +4,7 @@
 
 > **omitDeep**\<`T`, `K`\>(`object`, ...`keys`): [`OmitDeep`](../wiki/TypeAlias.OmitDeep)\<`T`, `K`\>
 
-Defined in: [Object/omitDeep.ts:41](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Object/omitDeep.ts#L41)
+Defined in: [Object/omitDeep.ts:41](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Object/omitDeep.ts#L41)
 
 Creates a new object by deeply removing properties from the source object
 based on specified keys. This is the counterpart of `pickDeep`.

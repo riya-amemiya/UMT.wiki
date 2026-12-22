@@ -4,7 +4,7 @@
 
 > **ZipArrayType**\<`T`\> = [`ZIP`](../wiki/TypeAlias.ZIP)\<`T`\>
 
-Defined in: [types/array/zip.ts:12](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/types/array/zip.ts#L12)
+Defined in: [types/array/zip.ts:12](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/types/array/zip.ts#L12)
 
 ## Type Parameters
 

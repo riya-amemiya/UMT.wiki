@@ -4,7 +4,7 @@
 
 > **hslaToRgba**(`h`, `s`, `l`, `a?`): `object`
 
-Defined in: [Color/hslaToRgba.ts:17](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Color/hslaToRgba.ts#L17)
+Defined in: [Color/hslaToRgba.ts:16](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Color/hslaToRgba.ts#L16)
 
 Convert HSLA color values to RGBA color space
 
@@ -38,7 +38,7 @@ Alpha value (0-1)
 
 `object`
 
-RGBA values (r, g, b as 0-255, a as 0-1)
+RGBA values (r, g, b as 0-255 rounded to two decimals, a as 0-1)
 
 ### a
 
@@ -59,5 +59,5 @@ RGBA values (r, g, b as 0-255, a as 0-1)
 ## Example
 
 ```ts
-hslaToRgba(120, 50, 50, 1) // { r: 64, g: 191, b: 64, a: 1 }
+hslaToRgba(120, 50, 50, 1) // { r: 63.75, g: 191.25, b: 63.75, a: 1 }
 ```

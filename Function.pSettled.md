@@ -4,7 +4,7 @@
 
 > **pSettled**\<`T`\>(`tasks`, `limit?`): `Promise`\<[`SettledResult`](../wiki/TypeAlias.SettledResult)\<`T`\>[]\>
 
-Defined in: [Async/pSettled.ts:15](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Async/pSettled.ts#L15)
+Defined in: [Async/pSettled.ts:15](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Async/pSettled.ts#L15)
 
 Awaits all promises and returns their settled results, with an optional
 concurrency limit applied during execution.
@@ -27,9 +27,9 @@ Promises or thunks
 
 ### limit?
 
-`number`
+`number` = `0`
 
-Maximum concurrent in-flight tasks; unlimited when omitted
+Maximum concurrent in-flight tasks; unlimited when omitted or not above 0
 
 ## Returns
 

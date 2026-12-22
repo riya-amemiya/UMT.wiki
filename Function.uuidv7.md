@@ -4,7 +4,7 @@
 
 > **uuidv7**(): `string`
 
-Defined in: [Math/uuidv7.ts:18](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Math/uuidv7.ts#L18)
+Defined in: [Math/uuidv7.ts:18](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Math/uuidv7.ts#L18)
 
 Generates a UUID v7 (Universally Unique Identifier version 7)
 
