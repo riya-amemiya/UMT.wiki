@@ -4,7 +4,7 @@
 
 > **isBusinessDay**(`date`, `holidays?`): `boolean`
 
-Defined in: [Date/isBusinessDay.ts:13](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/Date/isBusinessDay.ts#L13)
+Defined in: [Date/isBusinessDay.ts:13](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/Date/isBusinessDay.ts#L13)
 
 Returns true when the given date is a weekday and not in the holidays list.
 

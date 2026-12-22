@@ -4,7 +4,7 @@
 
 > **camelCase**(`string_`): `string`
 
-Defined in: [String/camelCase.ts:11](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/String/camelCase.ts#L11)
+Defined in: [String/camelCase.ts:11](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/String/camelCase.ts#L11)
 
 Converts a string to camelCase.
 Characters other than ASCII letters and digits are separators, as in kebabCase:

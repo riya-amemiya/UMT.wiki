@@ -4,7 +4,7 @@
 
 > **median**(`array`): `number`
 
-Defined in: [Math/median.ts:9](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/Math/median.ts#L9)
+Defined in: [Math/median.ts:9](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/Math/median.ts#L9)
 
 Calculate the median of an array of numbers
 

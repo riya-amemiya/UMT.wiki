@@ -4,7 +4,7 @@
 
 > **WithoutUndefinedReturn**\<`R`\> = \[`Exclude`\<`R`, [`UndefinedReturn`](../wiki/Interface.UndefinedReturn)\>\] *extends* \[`never`\] ? `R` : `Exclude`\<`R`, [`UndefinedReturn`](../wiki/Interface.UndefinedReturn)\>
 
-Defined in: [Validate/object/required.ts:23](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/Validate/object/required.ts#L23)
+Defined in: [Validate/object/required.ts:23](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/Validate/object/required.ts#L23)
 
 Return type of a wrapped validator without the result that `optional()` adds.
 A return type that would vanish altogether, such as one whose tag is `any`,

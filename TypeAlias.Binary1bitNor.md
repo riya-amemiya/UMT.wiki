@@ -4,7 +4,7 @@
 
 > **Binary1bitNor**\<`X`, `Y`\> = [`Binary1bitNorParser`](../wiki/TypeAlias.Binary1bitNorParser)\<`X`, `Y`\>
 
-Defined in: [types/logic/binary1bitNor.ts:2](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/types/logic/binary1bitNor.ts#L2)
+Defined in: [types/logic/binary1bitNor.ts:2](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/types/logic/binary1bitNor.ts#L2)
 
 ## Type Parameters
 

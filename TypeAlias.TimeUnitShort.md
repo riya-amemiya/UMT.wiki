@@ -4,6 +4,6 @@
 
 > **TimeUnitShort** = `"ms"` \| `"s"` \| `"m"` \| `"h"`
 
-Defined in: [types/time/timeUnitShort.ts:4](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/types/time/timeUnitShort.ts#L4)
+Defined in: [types/time/timeUnitShort.ts:4](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/types/time/timeUnitShort.ts#L4)
 
 Short time unit.

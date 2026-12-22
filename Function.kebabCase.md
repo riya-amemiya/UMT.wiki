@@ -4,7 +4,7 @@
 
 > **kebabCase**(`string_`): `string`
 
-Defined in: [String/kebabCase.ts:7](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/String/kebabCase.ts#L7)
+Defined in: [String/kebabCase.ts:7](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/String/kebabCase.ts#L7)
 
 Converts a string to kebab-case.
 Characters other than ASCII letters and digits are separators.

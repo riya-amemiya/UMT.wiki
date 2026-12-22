@@ -4,7 +4,7 @@
 
 > **decodeBase32ToString**(`input`): `string`
 
-Defined in: [Crypto/decodeBase32ToString.ts:9](https://github.com/riya-amemiya/UMT/blob/e7a85fdc1edefe8dcaa7933c2bdbfa078a783bd1/package/main/src/Crypto/decodeBase32ToString.ts#L9)
+Defined in: [Crypto/decodeBase32ToString.ts:9](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/Crypto/decodeBase32ToString.ts#L9)
 
 Decodes a Base32 string to a UTF-8 string
 
