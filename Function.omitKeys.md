@@ -4,7 +4,7 @@
 
 > **omitKeys**\<`T`, `K`\>(`validator`, `keys`, `message?`): ((`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<[`InferObject`](../wiki/TypeAlias.InferObject)\<`Omit`\<`T`, `K`\[`number`\]\>\>\>) & `object` & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<[`InferObject`](../wiki/TypeAlias.InferObject)\<`Omit`\<`T`, `K`\[`number`\]\>\>, [`InferObject`](../wiki/TypeAlias.InferObject)\<`Omit`\<`T`, `K`\[`number`\]\>\>\>
 
-Defined in: [Validate/object/omitKeys.ts:31](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Validate/object/omitKeys.ts#L31)
+Defined in: [Validate/object/omitKeys.ts:31](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Validate/object/omitKeys.ts#L31)
 
 Removes the given keys from an existing object validator and returns a new
 object validator covering the remaining keys.

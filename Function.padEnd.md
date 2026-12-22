@@ -4,7 +4,7 @@
 
 > **padEnd**(`string_`, `targetLength`, `padString`): `string`
 
-Defined in: [String/padEnd.ts:9](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/String/padEnd.ts#L9)
+Defined in: [String/padEnd.ts:9](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/String/padEnd.ts#L9)
 
 Adds the specified string to the end of the string until it reaches the specified length.
 

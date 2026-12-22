@@ -2,7 +2,7 @@
 
 # Interface: IsDeepEqualOptions
 
-Defined in: [Validate/isDeepEqual.ts:4](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Validate/isDeepEqual.ts#L4)
+Defined in: [Validate/isDeepEqual.ts:4](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Validate/isDeepEqual.ts#L4)
 
 Options for isDeepEqual comparison
 
@@ -12,7 +12,7 @@ Options for isDeepEqual comparison
 
 > `optional` **strictOrder?**: `boolean`
 
-Defined in: [Validate/isDeepEqual.ts:9](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Validate/isDeepEqual.ts#L9)
+Defined in: [Validate/isDeepEqual.ts:9](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Validate/isDeepEqual.ts#L9)
 
 Whether to ignore array order when comparing arrays
 

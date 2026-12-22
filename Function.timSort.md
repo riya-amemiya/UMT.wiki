@@ -4,7 +4,7 @@
 
 > **timSort**\<`T`\>(`array`, `compareFunction?`, `start?`, `end?`): `T`[]
 
-Defined in: [Array/timSort.ts:88](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Array/timSort.ts#L88)
+Defined in: [Array/timSort.ts:89](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Array/timSort.ts#L89)
 
 Implementation of the TimSort algorithm, which combines the best features of
 insertion sort and merge sort. It provides a stable sort with O(n log n)

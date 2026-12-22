@@ -4,7 +4,7 @@
 
 > **LiteralBrand**\<`T`\> = `T` & `object`
 
-Defined in: [Validate/type.ts:67](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Validate/type.ts#L67)
+Defined in: [Validate/type.ts:67](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Validate/type.ts#L67)
 
 Branded literal type used by validators (such as `oneOf`) that need to keep
 a string literal verbatim through `ValidateType`. The brand prevents the

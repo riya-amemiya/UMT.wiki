@@ -4,7 +4,7 @@
 
 > **damerauLevenshteinDistance**(`string1`, `string2`): `number`
 
-Defined in: [String/damerauLevenshteinDistance.ts:15](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/String/damerauLevenshteinDistance.ts#L15)
+Defined in: [String/damerauLevenshteinDistance.ts:15](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/String/damerauLevenshteinDistance.ts#L15)
 
 Calculates the optimal string alignment (restricted Damerau-Levenshtein) distance
 between two strings. Insertions, deletions, substitutions and transpositions of

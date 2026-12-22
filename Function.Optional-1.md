@@ -4,7 +4,7 @@
 
 > **Optional**(`target`, `propertyKey`): `void`
 
-Defined in: [Decorator/Optional.ts:19](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Decorator/Optional.ts#L19)
+Defined in: [Decorator/Optional.ts:19](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Decorator/Optional.ts#L19)
 
 Property decorator that allows the decorated field to be `undefined`. When
 the value is `undefined`, the other rules on the same field are skipped.

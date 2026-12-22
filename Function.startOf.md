@@ -4,7 +4,7 @@
 
 > **startOf**(`date`, `unit`): `Date`
 
-Defined in: [Date/startOf.ts:15](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Date/startOf.ts#L15)
+Defined in: [Date/startOf.ts:15](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Date/startOf.ts#L15)
 
 Returns a new Date set to the start of the given unit.
 Week start is Sunday (day 0).

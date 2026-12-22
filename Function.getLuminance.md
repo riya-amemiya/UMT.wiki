@@ -4,7 +4,7 @@
 
 > **getLuminance**(`rgba`): `number`
 
-Defined in: [Color/getLuminance.ts:17](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Color/getLuminance.ts#L17)
+Defined in: [Color/getLuminance.ts:17](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Color/getLuminance.ts#L17)
 
 Calculate the WCAG 2.1 relative luminance of an RGBA color
 

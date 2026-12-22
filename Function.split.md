@@ -4,7 +4,7 @@
 
 > **split**(`separator`, `limit?`): (`value`) => `string`[]
 
-Defined in: [Pipe/split.ts:11](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Pipe/split.ts#L11)
+Defined in: [Pipe/split.ts:11](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Pipe/split.ts#L11)
 
 Creates a pipe operator that splits a string into an array of substrings
 

@@ -4,9 +4,13 @@
 
 > **generateNumberArray**(`length`, `min?`, `max?`, `random?`): `number`[]
 
-Defined in: [Array/generateNumberArray.ts:16](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Array/generateNumberArray.ts#L16)
+Defined in: [Array/generateNumberArray.ts:21](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Array/generateNumberArray.ts#L21)
 
 Generates an array of numbers with the specified length
+Without random, the values are evenly spaced from min to max. Each of them is
+calculated with the decimal values of min and max and rounded once.
+With random, every value is a whole number of steps of 1 above the smaller
+limit and at most the larger one.
 
 ## Parameters
 

@@ -4,7 +4,7 @@
 
 > **unzip**\<`T`\>(`array`): \{ \[K in string \| number \| symbol\]: T\[K\]\[\] \}
 
-Defined in: [Array/unzip.ts:10](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Array/unzip.ts#L10)
+Defined in: [Array/unzip.ts:10](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Array/unzip.ts#L10)
 
 Splits an array of tuples into one array per tuple position (the inverse of zip)
 The number of result arrays is the shortest tuple length, matching zip's truncation.

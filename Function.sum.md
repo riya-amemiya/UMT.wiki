@@ -4,9 +4,10 @@
 
 > **sum**(`x`): `number`
 
-Defined in: [Array/sum.ts:20](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Array/sum.ts#L20)
+Defined in: [Array/sum.ts:30](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Array/sum.ts#L30)
 
 Returns the sum of an array of numbers
+Adds the decimal values of the numbers exactly and rounds the result once.
 
 ## Parameters
 
@@ -22,8 +23,12 @@ Array of numbers
 
 Sum of the array elements
 
-## Example
+## Examples
 
 ```ts
 sum([1, 2, 3]); // 6
+```
+
+```ts
+sum([0.1, 0.2]); // 0.3
 ```

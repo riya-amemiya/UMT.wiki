@@ -4,9 +4,11 @@
 
 > **range**(`start`, `end?`, `step?`): `number`[]
 
-Defined in: [Array/range.ts:12](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Array/range.ts#L12)
+Defined in: [Array/range.ts:18](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Array/range.ts#L18)
 
 Generates an array of sequential numbers
+Each value is start + index * step, calculated with the decimal values of the
+arguments and rounded once.
 
 ## Parameters
 
@@ -42,4 +44,8 @@ range(5); // [0, 1, 2, 3, 4]
 
 ```ts
 range(2, 10, 2); // [2, 4, 6, 8]
+```
+
+```ts
+range(0, 0.5, 0.1); // [0, 0.1, 0.2, 0.3, 0.4]
 ```

@@ -4,7 +4,7 @@
 
 > **mergeSort**\<`T`\>(`array`, `compareFunction?`): `T`[]
 
-Defined in: [Array/mergeSort.ts:12](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Array/mergeSort.ts#L12)
+Defined in: [Array/mergeSort.ts:12](https://github.com/riya-amemiya/UMT/blob/d201eba5c46c36138d1b69b7289df84fd22e8806/package/main/src/Array/mergeSort.ts#L12)
 
 Merge sort implementation
 
@@ -32,7 +32,7 @@ Comparison function
 
 `T`[]
 
-Sorted array
+New sorted array
 
 ## Example
 
