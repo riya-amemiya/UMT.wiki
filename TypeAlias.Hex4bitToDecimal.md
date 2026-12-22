@@ -4,7 +4,7 @@
 
 > **Hex4bitToDecimal**\<`X`\> = `X` *extends* `"A"` ? `"10"` : `X` *extends* `"B"` ? `"11"` : `X` *extends* `"C"` ? `"12"` : `X` *extends* `"D"` ? `"13"` : `X` *extends* `"E"` ? `"14"` : `X` *extends* `"F"` ? `"15"` : `X`
 
-Defined in: [types/logic/hex4bitToDecimal.ts:2](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/types/logic/hex4bitToDecimal.ts#L2)
+Defined in: [types/logic/hex4bitToDecimal.ts:2](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/types/logic/hex4bitToDecimal.ts#L2)
 
 ## Type Parameters
 

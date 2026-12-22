@@ -4,7 +4,7 @@
 
 > **solveEquation**(`coefficients`, `constants`): `number`[]
 
-Defined in: [Math/solveEquation.ts:23](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Math/solveEquation.ts#L23)
+Defined in: [Math/solveEquation.ts:23](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Math/solveEquation.ts#L23)
 
 Solves a system of linear equations using Gaussian elimination
 
@@ -43,4 +43,4 @@ solveEquation([
 ## Description
 
 Uses Gaussian elimination with partial pivoting to solve a system of linear equations.
-The solution is rounded to 1 decimal place.
+The solution is rounded to 1 decimal place. The arguments are not changed.

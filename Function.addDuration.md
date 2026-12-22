@@ -4,7 +4,7 @@
 
 > **addDuration**(`date`, `amount`, `unit`): `Date`
 
-Defined in: [Date/addDuration.ts:18](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Date/addDuration.ts#L18)
+Defined in: [Date/addDuration.ts:18](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Date/addDuration.ts#L18)
 
 Adds a duration to a date and returns a new Date.
 Calendar-aware for "M" (months) and "y" (years), so end-of-month

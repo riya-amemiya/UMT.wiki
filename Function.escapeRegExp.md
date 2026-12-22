@@ -4,7 +4,7 @@
 
 > **escapeRegExp**(`string`): `string`
 
-Defined in: [Tool/escapeRegExp.ts:8](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Tool/escapeRegExp.ts#L8)
+Defined in: [Tool/escapeRegExp.ts:8](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Tool/escapeRegExp.ts#L8)
 
 Escapes characters in a string for use in a regular expression.
 

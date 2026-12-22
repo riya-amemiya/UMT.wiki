@@ -4,7 +4,7 @@
 
 > **IntersectionExtractValidatedType**\<`V`\> = `V` *extends* (`value`) => `object` ? [`ValidateType`](../wiki/TypeAlias.ValidateType)\<`T`\> : `never`
 
-Defined in: [Validate/object/intersection.ts:16](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Validate/object/intersection.ts#L16)
+Defined in: [Validate/object/intersection.ts:16](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Validate/object/intersection.ts#L16)
 
 ## Type Parameters
 

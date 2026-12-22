@@ -4,7 +4,7 @@
 
 > **literalExpression**(`x`): `string`
 
-Defined in: [Math/calculator/literalExpression.ts:92](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Math/calculator/literalExpression.ts#L92)
+Defined in: [Math/calculator/literalExpression.ts:90](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Math/calculator/literalExpression.ts#L90)
 
 Solves literal equations with variables
 
@@ -21,7 +21,8 @@ Equation string
 `string`
 
 Solution result, an empty string if there is no unique
-solution, or the equation unchanged if it is not linear in one variable
+solution, or the equation unchanged if a side is empty or if it is not linear
+in one variable
 
 ## Examples
 
@@ -35,4 +36,8 @@ literalExpression("2x=6"); // "3"
 
 ```ts
 literalExpression("3x+2=8"); // "2"
+```
+
+```ts
+literalExpression("x="); // "x="
 ```

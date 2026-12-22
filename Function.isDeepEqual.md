@@ -4,9 +4,13 @@
 
 > **isDeepEqual**(`a`, `b`, `options?`): `boolean`
 
-Defined in: [Validate/isDeepEqual.ts:29](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Validate/isDeepEqual.ts#L29)
+Defined in: [Validate/isDeepEqual.ts:34](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Validate/isDeepEqual.ts#L34)
 
-Performs a deep equality comparison between two values
+Performs a deep equality comparison between two values. Objects are compared by
+their enumerable own properties, symbol keys included. Errors also need the same
+name, message and cause, but not the same stack. Built-ins are compared by the
+value they stand for: two invalid dates are equal, and so are two boxed
+primitives with the same value.
 
 ## Parameters
 
@@ -42,4 +46,5 @@ isDeepEqual([1, 2, 3], [3, 2, 1]); // false
 isDeepEqual([1, 2, 3], [3, 2, 1], { strictOrder: false }); // true
 isDeepEqual(new Set([1, 2]), new Set([2, 1])); // true
 isDeepEqual(new Map([['a', 1]]), new Map([['a', 1]])); // true
+isDeepEqual(new Error("a"), new Error("b")); // false
 ```

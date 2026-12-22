@@ -4,7 +4,7 @@
 
 > **lengthBetween**(`min`, `max`, `message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
 
-Defined in: [Validate/string/lengthBetween.ts:15](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Validate/string/lengthBetween.ts#L15)
+Defined in: [Validate/string/lengthBetween.ts:15](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Validate/string/lengthBetween.ts#L15)
 
 Creates a validator for checking if a string's length is greater than or equal to a minimum value and less than or equal to a maximum value
 

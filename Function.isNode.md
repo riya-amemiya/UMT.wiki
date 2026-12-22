@@ -4,7 +4,7 @@
 
 > **isNode**(): `boolean`
 
-Defined in: [Validate/isNode.ts:4](https://github.com/riya-amemiya/UMT/blob/9373add8dada5d5cfd8ecb7eadc789a24f8a5817/package/main/src/Validate/isNode.ts#L4)
+Defined in: [Validate/isNode.ts:4](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Validate/isNode.ts#L4)
 
 Determines if the current environment is Node.js
 
