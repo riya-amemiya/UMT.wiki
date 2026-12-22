@@ -4,7 +4,7 @@
 
 > **stripAnsi**(`string_`): `string`
 
-Defined in: [String/stripAnsi.ts:13](https://github.com/riya-amemiya/UMT/blob/2d1a031cbc5910ebb40c752a6e9598de1a1e070f/package/main/src/String/stripAnsi.ts#L13)
+Defined in: [String/stripAnsi.ts:13](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/String/stripAnsi.ts#L13)
 
 Removes ANSI escape sequences (e.g. terminal color codes) from a string,
 keeping the visible text. Unlike `sanitizeString`, which strips all

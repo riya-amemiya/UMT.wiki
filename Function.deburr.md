@@ -4,7 +4,7 @@
 
 > **deburr**(`string_`): `string`
 
-Defined in: [String/deburr.ts:10](https://github.com/riya-amemiya/UMT/blob/2d1a031cbc5910ebb40c752a6e9598de1a1e070f/package/main/src/String/deburr.ts#L10)
+Defined in: [String/deburr.ts:10](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/String/deburr.ts#L10)
 
 Removes diacritical marks from a string by decomposing characters and
 stripping the combining marks (e.g. "é" becomes "e").

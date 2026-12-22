@@ -4,7 +4,7 @@
 
 > **average**(`numbers`): `number`
 
-Defined in: [Math/average.ts:13](https://github.com/riya-amemiya/UMT/blob/2d1a031cbc5910ebb40c752a6e9598de1a1e070f/package/main/src/Math/average.ts#L13)
+Defined in: [Math/average.ts:13](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Math/average.ts#L13)
 
 Calculates the arithmetic mean of an array of numbers
 

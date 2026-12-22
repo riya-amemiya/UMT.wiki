@@ -2,7 +2,7 @@
 
 # Interface: DebounceOptions
 
-Defined in: [Function/debounce.ts:4](https://github.com/riya-amemiya/UMT/blob/2d1a031cbc5910ebb40c752a6e9598de1a1e070f/package/main/src/Function/debounce.ts#L4)
+Defined in: [Function/debounce.ts:4](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Function/debounce.ts#L4)
 
 Options for the debounce function.
 
@@ -12,7 +12,7 @@ Options for the debounce function.
 
 > `optional` **leading?**: `boolean`
 
-Defined in: [Function/debounce.ts:8](https://github.com/riya-amemiya/UMT/blob/2d1a031cbc5910ebb40c752a6e9598de1a1e070f/package/main/src/Function/debounce.ts#L8)
+Defined in: [Function/debounce.ts:8](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Function/debounce.ts#L8)
 
 Whether to invoke on the leading edge of the timeout.
 
@@ -22,6 +22,6 @@ Whether to invoke on the leading edge of the timeout.
 
 > `optional` **trailing?**: `boolean`
 
-Defined in: [Function/debounce.ts:12](https://github.com/riya-amemiya/UMT/blob/2d1a031cbc5910ebb40c752a6e9598de1a1e070f/package/main/src/Function/debounce.ts#L12)
+Defined in: [Function/debounce.ts:12](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Function/debounce.ts#L12)
 
 Whether to invoke on the trailing edge of the timeout.

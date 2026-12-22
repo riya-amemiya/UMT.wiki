@@ -4,7 +4,7 @@
 
 > **dayOfWeek**\<`T`\>(`properties?`, `timeDifference?`): `number`
 
-Defined in: [Date/dayOfWeek.ts:14](https://github.com/riya-amemiya/UMT/blob/2d1a031cbc5910ebb40c752a6e9598de1a1e070f/package/main/src/Date/dayOfWeek.ts#L14)
+Defined in: [Date/dayOfWeek.ts:14](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Date/dayOfWeek.ts#L14)
 
 Get the day of the week
 
