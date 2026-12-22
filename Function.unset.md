@@ -4,7 +4,7 @@
 
 > **unset**\<`T`\>(`object`, `path`): `T`
 
-Defined in: [Object/unset.ts:62](https://github.com/riya-amemiya/UMT/blob/36d3ceeaa57fdc61e4dc483db871e6f49fe6ce24/package/main/src/Object/unset.ts#L62)
+Defined in: [Object/unset.ts:62](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Object/unset.ts#L62)
 
 Removes the property at a deeply nested path without mutating the input.
 Uses the same path parsing as `get`, `set` and `has`.

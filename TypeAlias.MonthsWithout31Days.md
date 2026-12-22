@@ -4,4 +4,4 @@
 
 > **MonthsWithout31Days** = `` `${MonthsWithout31DaysInt}` ``
 
-Defined in: [types/date/monthsWithout31Days.ts:3](https://github.com/riya-amemiya/UMT/blob/36d3ceeaa57fdc61e4dc483db871e6f49fe6ce24/package/main/src/types/date/monthsWithout31Days.ts#L3)
+Defined in: [types/date/monthsWithout31Days.ts:3](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/types/date/monthsWithout31Days.ts#L3)

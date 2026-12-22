@@ -4,9 +4,11 @@
 
 > **ultraNumberSort**(`array`, `ascending?`): `number`[]
 
-Defined in: [Array/ultraNumberSort.ts:7](https://github.com/riya-amemiya/UMT/blob/36d3ceeaa57fdc61e4dc483db871e6f49fe6ce24/package/main/src/Array/ultraNumberSort.ts#L7)
+Defined in: [Array/ultraNumberSort.ts:9](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/Array/ultraNumberSort.ts#L9)
 
-Ultra-fast sorting specifically optimized for number arrays
+Ultra-fast sorting specifically optimized for number arrays.
+NaN values are placed last in either direction. -0 counts as less than 0, as
+in the sort method of typed arrays.
 
 ## Parameters
 

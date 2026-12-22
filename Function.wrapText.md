@@ -4,7 +4,7 @@
 
 > **wrapText**(`string_`, `width`): `string`
 
-Defined in: [String/wrapText.ts:16](https://github.com/riya-amemiya/UMT/blob/36d3ceeaa57fdc61e4dc483db871e6f49fe6ce24/package/main/src/String/wrapText.ts#L16)
+Defined in: [String/wrapText.ts:16](https://github.com/riya-amemiya/UMT/blob/6abc50d401e3b6f84e27364948b7e85491aee020/package/main/src/String/wrapText.ts#L16)
 
 Wraps text to lines of at most width characters (UTF-16 code units) at word boundaries.
 Existing line breaks are kept and each line is wrapped on its own.
