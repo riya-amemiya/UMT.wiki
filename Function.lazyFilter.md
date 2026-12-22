@@ -4,7 +4,7 @@
 
 > **lazyFilter**\<`T`\>(`iterable`, `predicate`): `Generator`\<`T`, `void`, `undefined`\>
 
-Defined in: [Iterator/lazyFilter.ts:10](https://github.com/riya-amemiya/UMT/blob/9e8b6838542f4852278faff0b6b881cfca56a5a0/package/main/src/Iterator/lazyFilter.ts#L10)
+Defined in: [Iterator/lazyFilter.ts:10](https://github.com/riya-amemiya/UMT/blob/bd76b643d2ba83e23b351aaffc553880cf1ac464/package/main/src/Iterator/lazyFilter.ts#L10)
 
 Lazily filters values from an iterable using a generator
 

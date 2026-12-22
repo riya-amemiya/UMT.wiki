@@ -4,7 +4,7 @@
 
 > **minBy**\<`T`, `K`\>(`array`, `selector`): `T` \| `undefined`
 
-Defined in: [Array/minBy.ts:10](https://github.com/riya-amemiya/UMT/blob/9e8b6838542f4852278faff0b6b881cfca56a5a0/package/main/src/Array/minBy.ts#L10)
+Defined in: [Array/minBy.ts:10](https://github.com/riya-amemiya/UMT/blob/bd76b643d2ba83e23b351aaffc553880cf1ac464/package/main/src/Array/minBy.ts#L10)
 
 Returns the element whose selected value is the smallest
 Values are compared with `<`, so the first element wins ties and a key that

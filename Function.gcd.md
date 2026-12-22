@@ -4,7 +4,7 @@
 
 > **gcd**(`x`, `y`, ...`z`): `number`
 
-Defined in: [Math/gcd.ts:16](https://github.com/riya-amemiya/UMT/blob/9e8b6838542f4852278faff0b6b881cfca56a5a0/package/main/src/Math/gcd.ts#L16)
+Defined in: [Math/gcd.ts:34](https://github.com/riya-amemiya/UMT/blob/bd76b643d2ba83e23b351aaffc553880cf1ac464/package/main/src/Math/gcd.ts#L34)
 
 Greatest Common Divisor (GCD)
 
@@ -35,8 +35,12 @@ Additional numbers (optional)
 number The GCD of all input numbers, or NaN when the GCD of non-zero
 numbers involves NaN or Infinity
 
-## Example
+## Examples
 
 ```ts
 gcd(12, 18); // 6
+```
+
+```ts
+gcd(0, 0.5, 0.75); // 0.25
 ```

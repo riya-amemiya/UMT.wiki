@@ -4,7 +4,7 @@
 
 > **replace**(`pattern`, `replacement`): (`value`) => `string`
 
-Defined in: [Pipe/replace.ts:11](https://github.com/riya-amemiya/UMT/blob/9e8b6838542f4852278faff0b6b881cfca56a5a0/package/main/src/Pipe/replace.ts#L11)
+Defined in: [Pipe/replace.ts:11](https://github.com/riya-amemiya/UMT/blob/bd76b643d2ba83e23b351aaffc553880cf1ac464/package/main/src/Pipe/replace.ts#L11)
 
 Creates a pipe operator that replaces matches of a pattern in a string
 
