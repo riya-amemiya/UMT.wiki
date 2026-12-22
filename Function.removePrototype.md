@@ -4,7 +4,7 @@
 
 > **removePrototype**\<`T`\>(`object`): `Omit`\<`T`, `"__proto__"` \| `"constructor"` \| `"prototype"`\>
 
-Defined in: [Object/removePrototype.ts:15](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Object/removePrototype.ts#L15)
+Defined in: [Object/removePrototype.ts:15](https://github.com/riya-amemiya/UMT/blob/4c10b4bf4c36997963d6579b4408783a9127b5b9/package/main/src/Object/removePrototype.ts#L15)
 
 Creates a new object with the same properties as the given object, but with the prototype polluting properties removed.
 ("__proto__", "constructor", "prototype" are excluded from the shallow copy)

@@ -4,7 +4,7 @@
 
 > **getArraysDiff**\<`O`, `T`\>(`array`, ...`arrays`): `O`
 
-Defined in: [Array/getArraysDiff.ts:10](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Array/getArraysDiff.ts#L10)
+Defined in: [Array/getArraysDiff.ts:11](https://github.com/riya-amemiya/UMT/blob/4c10b4bf4c36997963d6579b4408783a9127b5b9/package/main/src/Array/getArraysDiff.ts#L11)
 
 Extract elements that are not common between arrays
 
@@ -36,7 +36,8 @@ Additional arrays to compare
 
 `O`
 
-Array containing elements that appear only once across all arrays
+Distinct values contained in exactly one of the arrays, in order of first appearance.
+Repeating a value inside one array makes no difference.
 
 ## Example
 

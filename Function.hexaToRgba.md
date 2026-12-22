@@ -4,7 +4,7 @@
 
 > **hexaToRgba**(`hex`): `object`
 
-Defined in: [Color/hexaToRgba.ts:8](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Color/hexaToRgba.ts#L8)
+Defined in: [Color/hexaToRgba.ts:7](https://github.com/riya-amemiya/UMT/blob/4c10b4bf4c36997963d6579b4408783a9127b5b9/package/main/src/Color/hexaToRgba.ts#L7)
 
 Convert hexadecimal color code to RGBA color values
 
@@ -14,13 +14,13 @@ Convert hexadecimal color code to RGBA color values
 
 `string`
 
-Hexadecimal color code (3, 6, or 8 digits with #)
+Hexadecimal color code (3, 6, or 8 digits with #), not validated
 
 ## Returns
 
 `object`
 
-RGBA values (r, g, b as 0-255, a as 0-1)
+RGBA values (r, g, b as 0-255, a as 0-1), NaN for malformed digits
 
 ### a
 
@@ -43,7 +43,3 @@ RGBA values (r, g, b as 0-255, a as 0-1)
 ```ts
 hexaToRgba("#00000000") // { r: 0, g: 0, b: 0, a: 0 }
 ```
-
-## Throws
-
-If the hex code format is invalid

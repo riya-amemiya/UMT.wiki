@@ -6,7 +6,7 @@
 
 > **dayOfWeekSimple**\<`T`\>(`properties?`, `timeDifference?`): `number`
 
-Defined in: [Simple/Date/dayOfWeekSimple.ts:21](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Simple/Date/dayOfWeekSimple.ts#L21)
+Defined in: [Simple/Date/dayOfWeekSimple.ts:21](https://github.com/riya-amemiya/UMT/blob/4c10b4bf4c36997963d6579b4408783a9127b5b9/package/main/src/Simple/Date/dayOfWeekSimple.ts#L21)
 
 Get day of the week
 
@@ -60,7 +60,7 @@ dayOfWeekSimple(new Date(2000, 0, 1));
 
 > **dayOfWeekSimple**\<`T`\>(`properties?`, `timeDifference?`): `number`
 
-Defined in: [Simple/Date/dayOfWeekSimple.ts:31](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Simple/Date/dayOfWeekSimple.ts#L31)
+Defined in: [Simple/Date/dayOfWeekSimple.ts:31](https://github.com/riya-amemiya/UMT/blob/4c10b4bf4c36997963d6579b4408783a9127b5b9/package/main/src/Simple/Date/dayOfWeekSimple.ts#L31)
 
 Get day of the week
 
@@ -68,7 +68,7 @@ Get day of the week
 
 #### T
 
-`T` *extends* `"1"` \| `"10"` \| `"11"` \| `"12"` \| `"2"` \| `"4"` \| `"6"` \| `"9"` \| `"3"` \| `"5"` \| `"7"` \| `"8"`
+`T` *extends* `"1"` \| `"2"` \| `"3"` \| `"4"` \| `"5"` \| `"6"` \| `"10"` \| `"11"` \| `"12"` \| `"9"` \| `"7"` \| `"8"`
 
 ### Parameters
 

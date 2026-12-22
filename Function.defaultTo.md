@@ -4,7 +4,7 @@
 
 > **defaultTo**\<`D`\>(`defaultValue`): \<`T`\>(`value`) => `D` \| `NonNullable`\<`T`\>
 
-Defined in: [Pipe/defaultTo.ts:10](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Pipe/defaultTo.ts#L10)
+Defined in: [Pipe/defaultTo.ts:10](https://github.com/riya-amemiya/UMT/blob/4c10b4bf4c36997963d6579b4408783a9127b5b9/package/main/src/Pipe/defaultTo.ts#L10)
 
 Creates a pipe operator that replaces null or undefined with a default value
 

@@ -4,9 +4,12 @@
 
 > **unflattenObject**(`flat`, `separator?`): `Record`\<`string`, `unknown`\>
 
-Defined in: [Object/unflattenObject.ts:17](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Object/unflattenObject.ts#L17)
+Defined in: [Object/unflattenObject.ts:28](https://github.com/riya-amemiya/UMT/blob/4c10b4bf4c36997963d6579b4408783a9127b5b9/package/main/src/Object/unflattenObject.ts#L28)
 
 Reconstructs a nested object from a flat path-keyed object.
+
+The input is not changed: an array or object value that another path extends
+is shallow-copied first.
 
 ## Parameters
 
@@ -30,8 +33,9 @@ A nested object
 
 ## Remarks
 
-**Prototype pollution warning:** Internally uses `set`, which does not
-filter out prototype-polluting keys. Sanitize user-controlled keys.
+**Prototype pollution warning:** This function does not filter out
+prototype-polluting keys (`__proto__`, `constructor`, `prototype`). They become
+own properties of the result. Sanitize user-controlled keys.
 
 ## Example
 

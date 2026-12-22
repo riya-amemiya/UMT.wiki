@@ -4,7 +4,7 @@
 
 > **pickDeep**\<`T`, `K`\>(`object`, ...`keys`): [`PickDeep`](../wiki/TypeAlias.PickDeep)\<`T`, `K`\>
 
-Defined in: [Object/pickDeep.ts:30](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Object/pickDeep.ts#L30)
+Defined in: [Object/pickDeep.ts:37](https://github.com/riya-amemiya/UMT/blob/4c10b4bf4c36997963d6579b4408783a9127b5b9/package/main/src/Object/pickDeep.ts#L37)
 
 Creates a new object by deeply selecting properties from the source object based on specified keys.
 
@@ -44,8 +44,13 @@ A new object containing only the specified properties.
 
 ## Remarks
 
+Only own properties are read and written. A key stops at the first segment
+that is not an own property of the source.
+
 **Prototype pollution warning:** This function does not filter out
-prototype-polluting keys (`__proto__`, `constructor`, `prototype`).
+prototype-polluting keys (`__proto__`, `constructor`, `prototype`). They never
+change a prototype here, but the result has them as own properties when the
+source does.
 If processing user-controlled input, sanitize with the appropriate
 `removePrototype*` helper before calling this function:
 - `removePrototype` — shallow sanitization of a single object

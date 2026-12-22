@@ -4,7 +4,7 @@
 
 > **newDateInt**\<`T`\>(`year`, `mon`, `day`, `hours?`, `minutes?`, `seconds?`, `milliseconds?`): `Date`
 
-Defined in: [Date/new.ts:26](https://github.com/riya-amemiya/UMT/blob/ea892470a83295d002587c5903d11fb4e5eddbcb/package/main/src/Date/new.ts#L26)
+Defined in: [Date/new.ts:27](https://github.com/riya-amemiya/UMT/blob/4c10b4bf4c36997963d6579b4408783a9127b5b9/package/main/src/Date/new.ts#L27)
 
 Create a new Date object from numeric values
 
@@ -38,7 +38,8 @@ The day of the month
 
 [`HoursTypeInt`](../wiki/TypeAlias.HoursTypeInt) = `...`
 
-Hours offset from UTC (defaults to local timezone offset)
+Local hour of the day (0-23, defaults to the current UTC offset
+of the local timezone, or 0 where that offset is negative)
 
 ### minutes?
 
