@@ -4,7 +4,7 @@
 
 > **isNodeWebkit**(): `boolean`
 
-Defined in: [Validate/isNodeWebkit.ts:6](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Validate/isNodeWebkit.ts#L6)
+Defined in: [Validate/isNodeWebkit.ts:6](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Validate/isNodeWebkit.ts#L6)
 
 Determines if the current environment is Node-Webkit
 

@@ -4,4 +4,4 @@
 
 > `const` **storage**: `WeakMap`\<`object`, `Map`\<`PropertyKey`, [`FieldMeta`](../wiki/Interface.FieldMeta)\>\>
 
-Defined in: [Decorator/storage.ts:3](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Decorator/storage.ts#L3)
+Defined in: [Decorator/storage.ts:3](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Decorator/storage.ts#L3)

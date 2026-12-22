@@ -4,7 +4,7 @@
 
 > **getObjectsCommon**\<`T`\>(`object`, ...`objects`): `Partial`\<`T`\>
 
-Defined in: [Object/getObjectsCommon.ts:35](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Object/getObjectsCommon.ts#L35)
+Defined in: [Object/getObjectsCommon.ts:37](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Object/getObjectsCommon.ts#L37)
 
 Extract key-value pairs common to all input objects.
 
@@ -12,6 +12,7 @@ A key-value pair is considered common when the key exists in every object
 and the value is strictly equal (===) across all objects.
 When all values for a key are plain objects, the function recurses to find
 the common subset. If the recursive result is empty, the key is excluded.
+Symbol keys are ignored.
 
 ## Type Parameters
 

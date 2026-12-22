@@ -6,7 +6,7 @@
 
 > **curry**\<`Result`\>(`function_`): () => `Result`
 
-Defined in: [Function/curry.ts:16](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Function/curry.ts#L16)
+Defined in: [Function/curry.ts:16](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Function/curry.ts#L16)
 
 Curries a function.
 
@@ -44,7 +44,7 @@ console.log(curriedAdd(1, 2, 3)); // Output: 6
 
 > **curry**\<`Argument1`, `Result`\>(`function_`): (`argument1`) => `Result`
 
-Defined in: [Function/curry.ts:17](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Function/curry.ts#L17)
+Defined in: [Function/curry.ts:17](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Function/curry.ts#L17)
 
 Curries a function.
 
@@ -86,7 +86,7 @@ console.log(curriedAdd(1, 2, 3)); // Output: 6
 
 > **curry**\<`Argument1`, `Argument2`, `Result`\>(`function_`): \{(`argument1`): (`argument2`) => `Result`; (`argument1`, `argument2`): `Result`; \}
 
-Defined in: [Function/curry.ts:20](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Function/curry.ts#L20)
+Defined in: [Function/curry.ts:20](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Function/curry.ts#L20)
 
 Curries a function.
 
@@ -132,7 +132,7 @@ console.log(curriedAdd(1, 2, 3)); // Output: 6
 
 > **curry**\<`Argument1`, `Argument2`, `Argument3`, `Result`\>(`function_`): \{(`argument1`): \{(`argument2`): (`argument3`) => `Result`; (`argument2`, `argument3`): `Result`; \}; (`argument1`, `argument2`): (`argument3`) => `Result`; (`argument1`, `argument2`, `argument3`): `Result`; \}
 
-Defined in: [Function/curry.ts:26](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Function/curry.ts#L26)
+Defined in: [Function/curry.ts:26](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Function/curry.ts#L26)
 
 Curries a function.
 
@@ -182,7 +182,7 @@ console.log(curriedAdd(1, 2, 3)); // Output: 6
 
 > **curry**\<`Argument1`, `Argument2`, `Argument3`, `Argument4`, `Result`\>(`function_`): \{(`argument1`): \{(`argument2`): \{(`argument3`): (`argument4`) => `Result`; (`argument3`, `argument4`): `Result`; \}; (`argument2`, `argument3`): (`argument4`) => `Result`; (`argument2`, `argument3`, `argument4`): `Result`; \}; (`argument1`, `argument2`): \{(`argument3`): (`argument4`) => `Result`; (`argument3`, `argument4`): `Result`; \}; (`argument1`, `argument2`, `argument3`): (`argument4`) => `Result`; (`argument1`, `argument2`, `argument3`, `argument4`): `Result`; \}
 
-Defined in: [Function/curry.ts:45](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Function/curry.ts#L45)
+Defined in: [Function/curry.ts:45](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Function/curry.ts#L45)
 
 Curries a function.
 
@@ -236,7 +236,7 @@ console.log(curriedAdd(1, 2, 3)); // Output: 6
 
 > **curry**\<`Argument1`, `Argument2`, `Argument3`, `Argument4`, `Argument5`, `Result`\>(`function_`): \{(`argument1`): \{(`argument2`): \{(`argument3`): \{(`argument4`): (`argument5`) => `Result`; (`argument4`, `argument5`): `Result`; \}; (`argument3`, `argument4`): (`argument5`) => `Result`; (`argument3`, `argument4`, `argument5`): `Result`; \}; (`argument2`, `argument3`): \{(`argument4`): (`argument5`) => `Result`; (`argument4`, `argument5`): `Result`; \}; (`argument2`, `argument3`, `argument4`): (`argument5`) => `Result`; (`argument2`, `argument3`, `argument4`, `argument5`): `Result`; \}; (`argument1`, `argument2`): \{(`argument3`): \{(`argument4`): (`argument5`) => `Result`; (`argument4`, `argument5`): `Result`; \}; (`argument3`, `argument4`): (`argument5`) => `Result`; (`argument3`, `argument4`, `argument5`): `Result`; \}; (`argument1`, `argument2`, `argument3`): \{(`argument4`): (`argument5`) => `Result`; (`argument4`, `argument5`): `Result`; \}; (`argument1`, `argument2`, `argument3`, `argument4`): (`argument5`) => `Result`; (`argument1`, `argument2`, `argument3`, `argument4`, `argument5`): `Result`; \}
 
-Defined in: [Function/curry.ts:87](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Function/curry.ts#L87)
+Defined in: [Function/curry.ts:87](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Function/curry.ts#L87)
 
 Curries a function.
 
@@ -294,7 +294,7 @@ console.log(curriedAdd(1, 2, 3)); // Output: 6
 
 > **curry**\<`Argument1`, `Argument2`, `Argument3`, `Argument4`, `Argument5`, `Argument6`, `Result`\>(`function_`): \{(`argument1`): \{(`argument2`): \{(`argument3`): \{(`argument4`): \{(`argument5`): (`argument6`) => `Result`; (`argument5`, `argument6`): `Result`; \}; (`argument4`, `argument5`): (`argument6`) => `Result`; (`argument4`, `argument5`, `argument6`): `Result`; \}; (`argument3`, `argument4`): \{(`argument5`): (`argument6`) => `Result`; (`argument5`, `argument6`): `Result`; \}; (`argument3`, `argument4`, `argument5`): (`argument6`) => `Result`; (`argument3`, `argument4`, `argument5`, `argument6`): `Result`; \}; (`argument2`, `argument3`): \{(`argument4`): \{(`argument5`): (`argument6`) => `Result`; (`argument5`, `argument6`): `Result`; \}; (`argument4`, `argument5`): (`argument6`) => `Result`; (`argument4`, `argument5`, `argument6`): `Result`; \}; (`argument2`, `argument3`, `argument4`): \{(`argument5`): (`argument6`) => `Result`; (`argument5`, `argument6`): `Result`; \}; (`argument2`, `argument3`, `argument4`, `argument5`): (`argument6`) => `Result`; (`argument2`, `argument3`, `argument4`, `argument5`, `argument6`): `Result`; \}; (`argument1`, `argument2`): \{(`argument3`): \{(`argument4`): \{(`argument5`): (`argument6`) => `Result`; (`argument5`, `argument6`): `Result`; \}; (`argument4`, `argument5`): (`argument6`) => `Result`; (`argument4`, `argument5`, `argument6`): `Result`; \}; (`argument3`, `argument4`): \{(`argument5`): (`argument6`) => `Result`; (`argument5`, `argument6`): `Result`; \}; (`argument3`, `argument4`, `argument5`): (`argument6`) => `Result`; (`argument3`, `argument4`, `argument5`, `argument6`): `Result`; \}; (`argument1`, `argument2`, `argument3`): \{(`argument4`): \{(`argument5`): (`argument6`) => `Result`; (`argument5`, `argument6`): `Result`; \}; (`argument4`, `argument5`): (`argument6`) => `Result`; (`argument4`, `argument5`, `argument6`): `Result`; \}; (`argument1`, `argument2`, `argument3`, `argument4`): \{(`argument5`): (`argument6`) => `Result`; (`argument5`, `argument6`): `Result`; \}; (`argument1`, `argument2`, `argument3`, `argument4`, `argument5`): (`argument6`) => `Result`; (`argument1`, `argument2`, `argument3`, `argument4`, `argument5`, `argument6`): `Result`; \}
 
-Defined in: [Function/curry.ts:182](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Function/curry.ts#L182)
+Defined in: [Function/curry.ts:182](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Function/curry.ts#L182)
 
 Curries a function.
 

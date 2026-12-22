@@ -4,7 +4,7 @@
 
 > **getObjectsDiff**\<`T`\>(`object`, ...`objects`): `Partial`\<`T`\>
 
-Defined in: [Object/getObjectsDiff.ts:37](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Object/getObjectsDiff.ts#L37)
+Defined in: [Object/getObjectsDiff.ts:37](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Object/getObjectsDiff.ts#L37)
 
 Extract key-value pairs that appear in exactly one input object.
 
@@ -13,7 +13,7 @@ exists in two or more objects. Only pairs unique to a single object are returned
 When all values for a key are plain objects, the function recurses to find
 the diff subset. If the recursive result is empty, the key is excluded.
 When multiple unique pairs share the same key (different values),
-the last value wins.
+the last value wins. Symbol keys are ignored.
 
 ## Type Parameters
 

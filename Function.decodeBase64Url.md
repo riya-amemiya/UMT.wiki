@@ -4,7 +4,7 @@
 
 > **decodeBase64Url**(`base64UrlString`): `string`
 
-Defined in: [String/decodeBase64Url.ts:11](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/String/decodeBase64Url.ts#L11)
+Defined in: [String/decodeBase64Url.ts:11](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/String/decodeBase64Url.ts#L11)
 
 Converts URL-safe Base64 (RFC 4648 section 5) to string.
 ASCII whitespace is ignored, as in fromBase64.

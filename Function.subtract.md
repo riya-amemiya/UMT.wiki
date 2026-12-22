@@ -4,7 +4,7 @@
 
 > **subtract**(...`numbers`): `number`
 
-Defined in: [Math/subtract.ts:24](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Math/subtract.ts#L24)
+Defined in: [Math/subtract.ts:25](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Math/subtract.ts#L25)
 
 Performs subtraction with arbitrary number of arguments without floating point errors
 
@@ -21,6 +21,10 @@ Array of numbers to subtract
 `number`
 
 The result of the subtraction
+
+## Throws
+
+If there are no arguments
 
 ## Examples
 
