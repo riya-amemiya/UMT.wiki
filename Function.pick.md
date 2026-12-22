@@ -4,7 +4,7 @@
 
 > **pick**\<`T`, `K`\>(`object`, ...`keys`): `Pick`\<`T`, `K`\>
 
-Defined in: [Object/pick.ts:26](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Object/pick.ts#L26)
+Defined in: [Object/pick.ts:26](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/Object/pick.ts#L26)
 
 Creates a new object with only the specified properties from the source object.
 

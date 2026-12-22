@@ -4,4 +4,4 @@
 
 > **UpToSevenHundredSixty** = `750` \| `751` \| `752` \| `753` \| `754` \| `755` \| `756` \| `757` \| `758` \| `759` \| `760`
 
-Defined in: [types/int/upToSevenHundredSixty.ts:1](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/types/int/upToSevenHundredSixty.ts#L1)
+Defined in: [types/int/upToSevenHundredSixty.ts:1](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/types/int/upToSevenHundredSixty.ts#L1)

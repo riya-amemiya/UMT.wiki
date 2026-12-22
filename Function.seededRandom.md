@@ -4,7 +4,7 @@
 
 > **seededRandom**(`seed`): () => `number`
 
-Defined in: [Random/seededRandom.ts:24](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Random/seededRandom.ts#L24)
+Defined in: [Random/seededRandom.ts:24](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/Random/seededRandom.ts#L24)
 
 Returns a deterministic PRNG seeded from a number or string. Each call
 produces a float in `[0, 1)` from the same xoshiro256** stream.

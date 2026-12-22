@@ -4,7 +4,7 @@
 
 > **instanceOf**\<`T`\>(`classConstructor`, `message?`): ((`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`T`\>) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`T`, `T`\>
 
-Defined in: [Validate/instanceof/core.ts:26](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Validate/instanceof/core.ts#L26)
+Defined in: [Validate/instanceof/core.ts:26](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/Validate/instanceof/core.ts#L26)
 
 Creates a validator that checks whether a value is an instance of the given
 constructor. Subclasses of the constructor satisfy the validator, matching

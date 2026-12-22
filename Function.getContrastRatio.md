@@ -4,7 +4,7 @@
 
 > **getContrastRatio**(`color1`, `color2`): `number`
 
-Defined in: [Color/getContrastRatio.ts:10](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Color/getContrastRatio.ts#L10)
+Defined in: [Color/getContrastRatio.ts:10](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/Color/getContrastRatio.ts#L10)
 
 Calculate the WCAG 2.1 contrast ratio between two RGBA colors
 

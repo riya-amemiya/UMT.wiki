@@ -4,10 +4,11 @@
 
 > **startOf**(`date`, `unit`): `Date`
 
-Defined in: [Date/startOf.ts:15](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Date/startOf.ts#L15)
+Defined in: [Date/startOf.ts:34](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/Date/startOf.ts#L34)
 
 Returns a new Date set to the start of the given unit.
 Week start is Sunday (day 0).
+An hour that occurs twice when a clock is turned back counts as two hours.
 
 ## Parameters
 

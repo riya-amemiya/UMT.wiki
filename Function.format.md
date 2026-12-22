@@ -4,7 +4,7 @@
 
 > **format**(`date`, `formatString?`): `string`
 
-Defined in: [Date/format.ts:36](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Date/format.ts#L36)
+Defined in: [Date/format.ts:39](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/Date/format.ts#L39)
 
 Converts a date to a string according to the specified format pattern.
 
@@ -36,8 +36,8 @@ format(new Date('2025-04-04T15:30:00'), 'HH:mm') // Returns "15:30"
 format(new Date('2025-04-04'), 'MM/DD/YYYY') // Returns "04/04/2025"
 
 Available format tokens:
-- YYYY: Full year (e.g., 2025)
-- YY: Short year (e.g., 25)
+- YYYY: Full year with at least four digits (e.g., 2025, 0005, -0005)
+- YY: Last two digits of the year (e.g., 25, 05), without a sign
 - MM: Month with leading zero (01-12)
 - M: Month without leading zero (1-12)
 - DD: Day with leading zero (01-31)
@@ -56,4 +56,7 @@ Available format tokens:
 - a: am/pm
 - Z: Timezone offset (+09:00)
 - ZZ: Timezone offset without colon (+0900)
+
+A longer run is split from the left into the longest tokens, as in `parseDate`:
+"dd" is "d" twice. A letter that is left over, such as a single "Y", is copied.
 ```

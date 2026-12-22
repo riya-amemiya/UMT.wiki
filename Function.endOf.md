@@ -4,10 +4,11 @@
 
 > **endOf**(`date`, `unit`): `Date`
 
-Defined in: [Date/endOf.ts:14](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Date/endOf.ts#L14)
+Defined in: [Date/endOf.ts:40](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/Date/endOf.ts#L40)
 
 Returns a new Date set to the end of the given unit.
 Week ends on Saturday at 23:59:59.999.
+An hour that occurs twice when a clock is turned back counts as two hours.
 
 ## Parameters
 

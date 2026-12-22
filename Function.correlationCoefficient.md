@@ -4,7 +4,7 @@
 
 > **correlationCoefficient**(`x`, `y`): `number`
 
-Defined in: [Math/correlationCoefficient.ts:13](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Math/correlationCoefficient.ts#L13)
+Defined in: [Math/correlationCoefficient.ts:13](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/Math/correlationCoefficient.ts#L13)
 
 Calculate the Pearson correlation coefficient between two arrays
 

@@ -4,7 +4,7 @@
 
 > **BinaryNot**\<`X`\> = [`BinaryNotParser`](../wiki/TypeAlias.BinaryNotParser)\<`X`\>
 
-Defined in: [types/logic/binaryNot.ts:2](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/types/logic/binaryNot.ts#L2)
+Defined in: [types/logic/binaryNot.ts:2](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/types/logic/binaryNot.ts#L2)
 
 ## Type Parameters
 

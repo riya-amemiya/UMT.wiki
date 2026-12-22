@@ -4,10 +4,11 @@
 
 > **fromUnix**(`value`, `unit?`): `Date`
 
-Defined in: [Date/fromUnix.ts:14](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Date/fromUnix.ts#L14)
+Defined in: [Date/fromUnix.ts:16](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/Date/fromUnix.ts#L16)
 
 Creates a Date from a Unix timestamp.
-Default unit is seconds.
+Default unit is seconds. A timestamp between two milliseconds is rounded to the
+nearest one.
 
 ## Parameters
 
@@ -19,7 +20,7 @@ Timestamp value
 
 ### unit?
 
-[`UnixTimeUnit`](../wiki/TypeAlias.UnixTimeUnit) = `"s"`
+[`UnixTimeUnit`](../wiki/TypeAlias.UnixTimeUnit)
 
 Seconds or milliseconds
 
@@ -33,5 +34,6 @@ Date for the given epoch offset
 
 ```ts
 fromUnix(0).getTime(); // 0
+fromUnix(1.001).getTime(); // 1001
 fromUnix(1_700_000_000_123, "ms").getTime(); // 1700000000123
 ```

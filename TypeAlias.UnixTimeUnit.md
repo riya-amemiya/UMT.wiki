@@ -4,7 +4,7 @@
 
 > **UnixTimeUnit** = `"s"` \| `"ms"`
 
-Defined in: [Date/unixTimeUnit.ts:6](https://github.com/riya-amemiya/UMT/blob/9fd97def257a61ae244a6e1c885ed12a538e135e/package/main/src/Date/unixTimeUnit.ts#L6)
+Defined in: [Date/unixTimeUnit.ts:6](https://github.com/riya-amemiya/UMT/blob/be7c210153e438719fc00317882b868a426e7e86/package/main/src/Date/unixTimeUnit.ts#L6)
 
 Unit for Unix timestamp conversion.
 - s: seconds since epoch
