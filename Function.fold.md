@@ -4,7 +4,7 @@
 
 > **fold**\<`T`, `U`\>(`reducer`, `initialValue`): (`array`) => `U`
 
-Defined in: [Pipe/fold.ts:10](https://github.com/riya-amemiya/UMT/blob/4c10b4bf4c36997963d6579b4408783a9127b5b9/package/main/src/Pipe/fold.ts#L10)
+Defined in: [Pipe/fold.ts:10](https://github.com/riya-amemiya/UMT/blob/12350fb7e2fc20398d8e22256a4348bb0d73a328/package/main/src/Pipe/fold.ts#L10)
 
 Creates a pipe operator that reduces an array to a single value
 
