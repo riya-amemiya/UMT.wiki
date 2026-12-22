@@ -4,7 +4,7 @@
 
 > **every**\<`T`\>(...`predicates`): (...`arguments_`) => `boolean`
 
-Defined in: [Predicate/every.ts:15](https://github.com/riya-amemiya/UMT/blob/12350fb7e2fc20398d8e22256a4348bb0d73a328/package/main/src/Predicate/every.ts#L15)
+Defined in: [Predicate/every.ts:15](https://github.com/riya-amemiya/UMT/blob/9e8b6838542f4852278faff0b6b881cfca56a5a0/package/main/src/Predicate/every.ts#L15)
 
 Creates a predicate that returns true only when all given
 predicates return true, using short-circuit evaluation

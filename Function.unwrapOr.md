@@ -4,7 +4,7 @@
 
 > **unwrapOr**\<`V`, `E`, `D`\>(`result`, `defaultValue`): `V` \| `D`
 
-Defined in: [Error/unwrapOr.ts:22](https://github.com/riya-amemiya/UMT/blob/12350fb7e2fc20398d8e22256a4348bb0d73a328/package/main/src/Error/unwrapOr.ts#L22)
+Defined in: [Error/unwrapOr.ts:22](https://github.com/riya-amemiya/UMT/blob/9e8b6838542f4852278faff0b6b881cfca56a5a0/package/main/src/Error/unwrapOr.ts#L22)
 
 Extracts the value from a successful Result, or returns the provided
 default value if the Result is an error.

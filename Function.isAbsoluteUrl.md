@@ -4,7 +4,7 @@
 
 > **isAbsoluteUrl**(`url`): `boolean`
 
-Defined in: [URL/isAbsoluteUrl.ts:20](https://github.com/riya-amemiya/UMT/blob/12350fb7e2fc20398d8e22256a4348bb0d73a328/package/main/src/URL/isAbsoluteUrl.ts#L20)
+Defined in: [URL/isAbsoluteUrl.ts:20](https://github.com/riya-amemiya/UMT/blob/9e8b6838542f4852278faff0b6b881cfca56a5a0/package/main/src/URL/isAbsoluteUrl.ts#L20)
 
 Checks whether a URL string is absolute (RFC 3986).
 
