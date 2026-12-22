@@ -4,7 +4,7 @@
 
 > **randomString**(`size?`, `char?`): `string`
 
-Defined in: [String/randomString.ts:7](https://github.com/riya-amemiya/UMT/blob/bd76b643d2ba83e23b351aaffc553880cf1ac464/package/main/src/String/randomString.ts#L7)
+Defined in: [String/randomString.ts:7](https://github.com/riya-amemiya/UMT/blob/36d3ceeaa57fdc61e4dc483db871e6f49fe6ce24/package/main/src/String/randomString.ts#L7)
 
 Generates a random string.
 
@@ -14,7 +14,7 @@ Generates a random string.
 
 `number` = `8`
 
-Length of the random string
+Length of the random string, a fraction is dropped
 
 ### char?
 

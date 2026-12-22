@@ -6,7 +6,7 @@
 
 > **formatString**(`template`, `data?`, `options?`): `string`
 
-Defined in: [String/formatString/index.ts:102](https://github.com/riya-amemiya/UMT/blob/bd76b643d2ba83e23b351aaffc553880cf1ac464/package/main/src/String/formatString/index.ts#L102)
+Defined in: [String/formatString/index.ts:107](https://github.com/riya-amemiya/UMT/blob/36d3ceeaa57fdc61e4dc483db871e6f49fe6ce24/package/main/src/String/formatString/index.ts#L107)
 
 Replaces placeholders in a template string with specified values.
 
@@ -33,11 +33,16 @@ Built-in formatters:
 - `upper` - Convert to uppercase
 - `lower` - Convert to lowercase
 - `currency(locale?, currency?)` - Format as currency (e.g., `{price:currency(ja-JP,JPY)}`)
-- `date(locale?, format?)` - Format dates (format: short|medium|long|full|iso|time)
+- `date(locale?, format?)` - Format dates (format: short|medium|long|full|iso|time).
+  short, medium, long and full are the `dateStyle` of `Intl.DateTimeFormat`;
+  without a format the default date of the locale is used
 - `time(locale?)` - Format time
 - `number(locale?, minFraction?, maxFraction?)` - Format numbers
 - `plural(singular, plural)` - Pluralization (e.g., `{count:plural(item,items)}`)
 - `pad(length, char?)` - Pad string/number (e.g., `{id:pad(4,0)}`)
+
+Arguments are trimmed. Quote one to keep its spaces or to pass an empty string:
+`{count:plural(" item"," items")}`, `item{count:plural("",s)}`
 
 ### Escape Sequences
 Use double braces to escape: `{{name}}` renders as literal `{name}`
@@ -128,7 +133,7 @@ formatString("Literal {{name}} and value {name}", { name: "Alice" });
 
 > **formatString**(`template`, ...`values`): `string`
 
-Defined in: [String/formatString/index.ts:107](https://github.com/riya-amemiya/UMT/blob/bd76b643d2ba83e23b351aaffc553880cf1ac464/package/main/src/String/formatString/index.ts#L107)
+Defined in: [String/formatString/index.ts:112](https://github.com/riya-amemiya/UMT/blob/36d3ceeaa57fdc61e4dc483db871e6f49fe6ce24/package/main/src/String/formatString/index.ts#L112)
 
 Replaces placeholders in a template string with specified values.
 
@@ -155,11 +160,16 @@ Built-in formatters:
 - `upper` - Convert to uppercase
 - `lower` - Convert to lowercase
 - `currency(locale?, currency?)` - Format as currency (e.g., `{price:currency(ja-JP,JPY)}`)
-- `date(locale?, format?)` - Format dates (format: short|medium|long|full|iso|time)
+- `date(locale?, format?)` - Format dates (format: short|medium|long|full|iso|time).
+  short, medium, long and full are the `dateStyle` of `Intl.DateTimeFormat`;
+  without a format the default date of the locale is used
 - `time(locale?)` - Format time
 - `number(locale?, minFraction?, maxFraction?)` - Format numbers
 - `plural(singular, plural)` - Pluralization (e.g., `{count:plural(item,items)}`)
 - `pad(length, char?)` - Pad string/number (e.g., `{id:pad(4,0)}`)
+
+Arguments are trimmed. Quote one to keep its spaces or to pass an empty string:
+`{count:plural(" item"," items")}`, `item{count:plural("",s)}`
 
 ### Escape Sequences
 Use double braces to escape: `{{name}}` renders as literal `{name}`

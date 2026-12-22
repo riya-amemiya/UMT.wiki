@@ -4,7 +4,7 @@
 
 > **longToIp**(`long`): `string`
 
-Defined in: [IP/longToIp.ts:6](https://github.com/riya-amemiya/UMT/blob/bd76b643d2ba83e23b351aaffc553880cf1ac464/package/main/src/IP/longToIp.ts#L6)
+Defined in: [IP/longToIp.ts:6](https://github.com/riya-amemiya/UMT/blob/36d3ceeaa57fdc61e4dc483db871e6f49fe6ce24/package/main/src/IP/longToIp.ts#L6)
 
 Converts a 32-bit number to an IPv4 address
 

@@ -4,10 +4,12 @@
 
 > **words**(`string_`, `pattern?`): `string`[]
 
-Defined in: [String/words.ts:12](https://github.com/riya-amemiya/UMT/blob/bd76b643d2ba83e23b351aaffc553880cf1ac464/package/main/src/String/words.ts#L12)
+Defined in: [String/words.ts:15](https://github.com/riya-amemiya/UMT/blob/36d3ceeaa57fdc61e4dc483db871e6f49fe6ce24/package/main/src/String/words.ts#L15)
 
 Splits a string into words on case boundaries and non-alphanumeric separators.
 Uses Unicode property escapes so CJK and other letters are preserved.
+Combining marks belong to the letter or number before them, so composed and
+decomposed text (NFC and NFD) is split alike.
 
 ## Parameters
 
@@ -34,4 +36,5 @@ Array of words
 ```ts
 words("helloWorld foo-bar"); // ["hello", "World", "foo", "bar"]
 words("XMLHttpRequest"); // ["XML", "Http", "Request"]
+words("cafe\u0301Bar"); // ["cafe\u0301", "Bar"]
 ```
