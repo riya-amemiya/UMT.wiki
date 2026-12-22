@@ -4,7 +4,7 @@
 
 > **isValidIp**(`ip`): `boolean`
 
-Defined in: [IP/isValidIp.ts:12](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/IP/isValidIp.ts#L12)
+Defined in: [IP/isValidIp.ts:12](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/IP/isValidIp.ts#L12)
 
 Checks whether a string is a valid IPv4 address in dotted-quad notation
 

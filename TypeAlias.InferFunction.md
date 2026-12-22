@@ -4,7 +4,7 @@
 
 > **InferFunction**\<`Inputs`, `Output`\> = (...`arguments_`) => [`InferOutput`](../wiki/TypeAlias.InferOutput)\<`Output`\>
 
-Defined in: [Validate/function/core.ts:60](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Validate/function/core.ts#L60)
+Defined in: [Validate/function/core.ts:60](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Validate/function/core.ts#L60)
 
 Inferred function signature from a `FunctionSchema`. Used by callers via
 `SchemaToInterface` and as the return type of `implement()`.

@@ -4,7 +4,7 @@
 
 > **sum**(`x`): `number`
 
-Defined in: [Array/sum.ts:30](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Array/sum.ts#L30)
+Defined in: [Array/sum.ts:30](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Array/sum.ts#L30)
 
 Returns the sum of an array of numbers
 Adds the decimal values of the numbers exactly and rounds the result once.

@@ -4,7 +4,7 @@
 
 > **UnwrapOptional**\<`V`\> = `V` *extends* [`OptionalValidator`](../wiki/TypeAlias.OptionalValidator)\<infer Inner, infer R\> ? (`value`) => [`WithoutUndefinedReturn`](../wiki/TypeAlias.WithoutUndefinedReturn)\<`R`\> : `V` *extends* [`NullableValidator`](../wiki/TypeAlias.NullableValidator)\<infer Inner, infer R\> ? [`UndefinedReturn`](../wiki/Interface.UndefinedReturn) *extends* `R` ? [`NullableValidator`](../wiki/TypeAlias.NullableValidator)\<[`WithoutUndefinedInput`](../wiki/TypeAlias.WithoutUndefinedInput)\<`Inner`, `R`\>, [`WithoutUndefinedReturn`](../wiki/TypeAlias.WithoutUndefinedReturn)\<`R`\>\> : `V` : `V`
 
-Defined in: [Validate/object/required.ts:36](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Validate/object/required.ts#L36)
+Defined in: [Validate/object/required.ts:36](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Validate/object/required.ts#L36)
 
 ## Type Parameters
 

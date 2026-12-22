@@ -4,7 +4,7 @@
 
 > **birthday**\<`T`\>(`year`, `mon`, `day`, `timeDifference?`): `number`
 
-Defined in: [Date/birthday.ts:14](https://github.com/riya-amemiya/UMT/blob/a985209b9f4c455166ed560610280ddb47822cfb/package/main/src/Date/birthday.ts#L14)
+Defined in: [Date/birthday.ts:14](https://github.com/riya-amemiya/UMT/blob/2a916a624edeb38da41102a19d4923a3be67bfad/package/main/src/Date/birthday.ts#L14)
 
 Calculate age based on birthdate
 
