@@ -4,7 +4,7 @@
 
 > **nowSimple**(`timeDifference?`): `Date`
 
-Defined in: [Simple/Date/nowSimple.ts:12](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/Simple/Date/nowSimple.ts#L12)
+Defined in: [Simple/Date/nowSimple.ts:12](https://github.com/riya-amemiya/UMT/blob/5c3c1c72f017b68d1682f61639cafd77d8f75e2e/package/main/src/Simple/Date/nowSimple.ts#L12)
 
 Get current date and time
 

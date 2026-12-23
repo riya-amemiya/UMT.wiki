@@ -4,7 +4,7 @@
 
 > **defer**\<`T`\>(): [`Deferred`](../wiki/Interface.Deferred)\<`T`\>
 
-Defined in: [Async/defer.ts:19](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/Async/defer.ts#L19)
+Defined in: [Async/defer.ts:19](https://github.com/riya-amemiya/UMT/blob/5c3c1c72f017b68d1682f61639cafd77d8f75e2e/package/main/src/Async/defer.ts#L19)
 
 Creates a deferred promise whose resolve and reject can be
 called externally

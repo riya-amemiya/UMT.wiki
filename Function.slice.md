@@ -4,7 +4,7 @@
 
 > **slice**(`start?`, `end?`): \<`T`\>(`array`) => `T`[]
 
-Defined in: [Pipe/slice.ts:11](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/Pipe/slice.ts#L11)
+Defined in: [Pipe/slice.ts:11](https://github.com/riya-amemiya/UMT/blob/5c3c1c72f017b68d1682f61639cafd77d8f75e2e/package/main/src/Pipe/slice.ts#L11)
 
 Creates a pipe operator that returns a section of an array
 

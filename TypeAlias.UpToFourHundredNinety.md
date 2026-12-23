@@ -4,4 +4,4 @@
 
 > **UpToFourHundredNinety** = `480` \| `481` \| `482` \| `483` \| `484` \| `485` \| `486` \| `487` \| `488` \| `489` \| `490`
 
-Defined in: [types/int/upToFourHundredNinety.ts:1](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/types/int/upToFourHundredNinety.ts#L1)
+Defined in: [types/int/upToFourHundredNinety.ts:1](https://github.com/riya-amemiya/UMT/blob/5c3c1c72f017b68d1682f61639cafd77d8f75e2e/package/main/src/types/int/upToFourHundredNinety.ts#L1)

@@ -4,7 +4,7 @@
 
 > **sliding**\<`T`\>(`array`, `size`, `step?`): `T`[][]
 
-Defined in: [Array/sliding.ts:10](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/Array/sliding.ts#L10)
+Defined in: [Array/sliding.ts:10](https://github.com/riya-amemiya/UMT/blob/5c3c1c72f017b68d1682f61639cafd77d8f75e2e/package/main/src/Array/sliding.ts#L10)
 
 Returns overlapping windows of a fixed size from an array
 

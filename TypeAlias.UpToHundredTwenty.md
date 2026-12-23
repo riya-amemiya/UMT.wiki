@@ -4,4 +4,4 @@
 
 > **UpToHundredTwenty** = `110` \| `111` \| `112` \| `113` \| `114` \| `115` \| `116` \| `117` \| `118` \| `119` \| `120`
 
-Defined in: [types/int/upToHundredTwenty.ts:1](https://github.com/riya-amemiya/UMT/blob/4ee74acd002409b7eafddddd8bbd0a4a6b772434/package/main/src/types/int/upToHundredTwenty.ts#L1)
+Defined in: [types/int/upToHundredTwenty.ts:1](https://github.com/riya-amemiya/UMT/blob/5c3c1c72f017b68d1682f61639cafd77d8f75e2e/package/main/src/types/int/upToHundredTwenty.ts#L1)
