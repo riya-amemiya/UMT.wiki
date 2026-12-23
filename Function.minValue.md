@@ -4,7 +4,7 @@
 
 > **minValue**(`minValue`, `message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`number`\>
 
-Defined in: [Validate/number/minValue.ts:14](https://github.com/riya-amemiya/UMT/blob/5c3c1c72f017b68d1682f61639cafd77d8f75e2e/package/main/src/Validate/number/minValue.ts#L14)
+Defined in: [Validate/number/minValue.ts:14](https://github.com/riya-amemiya/UMT/blob/d614934f3d63bdb939d7fb2c87b4bd7540a40771/package/main/src/Validate/number/minValue.ts#L14)
 
 Creates a validator for checking if a number is greater than or equal to a minimum value
 

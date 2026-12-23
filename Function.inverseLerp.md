@@ -4,7 +4,7 @@
 
 > **inverseLerp**(`start`, `end`, `value`): `number`
 
-Defined in: [Math/inverseLerp.ts:11](https://github.com/riya-amemiya/UMT/blob/5c3c1c72f017b68d1682f61639cafd77d8f75e2e/package/main/src/Math/inverseLerp.ts#L11)
+Defined in: [Math/inverseLerp.ts:11](https://github.com/riya-amemiya/UMT/blob/d614934f3d63bdb939d7fb2c87b4bd7540a40771/package/main/src/Math/inverseLerp.ts#L11)
 
 Calculates the interpolation factor of a value between two values
 

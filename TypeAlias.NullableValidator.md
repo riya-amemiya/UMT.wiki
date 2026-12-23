@@ -4,7 +4,7 @@
 
 > **NullableValidator**\<`T`, `R`\> = ((`value`) => `R` \| [`NullReturn`](../wiki/Interface.NullReturn)) & `object`
 
-Defined in: [Validate/object/nullable.ts:18](https://github.com/riya-amemiya/UMT/blob/5c3c1c72f017b68d1682f61639cafd77d8f75e2e/package/main/src/Validate/object/nullable.ts#L18)
+Defined in: [Validate/object/nullable.ts:18](https://github.com/riya-amemiya/UMT/blob/d614934f3d63bdb939d7fb2c87b4bd7540a40771/package/main/src/Validate/object/nullable.ts#L18)
 
 Nullable validator augmented with a reference to the wrapped validator,
 used by `required()` to reach optional layers below the nullable one
