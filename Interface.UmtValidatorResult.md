@@ -2,7 +2,7 @@
 
 # Interface: UmtValidatorResult
 
-Defined in: [Validate/standardSchema.ts:126](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/Validate/standardSchema.ts#L126)
+Defined in: [Validate/standardSchema.ts:126](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/Validate/standardSchema.ts#L126)
 
 Minimal shape of UMT validator results consumed by `attachStandard`.
 
@@ -12,7 +12,7 @@ Minimal shape of UMT validator results consumed by `attachStandard`.
 
 > **message**: `string`
 
-Defined in: [Validate/standardSchema.ts:128](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/Validate/standardSchema.ts#L128)
+Defined in: [Validate/standardSchema.ts:128](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/Validate/standardSchema.ts#L128)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [Validate/standardSchema.ts:128](https://github.com/riya-amemiya/UMT
 
 > **type**: `unknown`
 
-Defined in: [Validate/standardSchema.ts:129](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/Validate/standardSchema.ts#L129)
+Defined in: [Validate/standardSchema.ts:129](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/Validate/standardSchema.ts#L129)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [Validate/standardSchema.ts:129](https://github.com/riya-amemiya/UMT
 
 > **validate**: `boolean`
 
-Defined in: [Validate/standardSchema.ts:127](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/Validate/standardSchema.ts#L127)
+Defined in: [Validate/standardSchema.ts:127](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/Validate/standardSchema.ts#L127)

@@ -4,7 +4,7 @@
 
 > **indent**(`string_`, `count`, `char?`): `string`
 
-Defined in: [String/indent.ts:13](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/String/indent.ts#L13)
+Defined in: [String/indent.ts:13](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/String/indent.ts#L13)
 
 Prefixes every non-empty line with count repetitions of char.
 Empty lines are left untouched, which makes this the inverse of dedent.

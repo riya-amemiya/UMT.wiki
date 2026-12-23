@@ -4,7 +4,7 @@
 
 > **isLeapYear**(`year`): `boolean`
 
-Defined in: [Date/isLeapYear.ts:11](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/Date/isLeapYear.ts#L11)
+Defined in: [Date/isLeapYear.ts:11](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/Date/isLeapYear.ts#L11)
 
 Determine if a given year is a leap year
 
