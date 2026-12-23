@@ -2,7 +2,7 @@
 
 # Interface: UndefinedReturn
 
-Defined in: [Validate/object/optional.ts:6](https://github.com/riya-amemiya/UMT/blob/d614934f3d63bdb939d7fb2c87b4bd7540a40771/package/main/src/Validate/object/optional.ts#L6)
+Defined in: [Validate/object/optional.ts:6](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/Validate/object/optional.ts#L6)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [Validate/object/optional.ts:6](https://github.com/riya-amemiya/UMT/
 
 > **message**: `string`
 
-Defined in: [Validate/object/optional.ts:8](https://github.com/riya-amemiya/UMT/blob/d614934f3d63bdb939d7fb2c87b4bd7540a40771/package/main/src/Validate/object/optional.ts#L8)
+Defined in: [Validate/object/optional.ts:8](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/Validate/object/optional.ts#L8)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [Validate/object/optional.ts:8](https://github.com/riya-amemiya/UMT/
 
 > **type**: `"undefined"`
 
-Defined in: [Validate/object/optional.ts:9](https://github.com/riya-amemiya/UMT/blob/d614934f3d63bdb939d7fb2c87b4bd7540a40771/package/main/src/Validate/object/optional.ts#L9)
+Defined in: [Validate/object/optional.ts:9](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/Validate/object/optional.ts#L9)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [Validate/object/optional.ts:9](https://github.com/riya-amemiya/UMT/
 
 > **validate**: `boolean`
 
-Defined in: [Validate/object/optional.ts:7](https://github.com/riya-amemiya/UMT/blob/d614934f3d63bdb939d7fb2c87b4bd7540a40771/package/main/src/Validate/object/optional.ts#L7)
+Defined in: [Validate/object/optional.ts:7](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/Validate/object/optional.ts#L7)

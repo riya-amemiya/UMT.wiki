@@ -4,7 +4,7 @@
 
 > **sortBy**\<`T`\>(`array`, ...`selectors`): `T`[]
 
-Defined in: [Array/sortBy.ts:17](https://github.com/riya-amemiya/UMT/blob/d614934f3d63bdb939d7fb2c87b4bd7540a40771/package/main/src/Array/sortBy.ts#L17)
+Defined in: [Array/sortBy.ts:17](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/Array/sortBy.ts#L17)
 
 Sorts an array by one or more key selectors with a stable TimSort
 Each selector is called once per element. Later selectors break ties left by

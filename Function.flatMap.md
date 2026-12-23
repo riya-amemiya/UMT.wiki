@@ -4,7 +4,7 @@
 
 > **flatMap**\<`T`, `U`\>(`function_`): (`array`) => `U`[]
 
-Defined in: [Pipe/flatMap.ts:9](https://github.com/riya-amemiya/UMT/blob/d614934f3d63bdb939d7fb2c87b4bd7540a40771/package/main/src/Pipe/flatMap.ts#L9)
+Defined in: [Pipe/flatMap.ts:9](https://github.com/riya-amemiya/UMT/blob/ffc0a29c628aafa57f3be177f601e1084928fabf/package/main/src/Pipe/flatMap.ts#L9)
 
 Creates a pipe operator that maps each array element and flattens the result by one level
 
