@@ -2,7 +2,7 @@
 
 # Interface: WeightedItem\<T\>
 
-Defined in: [Random/weightedChoice.ts:1](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/Random/weightedChoice.ts#L1)
+Defined in: [Random/weightedChoice.ts:1](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Random/weightedChoice.ts#L1)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [Random/weightedChoice.ts:1](https://github.com/riya-amemiya/UMT/blo
 
 > **value**: `T`
 
-Defined in: [Random/weightedChoice.ts:2](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/Random/weightedChoice.ts#L2)
+Defined in: [Random/weightedChoice.ts:2](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Random/weightedChoice.ts#L2)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [Random/weightedChoice.ts:2](https://github.com/riya-amemiya/UMT/blo
 
 > **weight**: `number`
 
-Defined in: [Random/weightedChoice.ts:3](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/Random/weightedChoice.ts#L3)
+Defined in: [Random/weightedChoice.ts:3](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Random/weightedChoice.ts#L3)

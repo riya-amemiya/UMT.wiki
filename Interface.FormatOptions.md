@@ -2,7 +2,7 @@
 
 # Interface: FormatOptions
 
-Defined in: [types/string/formatString/formatOptions.ts:19](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/types/string/formatString/formatOptions.ts#L19)
+Defined in: [types/string/formatString/formatOptions.ts:19](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/types/string/formatString/formatOptions.ts#L19)
 
 Configuration options for formatString.
 
@@ -25,7 +25,7 @@ formatString("{text:reverse} {text:shout}", { text: "hello" }, options);
 
 > `optional` **formatters?**: `Record`\<`string`, [`Formatter`](../wiki/TypeAlias.Formatter)\>
 
-Defined in: [types/string/formatString/formatOptions.ts:20](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/types/string/formatString/formatOptions.ts#L20)
+Defined in: [types/string/formatString/formatOptions.ts:20](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/types/string/formatString/formatOptions.ts#L20)
 
 Custom formatter functions to extend or override built-in formatters
 
@@ -35,6 +35,6 @@ Custom formatter functions to extend or override built-in formatters
 
 > `optional` **locale?**: `string`
 
-Defined in: [types/string/formatString/formatOptions.ts:21](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/types/string/formatString/formatOptions.ts#L21)
+Defined in: [types/string/formatString/formatOptions.ts:21](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/types/string/formatString/formatOptions.ts#L21)
 
 Default locale for built-in formatters (currently unused but reserved)

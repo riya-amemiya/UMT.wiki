@@ -4,7 +4,7 @@
 
 > **between**(`min`, `max`, `message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`number`\>
 
-Defined in: [Validate/number/between.ts:15](https://github.com/riya-amemiya/UMT/blob/12f66a66ea662a2ae6f6898829e02103b5bd3223/package/main/src/Validate/number/between.ts#L15)
+Defined in: [Validate/number/between.ts:15](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Validate/number/between.ts#L15)
 
 Creates a validator for checking if a number is greater than or equal to a minimum value and less than or equal to a maximum value
 
