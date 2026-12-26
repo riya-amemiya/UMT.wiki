@@ -4,7 +4,7 @@
 
 > **validateInstance**\<`T`\>(`instance`): [`Result`](../wiki/TypeAlias.Result)\<`T`, [`ValidationIssue`](../wiki/Interface.ValidationIssue)[]\>
 
-Defined in: [Decorator/validateInstance.ts:33](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Decorator/validateInstance.ts#L33)
+Defined in: [Decorator/validateInstance.ts:33](https://github.com/riya-amemiya/UMT/blob/f150f1944cbb36a1d3715d115114023c64a2bb22/package/main/src/Decorator/validateInstance.ts#L33)
 
 Validates every decorated field of an instance and aggregates the failures.
 Reads the rules registered by the field decorators along the prototype

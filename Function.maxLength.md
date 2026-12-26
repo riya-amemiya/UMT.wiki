@@ -4,7 +4,7 @@
 
 > **maxLength**(`maxLength`, `message?`): [`ValidateReturnType`](../wiki/Interface.ValidateReturnType)\<`string`\>
 
-Defined in: [Validate/string/maxLength.ts:14](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Validate/string/maxLength.ts#L14)
+Defined in: [Validate/string/maxLength.ts:14](https://github.com/riya-amemiya/UMT/blob/f150f1944cbb36a1d3715d115114023c64a2bb22/package/main/src/Validate/string/maxLength.ts#L14)
 
 Creates a validator for checking if a string's length is less than or equal to a maximum value
 

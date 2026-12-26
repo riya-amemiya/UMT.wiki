@@ -4,7 +4,7 @@
 
 > **Validatable**\<`T`\>(`base`): `T`
 
-Defined in: [Decorator/Validatable.ts:28](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Decorator/Validatable.ts#L28)
+Defined in: [Decorator/Validatable.ts:28](https://github.com/riya-amemiya/UMT/blob/f150f1944cbb36a1d3715d115114023c64a2bb22/package/main/src/Decorator/Validatable.ts#L28)
 
 Class decorator that validates every decorated field when an instance is
 constructed. Throws an Error joining all failure messages when validation

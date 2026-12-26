@@ -4,7 +4,7 @@
 
 > **file**(`message?`): ((`value`) => [`ValidateCoreReturnType`](../wiki/Interface.ValidateCoreReturnType)\<`File`\>) & [`StandardSchemaV1`](../wiki/Interface.StandardSchemaV1)\<`File`, `File`\>
 
-Defined in: [Validate/file/core.ts:18](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Validate/file/core.ts#L18)
+Defined in: [Validate/file/core.ts:18](https://github.com/riya-amemiya/UMT/blob/f150f1944cbb36a1d3715d115114023c64a2bb22/package/main/src/Validate/file/core.ts#L18)
 
 Creates a validator that checks whether a value is a `File` or any other
 `Blob`. Every value is rejected in runtimes without `Blob`.

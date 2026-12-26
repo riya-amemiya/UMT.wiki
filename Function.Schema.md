@@ -4,7 +4,7 @@
 
 > **Schema**\<`Output`\>(`validator`): (`target`, `propertyKey`) => `void`
 
-Defined in: [Decorator/Schema.ts:21](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Decorator/Schema.ts#L21)
+Defined in: [Decorator/Schema.ts:21](https://github.com/riya-amemiya/UMT/blob/f150f1944cbb36a1d3715d115114023c64a2bb22/package/main/src/Decorator/Schema.ts#L21)
 
 Property decorator factory that validates a field against any Standard
 Schema V1 validator, including every UMT validator (`number()`,

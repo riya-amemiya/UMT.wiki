@@ -4,7 +4,7 @@
 
 > **encodeHex**(`input`): `string`
 
-Defined in: [Crypto/encodeHex.ts:11](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Crypto/encodeHex.ts#L11)
+Defined in: [Crypto/encodeHex.ts:11](https://github.com/riya-amemiya/UMT/blob/f150f1944cbb36a1d3715d115114023c64a2bb22/package/main/src/Crypto/encodeHex.ts#L11)
 
 Encodes a string or Uint8Array to lowercase hexadecimal
 

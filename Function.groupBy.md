@@ -4,7 +4,7 @@
 
 > **groupBy**\<`T`, `K`\>(`array`, `iteratee`): `Record`\<`K`, `T`[]\>
 
-Defined in: [Array/groupBy.ts:11](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Array/groupBy.ts#L11)
+Defined in: [Array/groupBy.ts:11](https://github.com/riya-amemiya/UMT/blob/f150f1944cbb36a1d3715d115114023c64a2bb22/package/main/src/Array/groupBy.ts#L11)
 
 Groups elements of an array based on a given iteratee function
 

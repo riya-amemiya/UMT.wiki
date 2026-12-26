@@ -4,7 +4,7 @@
 
 > **fromUnix**(`value`, `unit?`): `Date`
 
-Defined in: [Date/fromUnix.ts:16](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Date/fromUnix.ts#L16)
+Defined in: [Date/fromUnix.ts:16](https://github.com/riya-amemiya/UMT/blob/f150f1944cbb36a1d3715d115114023c64a2bb22/package/main/src/Date/fromUnix.ts#L16)
 
 Creates a Date from a Unix timestamp.
 Default unit is seconds. A timestamp between two milliseconds is rounded to the

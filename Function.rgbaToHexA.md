@@ -4,7 +4,7 @@
 
 > **rgbaToHexA**(`rgba`): `string`
 
-Defined in: [Color/rgbaToHexA.ts:10](https://github.com/riya-amemiya/UMT/blob/b7d073898fe861eda1ade4355b64e9df7a4cce76/package/main/src/Color/rgbaToHexA.ts#L10)
+Defined in: [Color/rgbaToHexA.ts:10](https://github.com/riya-amemiya/UMT/blob/f150f1944cbb36a1d3715d115114023c64a2bb22/package/main/src/Color/rgbaToHexA.ts#L10)
 
 Convert RGBA color to hexadecimal color code
 
